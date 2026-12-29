@@ -4,7 +4,7 @@
   "description": "DirectorLab dialect for the NodeLang extension: .dlg.ng / .director.ng highlighting, dirlab diagnostics and the dialogue graph (file map, node flow) in the NodeLang graph view.",
   "version": "0.4.0",
   "license": "MIT",
-  "publisher": "local",
+  "publisher": "razielsun",
   "private": true,
   "engines": {
     "vscode": "^1.80.0",

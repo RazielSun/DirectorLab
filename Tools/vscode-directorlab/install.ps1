@@ -1,7 +1,7 @@
 <#
 Installs the DirectorLab VS Code extension on Windows (twin of install.sh). It is a dialect of the NodeLang
 extension, so Plugins\UnrealNodeLang\Source\ThirdParty\NodeLangLibrary\editors\vscode\install.ps1 runs first (and builds the nodelang CLI); then npm ci,
-compile and copy this one into %USERPROFILE%\.vscode\extensions\local.directorlab-vscode-<version>.
+compile and copy this one into %USERPROFILE%\.vscode\extensions\razielsun.directorlab-vscode-<version>.
 Run from anywhere: powershell -ExecutionPolicy Bypass -File Plugins\DirectorLab\Tools\vscode-directorlab\install.ps1
   -ExtensionsDir <dir>   install somewhere else (e.g. code-insiders, or a test folder)
   -SkipCli               do not build the nodelang CLI
@@ -31,8 +31,9 @@ try {
 
 $Version = (Get-Content -Raw (Join-Path $Here 'package.json') | ConvertFrom-Json).version
 if (-not $ExtensionsDir) { $ExtensionsDir = Join-Path $env:USERPROFILE '.vscode\extensions' }
-$Target = Join-Path $ExtensionsDir "local.directorlab-vscode-$Version"
-Get-ChildItem -LiteralPath $ExtensionsDir -Directory -Filter 'local.directorlab-vscode-*' -ErrorAction SilentlyContinue | Remove-Item -Recurse -Force
+$Target = Join-Path $ExtensionsDir "razielsun.directorlab-vscode-$Version"
+Get-ChildItem -LiteralPath $ExtensionsDir -Directory -Filter 'razielsun.directorlab-vscode-*' -ErrorAction SilentlyContinue | Remove-Item -Recurse -Force
+Get-ChildItem -LiteralPath $ExtensionsDir -Directory -Filter 'local.directorlab-vscode-*' -ErrorAction SilentlyContinue | Remove-Item -Recurse -Force  # before the extension had a publisher
 New-Item -ItemType Directory -Force $Target | Out-Null
 foreach ($Item in 'package.json', 'language-configuration.json', 'syntaxes', 'out') {
 	Copy-Item -Recurse -Force (Join-Path $Here $Item) $Target

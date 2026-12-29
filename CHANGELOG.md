@@ -4,6 +4,8 @@
 
 The first public release, in a repository of its own. Unreal Engine 5.8 and 5.9.
 
+- The VS Code extension id is `razielsun.directorlab-vscode` (it was `local.directorlab-vscode`). `install.sh` and
+  `install.ps1` remove the old install.
 - Documentation for users: the README says what DirectorLab is for and who it is not for, compares it with Level
   Sequencer, Blueprint level scripts, State Tree and dialogue plugins, and records what was run on each engine;
   `docs/getting-started.md`; issue forms, a pull-request template, CI for the checks that need no engine

@@ -11,7 +11,8 @@ bash "$NODELANG/Source/ThirdParty/NodeLangLibrary/editors/vscode/install.sh"
 
 EXTENSIONS="${VSCODE_EXTENSIONS:-$HOME/.vscode/extensions}"
 rm -f "$EXTENSIONS"/local.directorlab-vscode-0.1.0  # the 0.2 link name, before the NodeLang split
-TARGET="$EXTENSIONS/local.directorlab-vscode"
+rm -f "$EXTENSIONS/local.directorlab-vscode"  # the link name before the extension had a publisher
+TARGET="$EXTENSIONS/razielsun.directorlab-vscode"
 mkdir -p "$EXTENSIONS"
 ln -sfn "$HERE" "$TARGET"
 echo "installed: $TARGET -> $HERE"
