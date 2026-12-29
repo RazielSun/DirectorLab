@@ -1,0 +1,14 @@
+#! nodelang 0.5 directorlab
+# Test fixture for the graph view: independent one-line callouts, some with variants.
+harbour_open = node(trigger: Harbour.Open, category: story, once: true) """
+Keeper: The harbour is open. #line:b00001
+"""
+
+rain_starts = node(trigger: Weather.Rain, category: ambient, select: random, repeat_after: 1, roles: [Speaker]) """
+Speaker: Rain again. #line:b00002
+Speaker: Cover the crates! #line:b00003
+"""
+
+ship_arrives = node(trigger: Ship.Arrives, category: ambient, roles: [Speaker]) """
+Speaker: Sail on the horizon. #line:b00004
+"""

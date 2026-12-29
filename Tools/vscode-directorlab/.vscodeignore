@@ -1,0 +1,12 @@
+# What a .vsix leaves out. Runtime: package.json, out/src, syntaxes, media, profiles, bin,
+# node_modules/elkjs; everything for building and testing stays behind.
+src/**
+test/**
+out/test/**
+.vscode-test/**
+**/*.map
+**/*.ts
+tsconfig.json
+install.sh
+install.ps1
+.gitignore

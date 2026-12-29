@@ -1,0 +1,20 @@
+#! nodelang 0.5 directorlab.config
+
+fact(name: player_in_combat, type: bool, persist: false)
+
+director(global_gap: 0.8, story_silence: 12, seed: 0,
+         seconds_per_character: 0.055, min_line_seconds: 1.6,
+         line_padding: 0.25, max_deferred_triggers: 64)
+
+radio = channel(slots: 1, gap: 0.5, queue: true,
+                hold: "$player_in_combat", kind: radio)
+squad = channel(slots: 1, per_speaker: 1, gap: 2, queue: true, hear: 3500)
+
+downed = pool(select: random, repeat_after: 2)
+
+radio_brief = profile(input: full, hud: full, camera: keep)
+keep_scene = profile(input: none, hud: subtitles, camera: sequence,
+                     ai: hold, damage: off, hide: others,
+                     fade_in: 0.3, fade_out: 0.3, skippable: true)
+
+Commander = speaker(display: "Commander", color: "#66CCFF", radio: true, icon: command)

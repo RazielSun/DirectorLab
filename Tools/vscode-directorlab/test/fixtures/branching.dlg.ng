@@ -1,0 +1,37 @@
+#! nodelang 0.5 directorlab
+# Test fixture for the graph view: a trigger, options, a condition, a variant set and jumps between nodes.
+keep_brief = node(trigger: Fort.KeepEntered, category: story, once: true) """
+commander: The keep is ours. What now? #line:t00001
+-> Hold the keep. #line:t00002
+    commander: Good. Dig in. #line:t00003
+-> Push to the gate. #line:t00004
+    <<jump gate_push>>
+-> Ask for support. #line:t00005
+    <<jump support_check>>
+commander: Report when ready. #line:t00008
+"""
+
+support_check = node(category: story) """
+<<if $player_in_combat>>
+commander: Not while you are under fire. #line:t00006
+<<else>>
+commander: Support is on the way. #line:t00007
+<<jump support_arrives>>
+<<endif>>
+"""
+
+gate_push = node(category: story) """
+<<event Fort.GatePush side=north>>
+commander: Moving to the gate. #line:t00009
+"""
+
+support_arrives = node(category: story) """
+commander: Support has landed. #line:t00010
+commander: Regroup at the keep. #line:t00011
+"""
+
+support_bark = node(trigger: Squad.OrderAck, category: squad, select: random, repeat_after: 1, roles: [Speaker]) """
+Speaker: On it. #line:t00012
+Speaker: Moving. #line:t00013
+Speaker: Copy that. #line:t00014
+"""

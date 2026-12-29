@@ -1,0 +1,699 @@
+{"schema":"dirlab.analyze/1","diagnostics":[],"graph":{
+	"schema": "dirlab.dump/1",
+	"file": "Plugins/DirectorLab/Tools/vscode-directorlab/test/fixtures/branching.dlg.ng",
+	"name": "branching",
+	"nodes": [
+		{
+			"title": "keep_brief",
+			"line": 3,
+			"firstStep": 0
+		},
+		{
+			"title": "support_check",
+			"line": 14,
+			"firstStep": 10
+		},
+		{
+			"title": "gate_push",
+			"line": 23,
+			"firstStep": 16
+		},
+		{
+			"title": "support_arrives",
+			"line": 28,
+			"firstStep": 19
+		},
+		{
+			"title": "support_bark",
+			"line": 33,
+			"firstStep": 22
+		}
+	],
+	"steps": [
+		{
+			"index": 0,
+			"type": "Line",
+			"line": 4,
+			"target": 0,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 1,
+			"type": "Choice",
+			"line": 5,
+			"target": 0,
+			"count": 3,
+			"exit": 8,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 2,
+			"type": "Line",
+			"line": 6,
+			"target": 2,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 3,
+			"type": "Jump",
+			"line": 5,
+			"target": 8,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 4,
+			"type": "Jump",
+			"line": 8,
+			"target": 16,
+			"count": 0,
+			"exit": -1,
+			"name": "gate_push",
+			"expr": ""
+		},
+		{
+			"index": 5,
+			"type": "Jump",
+			"line": 7,
+			"target": 8,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 6,
+			"type": "Jump",
+			"line": 10,
+			"target": 10,
+			"count": 0,
+			"exit": -1,
+			"name": "support_check",
+			"expr": ""
+		},
+		{
+			"index": 7,
+			"type": "Jump",
+			"line": 9,
+			"target": 8,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 8,
+			"type": "Line",
+			"line": 11,
+			"target": 5,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 9,
+			"type": "End",
+			"line": 3,
+			"target": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 10,
+			"type": "JumpIfFalse",
+			"line": 15,
+			"target": 13,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": "$player_in_combat"
+		},
+		{
+			"index": 11,
+			"type": "Line",
+			"line": 16,
+			"target": 6,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 12,
+			"type": "Jump",
+			"line": 15,
+			"target": 15,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 13,
+			"type": "Line",
+			"line": 18,
+			"target": 7,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 14,
+			"type": "Jump",
+			"line": 19,
+			"target": 19,
+			"count": 0,
+			"exit": -1,
+			"name": "support_arrives",
+			"expr": ""
+		},
+		{
+			"index": 15,
+			"type": "End",
+			"line": 14,
+			"target": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 16,
+			"type": "Event",
+			"line": 24,
+			"target": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "Fort.GatePush",
+			"expr": ""
+		},
+		{
+			"index": 17,
+			"type": "Line",
+			"line": 25,
+			"target": 8,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 18,
+			"type": "End",
+			"line": 23,
+			"target": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 19,
+			"type": "Line",
+			"line": 29,
+			"target": 9,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 20,
+			"type": "Line",
+			"line": 30,
+			"target": 10,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 21,
+			"type": "End",
+			"line": 28,
+			"target": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 22,
+			"type": "VariantSelect",
+			"line": 33,
+			"target": 0,
+			"count": 3,
+			"exit": 29,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 23,
+			"type": "Line",
+			"line": 34,
+			"target": 11,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 24,
+			"type": "Jump",
+			"line": 34,
+			"target": 29,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 25,
+			"type": "Line",
+			"line": 35,
+			"target": 12,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 26,
+			"type": "Jump",
+			"line": 35,
+			"target": 29,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 27,
+			"type": "Line",
+			"line": 36,
+			"target": 13,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 28,
+			"type": "Jump",
+			"line": 36,
+			"target": 29,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 29,
+			"type": "End",
+			"line": 33,
+			"target": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		}
+	],
+	"lines": [
+		{
+			"id": "t00001",
+			"speaker": "commander",
+			"text": "The keep is ours. What now?",
+			"option": false,
+			"line": 4
+		},
+		{
+			"id": "t00002",
+			"speaker": "",
+			"text": "Hold the keep.",
+			"option": true,
+			"line": 5
+		},
+		{
+			"id": "t00003",
+			"speaker": "commander",
+			"text": "Good. Dig in.",
+			"option": false,
+			"line": 6
+		},
+		{
+			"id": "t00004",
+			"speaker": "",
+			"text": "Push to the gate.",
+			"option": true,
+			"line": 7
+		},
+		{
+			"id": "t00005",
+			"speaker": "",
+			"text": "Ask for support.",
+			"option": true,
+			"line": 9
+		},
+		{
+			"id": "t00008",
+			"speaker": "commander",
+			"text": "Report when ready.",
+			"option": false,
+			"line": 11
+		},
+		{
+			"id": "t00006",
+			"speaker": "commander",
+			"text": "Not while you are under fire.",
+			"option": false,
+			"line": 16
+		},
+		{
+			"id": "t00007",
+			"speaker": "commander",
+			"text": "Support is on the way.",
+			"option": false,
+			"line": 18
+		},
+		{
+			"id": "t00009",
+			"speaker": "commander",
+			"text": "Moving to the gate.",
+			"option": false,
+			"line": 25
+		},
+		{
+			"id": "t00010",
+			"speaker": "commander",
+			"text": "Support has landed.",
+			"option": false,
+			"line": 29
+		},
+		{
+			"id": "t00011",
+			"speaker": "commander",
+			"text": "Regroup at the keep.",
+			"option": false,
+			"line": 30
+		},
+		{
+			"id": "t00012",
+			"speaker": "Speaker",
+			"text": "On it.",
+			"option": false,
+			"line": 34
+		},
+		{
+			"id": "t00013",
+			"speaker": "Speaker",
+			"text": "Moving.",
+			"option": false,
+			"line": 35
+		},
+		{
+			"id": "t00014",
+			"speaker": "Speaker",
+			"text": "Copy that.",
+			"option": false,
+			"line": 36
+		}
+	],
+	"options": [
+		{
+			"line": 1,
+			"if": "",
+			"target": 2
+		},
+		{
+			"line": 3,
+			"if": "",
+			"target": 4
+		},
+		{
+			"line": 4,
+			"if": "",
+			"target": 6
+		}
+	],
+	"variants": [
+		{
+			"line": 11,
+			"target": 23,
+			"weight": 1
+		},
+		{
+			"line": 12,
+			"target": 25,
+			"weight": 1
+		},
+		{
+			"line": 13,
+			"target": 27,
+			"weight": 1
+		}
+	],
+	"variables": [],
+	"facts": [
+		{
+			"name": "player_in_combat",
+			"type": "bool"
+		},
+		{
+			"name": "order",
+			"type": "number"
+		},
+		{
+			"name": "intensity",
+			"type": "number"
+		}
+	],
+	"paths": [
+		{
+			"node": "keep_brief",
+			"hitLimit": false,
+			"paths": [
+				{
+					"lines": [
+						"t00001",
+						"t00002",
+						"t00003",
+						"t00008"
+					],
+					"decisions": [
+						"option 1 'Hold the keep.'"
+					],
+					"truncated": false,
+					"looped": false
+				},
+				{
+					"lines": [
+						"t00001",
+						"t00004",
+						"t00009"
+					],
+					"decisions": [
+						"option 2 'Push to the gate.'",
+						"event Fort.GatePush side=north"
+					],
+					"truncated": false,
+					"looped": false
+				},
+				{
+					"lines": [
+						"t00001",
+						"t00005",
+						"t00006"
+					],
+					"decisions": [
+						"option 3 'Ask for support.'",
+						"$player_in_combat is true"
+					],
+					"truncated": false,
+					"looped": false
+				},
+				{
+					"lines": [
+						"t00001",
+						"t00005",
+						"t00007",
+						"t00010",
+						"t00011"
+					],
+					"decisions": [
+						"option 3 'Ask for support.'",
+						"$player_in_combat is false"
+					],
+					"truncated": false,
+					"looped": false
+				}
+			],
+			"unreached": [
+				"t00012",
+				"t00013",
+				"t00014"
+			]
+		},
+		{
+			"node": "support_check",
+			"hitLimit": false,
+			"paths": [
+				{
+					"lines": [
+						"t00006"
+					],
+					"decisions": [
+						"$player_in_combat is true"
+					],
+					"truncated": false,
+					"looped": false
+				},
+				{
+					"lines": [
+						"t00007",
+						"t00010",
+						"t00011"
+					],
+					"decisions": [
+						"$player_in_combat is false"
+					],
+					"truncated": false,
+					"looped": false
+				}
+			],
+			"unreached": [
+				"t00001",
+				"t00002",
+				"t00003",
+				"t00004",
+				"t00005",
+				"t00008",
+				"t00009",
+				"t00012",
+				"t00013",
+				"t00014"
+			]
+		},
+		{
+			"node": "gate_push",
+			"hitLimit": false,
+			"paths": [
+				{
+					"lines": [
+						"t00009"
+					],
+					"decisions": [
+						"event Fort.GatePush side=north"
+					],
+					"truncated": false,
+					"looped": false
+				}
+			],
+			"unreached": [
+				"t00001",
+				"t00002",
+				"t00003",
+				"t00004",
+				"t00005",
+				"t00008",
+				"t00006",
+				"t00007",
+				"t00010",
+				"t00011",
+				"t00012",
+				"t00013",
+				"t00014"
+			]
+		},
+		{
+			"node": "support_arrives",
+			"hitLimit": false,
+			"paths": [
+				{
+					"lines": [
+						"t00010",
+						"t00011"
+					],
+					"decisions": [],
+					"truncated": false,
+					"looped": false
+				}
+			],
+			"unreached": [
+				"t00001",
+				"t00002",
+				"t00003",
+				"t00004",
+				"t00005",
+				"t00008",
+				"t00006",
+				"t00007",
+				"t00009",
+				"t00012",
+				"t00013",
+				"t00014"
+			]
+		},
+		{
+			"node": "support_bark",
+			"hitLimit": false,
+			"paths": [
+				{
+					"lines": [
+						"t00012"
+					],
+					"decisions": [
+						"variant 1"
+					],
+					"truncated": false,
+					"looped": false
+				},
+				{
+					"lines": [
+						"t00013"
+					],
+					"decisions": [
+						"variant 2"
+					],
+					"truncated": false,
+					"looped": false
+				},
+				{
+					"lines": [
+						"t00014"
+					],
+					"decisions": [
+						"variant 3"
+					],
+					"truncated": false,
+					"looped": false
+				}
+			],
+			"unreached": [
+				"t00001",
+				"t00002",
+				"t00003",
+				"t00004",
+				"t00005",
+				"t00008",
+				"t00006",
+				"t00007",
+				"t00009",
+				"t00010",
+				"t00011"
+			]
+		}
+	]
+}}

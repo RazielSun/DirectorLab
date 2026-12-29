@@ -1,0 +1,4 @@
+#! nodelang 0.5 directorlab.config
+
+bad_scene = profile(input: none,
+                    camera: focus)

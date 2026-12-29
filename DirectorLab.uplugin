@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 4,
+	"VersionName": "0.4.0",
+	"FriendlyName": "DirectorLab",
+	"Description": "Text-authored director and screenplay runtime.",
+	"Category": "Gameplay",
+	"CreatedBy": "Aleksandr Kardakov",
+	"CreatedByURL": "https://github.com/RazielSun",
+	"DocsURL": "https://github.com/RazielSun/DirectorLab",
+	"SupportURL": "https://github.com/RazielSun/DirectorLab/issues",
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"Modules": [
+		{ "Name": "DirectorLabCore", "Type": "Runtime", "LoadingPhase": "Default" },
+		{ "Name": "DirectorLab", "Type": "Runtime", "LoadingPhase": "Default" },
+		{ "Name": "DirectorLabUI", "Type": "Runtime", "LoadingPhase": "Default" },
+		{ "Name": "DirectorLabEditor", "Type": "Editor", "LoadingPhase": "Default" },
+		{ "Name": "DirectorLabTests", "Type": "Editor", "LoadingPhase": "Default" }
+	],
+	"Plugins": [
+		{ "Name": "UnrealNodeLang", "Enabled": true }
+	]
+}

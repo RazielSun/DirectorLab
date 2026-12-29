@@ -1,0 +1,21 @@
+name: Feature
+description: Something your story needs and DirectorLab cannot express or run yet
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What you want to write
+      description: The screenplay or rule you would like to write, and what it should do in the game
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: What you do today
+      description: The workaround in Blueprint, C++ or a sequence, if any
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Where it would live
+      options: [Screenplay format (.dlg.ng), Director rules (.director.ng), Runtime and staging, Default UI, Import and tools, VS Code extension, Docs, Not sure]

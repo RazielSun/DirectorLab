@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Getting started
+    url: https://github.com/RazielSun/DirectorLab/blob/main/docs/getting-started.md
+    about: Install, the first scene, triggers from Blueprint and C++, a host of your own
+  - name: The text format, NLX conditions and the nodelang CLI
+    url: https://github.com/RazielSun/UnrealNodeLang/issues
+    about: Parser and expression issues belong to UnrealNodeLang (or the nodelang library it carries)

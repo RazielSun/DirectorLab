@@ -1,0 +1,239 @@
+{
+	"schema": "dirlab.dump/1",
+	"file": "barks.dlg.ng",
+	"name": "barks",
+	"nodes": [
+		{
+			"title": "harbour_open",
+			"line": 3,
+			"firstStep": 0
+		},
+		{
+			"title": "rain_starts",
+			"line": 7,
+			"firstStep": 2
+		},
+		{
+			"title": "ship_arrives",
+			"line": 12,
+			"firstStep": 8
+		}
+	],
+	"steps": [
+		{
+			"index": 0,
+			"type": "Line",
+			"line": 4,
+			"target": 0,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 1,
+			"type": "End",
+			"line": 3,
+			"target": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 2,
+			"type": "VariantSelect",
+			"line": 7,
+			"target": 0,
+			"count": 2,
+			"exit": 7,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 3,
+			"type": "Line",
+			"line": 8,
+			"target": 1,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 4,
+			"type": "Jump",
+			"line": 8,
+			"target": 7,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 5,
+			"type": "Line",
+			"line": 9,
+			"target": 2,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 6,
+			"type": "Jump",
+			"line": 9,
+			"target": 7,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 7,
+			"type": "End",
+			"line": 7,
+			"target": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 8,
+			"type": "Line",
+			"line": 13,
+			"target": 3,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		},
+		{
+			"index": 9,
+			"type": "End",
+			"line": 12,
+			"target": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "",
+			"expr": ""
+		}
+	],
+	"lines": [
+		{
+			"id": "b00001",
+			"speaker": "Keeper",
+			"text": "The harbour is open.",
+			"option": false,
+			"line": 4
+		},
+		{
+			"id": "b00002",
+			"speaker": "Speaker",
+			"text": "Rain again.",
+			"option": false,
+			"line": 8
+		},
+		{
+			"id": "b00003",
+			"speaker": "Speaker",
+			"text": "Cover the crates!",
+			"option": false,
+			"line": 9
+		},
+		{
+			"id": "b00004",
+			"speaker": "Speaker",
+			"text": "Sail on the horizon.",
+			"option": false,
+			"line": 13
+		}
+	],
+	"options": [],
+	"variants": [
+		{
+			"line": 1,
+			"target": 3,
+			"weight": 1
+		},
+		{
+			"line": 2,
+			"target": 5,
+			"weight": 1
+		}
+	],
+	"variables": [],
+	"facts": [],
+	"paths": [
+		{
+			"node": "harbour_open",
+			"hitLimit": false,
+			"paths": [
+				{
+					"lines": [
+						"b00001"
+					],
+					"decisions": [],
+					"truncated": false,
+					"looped": false
+				}
+			],
+			"unreached": [
+				"b00002",
+				"b00003",
+				"b00004"
+			]
+		},
+		{
+			"node": "rain_starts",
+			"hitLimit": false,
+			"paths": [
+				{
+					"lines": [
+						"b00002"
+					],
+					"decisions": [
+						"variant 1"
+					],
+					"truncated": false,
+					"looped": false
+				},
+				{
+					"lines": [
+						"b00003"
+					],
+					"decisions": [
+						"variant 2"
+					],
+					"truncated": false,
+					"looped": false
+				}
+			],
+			"unreached": [
+				"b00001",
+				"b00004"
+			]
+		},
+		{
+			"node": "ship_arrives",
+			"hitLimit": false,
+			"paths": [
+				{
+					"lines": [
+						"b00004"
+					],
+					"decisions": [],
+					"truncated": false,
+					"looped": false
+				}
+			],
+			"unreached": [
+				"b00001",
+				"b00002",
+				"b00003"
+			]
+		}
+	]
+}

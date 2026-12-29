@@ -1,0 +1,25 @@
+{
+  "scopeName": "source.directorlab",
+  "patterns": [
+    { "name": "comment.line.shebang.directorlab", "match": "^#!.*$" },
+    { "name": "string.quoted.triple.directorlab", "begin": "\"\"\"", "end": "\"\"\"",
+      "patterns": [
+        { "name": "constant.other.lineid.directorlab", "match": "#line:[A-Za-z0-9_]+" },
+        { "name": "meta.command.directorlab", "begin": "<<", "end": ">>",
+          "patterns": [
+            { "name": "keyword.control.directorlab", "match": "\\b(?:if|elseif|else|endif|set|jump|end|stop|event|sequence|wait|to|marker)\\b" },
+            { "name": "variable.other.directorlab", "match": "\\$[A-Za-z_][A-Za-z0-9_.]*" },
+            { "name": "constant.numeric.directorlab", "match": "\\b\\d+(?:\\.\\d+)?\\b" }
+          ] },
+        { "name": "variable.parameter.interpolation.directorlab", "match": "\\{[A-Za-z_][A-Za-z0-9_]*\\}" },
+        { "match": "^\\s*([A-Za-z_][A-Za-z0-9_]*)\\s*(:)", "captures": { "1": { "name": "entity.name.function.speaker.directorlab" } } },
+        { "name": "keyword.operator.choice.directorlab", "match": "^\\s*->" }
+      ] },
+    { "name": "comment.line.number-sign.directorlab", "match": "#.*$" },
+    { "match": "\\b([A-Za-z_][A-Za-z0-9_]*)\\s*(:)", "captures": { "1": { "name": "variable.parameter.directorlab" } } },
+    { "match": "\\b([A-Za-z_][A-Za-z0-9_]*)\\s*(\\()", "captures": { "1": { "name": "entity.name.function.directorlab" } } },
+    { "name": "entity.name.tag.directorlab", "match": "^\\s*[A-Za-z_][A-Za-z0-9_]*(?=\\s*=)" },
+    { "name": "string.quoted.double.directorlab", "match": "\"(?:[^\"\\\\]|\\\\.)*\"" },
+    { "name": "constant.numeric.directorlab", "match": "-?\\b\\d+(?:\\.\\d+)?\\b" }
+  ]
+}

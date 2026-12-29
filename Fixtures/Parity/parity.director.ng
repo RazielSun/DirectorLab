@@ -1,0 +1,7 @@
+#! nodelang 0.5 directorlab.config
+
+fact(name: gold, type: number)
+fact(name: north_ordered, type: bool)
+fact(name: flag_3, type: bool)
+fact(name: flag_7, type: bool)
+fact(name: flag_11, type: bool)

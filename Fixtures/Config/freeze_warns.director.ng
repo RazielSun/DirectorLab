@@ -1,0 +1,3 @@
+#! nodelang 0.5 directorlab.config
+
+frozen = profile(ai: freeze)

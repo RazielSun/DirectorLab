@@ -1,0 +1,2693 @@
+#! nodelang 0.5 directorlab
+node_00 = node(priority: 41) """
+Scout [emotion=calm]: Storm north radio relay? #line:g00001
+/// Signal night tower river relay ammo enemy.
+Commander [emotion=calm]: Ridge relay bridge tower night the valley signal camp... #line:g00002
+Scout [emotion=tired]: Storm squad north supplies radio relay. #line:g00003
+/// Fuel storm river patrol convoy...
+Medic [emotion=angry]: Night squad tower signal enemy valley... #line:g00004
+-> Convoy enemy signal north river storm! #line:g00005
+    <<set $flag_3 = true>>
+    Scout: River relay signal patrol ammo radio squad... #line:g00006
+-> Convoy signal ridge valley fuel radio patrol relay. <<if $gold >= 197>> #line:g00007
+    <<event Strategy.Ping x=3>>
+    Rook: Ridge convoy enemy bridge radio the night squad signal. #line:g00008
+    <<jump node_31>>
+/// Camp night bridge storm fuel relay?
+Commander [emotion=angry]: Storm valley camp river ridge radio supplies! #line:g00009
+Vex [emotion=calm]: Squad camp night storm. #line:g00010
+Vex [emotion=calm]: Enemy the camp river radio tower! #line:g00011
+<<if $flag_3 and $gold > 50>>
+Scout: Ammo relay convoy bridge tower supplies storm ridge night... #line:g00012
+<<else>>
+Commander: Signal supplies convoy squad north! #line:g00013
+<<endif>>
+/// Ridge camp storm north!
+Medic [emotion=tired]: Signal supplies bridge camp! #line:g00014
+-> Tower radio fuel north ammo river... #line:g00015
+    <<set $flag_7 = true>>
+    Vex: Fuel enemy signal camp north radio squad! #line:g00016
+-> Squad ammo the supplies radio signal fuel. <<if $gold >= 145>> #line:g00017
+    <<event Strategy.Ping x=7>>
+    Rook: Signal valley ammo radio squad fuel bridge north ridge! #line:g00018
+    <<jump node_40>>
+Scout [emotion=calm]: Bridge night supplies ammo fuel! #line:g00019
+Commander [emotion=angry]: Valley supplies radio convoy storm squad relay? #line:g00020
+/// Patrol supplies fuel the storm!
+Commander [emotion=tired]: North bridge supplies fuel? #line:g00021
+Vex [emotion=angry]: Bridge convoy tower signal? #line:g00022
+-> Camp the tower convoy storm... #line:g00023
+    <<set $flag_11 = true>>
+    Rook: Storm tower camp the ammo. #line:g00024
+-> Camp river supplies storm the tower north convoy? <<if $gold >= 160>> #line:g00025
+    <<event Strategy.Ping x=11>>
+    Rook: Storm river camp relay radio convoy... #line:g00026
+    <<jump node_42>>
+"""
+
+node_01 = node(priority: 74) """
+Medic [emotion=tired]: Storm camp ammo tower the... #line:g00027
+Scout [emotion=calm]: Camp fuel north relay patrol... #line:g00028
+Commander [emotion=calm]: Supplies valley relay north convoy. #line:g00029
+Commander [emotion=tired]: Tower ammo supplies valley convoy ridge fuel bridge... #line:g00030
+-> Night ammo valley supplies convoy signal ridge relay... #line:g00031
+    <<set $flag_3 = true>>
+    Vex: Signal night river tower supplies patrol! #line:g00032
+-> Camp radio tower valley? <<if $gold >= 129>> #line:g00033
+    <<event Strategy.Ping x=3>>
+    Scout: North bridge fuel squad night signal radio supplies valley... #line:g00034
+    <<jump node_21>>
+/// Signal radio the patrol convoy night.
+Vex [emotion=angry]: Ammo enemy tower signal north convoy? #line:g00035
+/// Relay squad valley camp river fuel!
+Commander [emotion=angry]: Storm ammo fuel patrol signal! #line:g00036
+Commander [emotion=calm]: Signal valley the tower ridge relay enemy? #line:g00037
+<<if $flag_3 and $gold > 50>>
+Commander: North convoy the patrol river ridge! #line:g00038
+<<else>>
+Medic: Relay ammo night north squad! #line:g00039
+<<endif>>
+/// Enemy ammo supplies tower convoy valley?
+Commander [emotion=angry]: The valley relay tower ammo radio? #line:g00040
+-> Fuel night convoy north river patrol ridge valley... #line:g00041
+    <<set $flag_7 = true>>
+    Medic: Supplies night patrol tower camp ammo! #line:g00042
+-> Camp the signal valley... <<if $gold >= 51>> #line:g00043
+    <<event Strategy.Ping x=7>>
+    Commander: Bridge ammo enemy night! #line:g00044
+    <<jump node_02>>
+/// Convoy the valley radio patrol storm!
+Vex [emotion=calm]: Enemy supplies radio squad. #line:g00045
+Rook [emotion=angry]: Ammo supplies night tower the relay! #line:g00046
+/// Relay bridge the enemy ammo patrol north tower?
+Commander [emotion=tired]: Tower bridge patrol fuel camp ammo radio enemy storm? #line:g00047
+Commander [emotion=tired]: River ammo camp ridge the tower patrol enemy? #line:g00048
+-> The relay camp radio. #line:g00049
+    <<set $flag_11 = true>>
+    Vex: Storm relay the night fuel camp tower... #line:g00050
+-> Ammo storm signal tower. <<if $gold >= 200>> #line:g00051
+    <<event Strategy.Ping x=11>>
+    Vex: Signal valley night supplies storm radio... #line:g00052
+    <<jump node_31>>
+"""
+
+node_02 = node(priority: 48) """
+Commander [emotion=tired]: Relay supplies signal camp patrol ammo! #line:g00053
+Medic [emotion=calm]: Relay fuel valley north supplies patrol night! #line:g00054
+/// Convoy north storm supplies enemy relay night.
+Medic [emotion=angry]: Signal ammo convoy valley bridge north storm. #line:g00055
+/// Ammo valley radio camp ridge convoy relay storm squad?
+Medic [emotion=angry]: Bridge the squad ridge fuel patrol night... #line:g00056
+-> Camp river radio bridge patrol relay! #line:g00057
+    <<set $flag_3 = true>>
+    Commander: Patrol bridge north supplies the convoy! #line:g00058
+-> Radio signal bridge storm ridge squad... <<if $gold >= 80>> #line:g00059
+    <<event Strategy.Ping x=3>>
+    Commander: North relay enemy camp night ammo... #line:g00060
+    <<jump node_32>>
+/// River the bridge supplies signal ridge...
+Rook [emotion=angry]: Camp enemy fuel relay tower signal night supplies! #line:g00061
+/// Valley bridge night enemy fuel tower patrol supplies relay?
+Rook [emotion=tired]: Signal supplies ammo fuel night... #line:g00062
+Rook [emotion=angry]: Camp storm supplies night signal fuel squad. #line:g00063
+<<if $flag_3 and $gold > 50>>
+Rook: Radio valley supplies the river... #line:g00064
+<<else>>
+Vex: Ammo supplies bridge valley patrol storm the night camp! #line:g00065
+<<endif>>
+Scout [emotion=tired]: Supplies signal valley night bridge tower patrol ammo convoy! #line:g00066
+-> Camp relay river fuel... #line:g00067
+    <<set $flag_7 = true>>
+    Commander: Bridge ammo convoy storm? #line:g00068
+-> Night camp ridge ammo. <<if $gold >= 194>> #line:g00069
+    <<event Strategy.Ping x=7>>
+    Vex: Storm relay the camp? #line:g00070
+    <<jump node_36>>
+Commander [emotion=angry]: Valley ammo river north ridge. #line:g00071
+Rook [emotion=tired]: Bridge valley night the ammo! #line:g00072
+/// Night fuel ammo tower storm the...
+Vex [emotion=tired]: Enemy relay the supplies fuel convoy patrol river ammo. #line:g00073
+/// Radio night fuel relay patrol tower supplies!
+Rook [emotion=tired]: Supplies the enemy ammo signal north night? #line:g00074
+-> Supplies night convoy ridge valley bridge! #line:g00075
+    <<set $flag_11 = true>>
+    Commander: Fuel squad night tower river convoy patrol the? #line:g00076
+-> Relay supplies the camp river storm radio. <<if $gold >= 57>> #line:g00077
+    <<event Strategy.Ping x=11>>
+    Vex: Patrol north signal squad tower ridge storm... #line:g00078
+    <<jump node_02>>
+"""
+
+node_03 = node(priority: 39) """
+Vex [emotion=angry]: Squad north the signal valley relay tower... #line:g00079
+Commander [emotion=calm]: Radio enemy river signal relay tower night? #line:g00080
+Rook [emotion=angry]: Patrol radio fuel the river? #line:g00081
+/// Convoy signal relay valley?
+Vex [emotion=tired]: Tower patrol radio valley! #line:g00082
+-> Relay valley patrol ridge enemy the radio bridge. #line:g00083
+    <<set $flag_3 = true>>
+    Commander: North fuel convoy bridge valley... #line:g00084
+-> Camp fuel squad the enemy river radio? <<if $gold >= 165>> #line:g00085
+    <<event Strategy.Ping x=3>>
+    Scout: Patrol convoy radio signal supplies fuel? #line:g00086
+    <<jump node_15>>
+/// Fuel storm ridge patrol?
+Vex [emotion=angry]: Signal valley tower supplies. #line:g00087
+Vex [emotion=tired]: Squad night camp river convoy enemy patrol? #line:g00088
+Medic [emotion=tired]: Enemy tower valley storm! #line:g00089
+<<if $flag_3 and $gold > 50>>
+Rook: Valley supplies convoy night squad north storm signal camp? #line:g00090
+<<else>>
+Rook: Bridge valley night ammo? #line:g00091
+<<endif>>
+Commander [emotion=calm]: The fuel night convoy! #line:g00092
+-> Enemy night north relay? #line:g00093
+    <<set $flag_7 = true>>
+    Medic: Supplies signal radio ammo squad night enemy camp. #line:g00094
+-> Tower radio supplies relay! <<if $gold >= 97>> #line:g00095
+    <<event Strategy.Ping x=7>>
+    Scout: Supplies valley relay tower. #line:g00096
+    <<jump node_52>>
+Rook [emotion=angry]: Tower enemy signal supplies relay... #line:g00097
+Medic [emotion=angry]: Bridge storm camp signal? #line:g00098
+Vex [emotion=angry]: Enemy river relay tower radio supplies... #line:g00099
+Commander [emotion=angry]: Supplies bridge ridge tower the ammo signal convoy relay. #line:g00100
+-> Ridge radio convoy squad camp the storm? #line:g00101
+    <<set $flag_11 = true>>
+    Vex: Ridge radio ammo squad? #line:g00102
+-> Enemy squad ammo ridge signal relay... <<if $gold >= 135>> #line:g00103
+    <<event Strategy.Ping x=11>>
+    Scout: Camp relay fuel patrol ridge enemy... #line:g00104
+    <<jump node_05>>
+"""
+
+node_04 = node(priority: 91) """
+Medic [emotion=calm]: Night bridge supplies fuel squad enemy north the storm? #line:g00105
+Vex [emotion=calm]: Supplies relay storm ridge patrol. #line:g00106
+Vex [emotion=tired]: Enemy river tower night ridge supplies patrol squad ammo... #line:g00107
+/// Fuel convoy night ridge ammo river signal bridge...
+Scout [emotion=angry]: Signal camp radio river! #line:g00108
+-> Convoy ammo ridge relay. #line:g00109
+    <<set $flag_3 = true>>
+    Scout: Patrol ammo signal relay... #line:g00110
+-> Camp the signal north supplies storm night tower convoy? <<if $gold >= 26>> #line:g00111
+    <<event Strategy.Ping x=3>>
+    Rook: Valley squad patrol tower convoy signal camp ammo... #line:g00112
+    <<jump node_13>>
+/// Night patrol radio relay supplies signal fuel convoy!
+Medic [emotion=tired]: Bridge squad valley north relay patrol! #line:g00113
+Vex [emotion=tired]: North valley storm bridge radio camp supplies squad enemy? #line:g00114
+Rook [emotion=calm]: Night squad relay enemy valley camp patrol! #line:g00115
+<<if $flag_3 and $gold > 50>>
+Commander: Relay night camp enemy river supplies valley squad the? #line:g00116
+<<else>>
+Vex: Tower relay the ridge storm! #line:g00117
+<<endif>>
+/// Storm night river enemy camp north!
+Rook [emotion=tired]: Squad camp the night ridge ammo relay. #line:g00118
+-> Camp valley bridge ridge the fuel patrol ammo squad... #line:g00119
+    <<set $flag_7 = true>>
+    Medic: Fuel night squad the relay ammo valley convoy... #line:g00120
+-> Night squad relay north the? <<if $gold >= 46>> #line:g00121
+    <<event Strategy.Ping x=7>>
+    Vex: Ammo tower river squad enemy. #line:g00122
+    <<jump node_19>>
+Commander [emotion=tired]: Storm the bridge river convoy relay radio... #line:g00123
+/// Valley night relay north!
+Scout [emotion=tired]: Valley relay tower river storm camp patrol north ridge. #line:g00124
+/// Supplies squad patrol tower bridge!
+Scout [emotion=tired]: Bridge storm fuel ridge the. #line:g00125
+Vex [emotion=calm]: Enemy supplies bridge signal squad ammo the river. #line:g00126
+-> Tower squad radio camp. #line:g00127
+    <<set $flag_11 = true>>
+    Commander: Camp relay signal ridge. #line:g00128
+-> Radio supplies storm signal bridge relay north river? <<if $gold >= 38>> #line:g00129
+    <<event Strategy.Ping x=11>>
+    Commander: Signal enemy fuel north? #line:g00130
+    <<jump node_06>>
+"""
+
+node_05 = node(priority: 96) """
+/// River valley the radio ridge convoy!
+Scout [emotion=calm]: Radio patrol ammo fuel enemy storm tower the supplies. #line:g00131
+Vex [emotion=calm]: Fuel relay storm supplies signal enemy! #line:g00132
+Scout [emotion=tired]: Enemy relay the radio fuel. #line:g00133
+Vex [emotion=calm]: Ridge radio ammo valley squad camp river? #line:g00134
+-> Night fuel squad north signal tower bridge radio valley. #line:g00135
+    <<set $flag_3 = true>>
+    Rook: North bridge ridge signal river convoy. #line:g00136
+-> Supplies enemy valley river squad tower? <<if $gold >= 127>> #line:g00137
+    <<event Strategy.Ping x=3>>
+    Scout: Tower relay radio patrol camp river convoy night! #line:g00138
+    <<jump node_10>>
+Vex [emotion=angry]: Night camp patrol convoy tower valley north ridge! #line:g00139
+/// Night patrol ammo radio squad?
+Medic [emotion=angry]: Valley north squad ridge supplies... #line:g00140
+Scout [emotion=angry]: Enemy river valley supplies north patrol relay camp fuel... #line:g00141
+<<if $flag_3 and $gold > 50>>
+Vex: The bridge river night! #line:g00142
+<<else>>
+Vex: Camp valley bridge the? #line:g00143
+<<endif>>
+Vex [emotion=tired]: River night ridge squad north storm supplies ammo camp. #line:g00144
+-> Night bridge squad valley river tower convoy. #line:g00145
+    <<set $flag_7 = true>>
+    Medic: Ammo squad patrol the bridge river night. #line:g00146
+-> Valley storm supplies squad? <<if $gold >= 142>> #line:g00147
+    <<event Strategy.Ping x=7>>
+    Rook: Ridge convoy storm supplies... #line:g00148
+    <<jump node_32>>
+Commander [emotion=angry]: Patrol river convoy supplies squad ammo valley bridge. #line:g00149
+Medic [emotion=calm]: Valley bridge ridge relay the ammo... #line:g00150
+Vex [emotion=tired]: Ridge valley north night enemy radio... #line:g00151
+Medic [emotion=angry]: Supplies squad camp signal tower night patrol? #line:g00152
+-> Radio river convoy enemy camp... #line:g00153
+    <<set $flag_11 = true>>
+    Rook: Valley bridge tower river squad... #line:g00154
+-> Valley radio night enemy! <<if $gold >= 132>> #line:g00155
+    <<event Strategy.Ping x=11>>
+    Vex: Tower signal radio camp enemy river supplies. #line:g00156
+    <<jump node_05>>
+"""
+
+node_06 = node(priority: 72) """
+Rook [emotion=calm]: Radio ridge the storm supplies relay patrol camp! #line:g00157
+/// Night squad convoy radio camp?
+Medic [emotion=angry]: Squad signal storm enemy supplies night radio north. #line:g00158
+Vex [emotion=calm]: North valley river night camp ammo convoy ridge. #line:g00159
+Vex [emotion=calm]: Fuel night tower squad the signal river ammo ridge... #line:g00160
+-> Enemy convoy radio river ammo patrol relay signal ridge! #line:g00161
+    <<set $flag_3 = true>>
+    Commander: Tower relay patrol north... #line:g00162
+-> Camp relay supplies river tower squad ridge! <<if $gold >= 97>> #line:g00163
+    <<event Strategy.Ping x=3>>
+    Vex: Storm supplies enemy river patrol ridge camp valley. #line:g00164
+    <<jump node_52>>
+/// Bridge patrol ammo valley radio north ridge...
+Rook [emotion=calm]: Supplies patrol enemy camp signal bridge. #line:g00165
+Vex [emotion=angry]: Ridge relay bridge enemy north the convoy fuel... #line:g00166
+Medic [emotion=calm]: Storm bridge camp signal supplies the patrol river... #line:g00167
+<<if $flag_3 and $gold > 50>>
+Scout: Squad relay river north. #line:g00168
+<<else>>
+Rook: Enemy storm valley tower squad... #line:g00169
+<<endif>>
+Commander [emotion=angry]: Ridge relay fuel ammo tower river storm bridge... #line:g00170
+-> Bridge convoy signal the tower enemy ridge patrol? #line:g00171
+    <<set $flag_7 = true>>
+    Vex: Storm north signal fuel supplies convoy tower. #line:g00172
+-> The tower north signal supplies river relay? <<if $gold >= 130>> #line:g00173
+    <<event Strategy.Ping x=7>>
+    Commander: Ridge night convoy squad relay ammo? #line:g00174
+    <<jump node_46>>
+/// Fuel convoy valley relay ammo the ridge river.
+Commander [emotion=angry]: Enemy squad fuel relay patrol ridge... #line:g00175
+Vex [emotion=calm]: Radio squad river fuel... #line:g00176
+Vex [emotion=tired]: Enemy valley relay patrol the river? #line:g00177
+Medic [emotion=tired]: Night bridge ridge storm tower ammo fuel! #line:g00178
+-> The patrol valley storm river signal enemy bridge tower! #line:g00179
+    <<set $flag_11 = true>>
+    Scout: Camp valley storm fuel radio ridge relay convoy... #line:g00180
+-> Supplies night enemy relay bridge ridge radio? <<if $gold >= 75>> #line:g00181
+    <<event Strategy.Ping x=11>>
+    Medic: Bridge convoy storm signal! #line:g00182
+    <<jump node_49>>
+"""
+
+node_07 = node(priority: 8) """
+Scout [emotion=tired]: Ammo patrol fuel tower supplies north? #line:g00183
+/// Enemy radio ridge bridge camp north the night squad.
+Scout [emotion=angry]: Convoy signal camp patrol the squad storm valley enemy. #line:g00184
+/// Fuel ridge supplies valley ammo storm relay night?
+Commander [emotion=angry]: Patrol supplies squad bridge. #line:g00185
+/// Radio convoy fuel signal bridge ridge relay tower.
+Commander [emotion=angry]: Ridge night signal ammo bridge storm... #line:g00186
+-> Radio night ridge squad relay! #line:g00187
+    <<set $flag_3 = true>>
+    Rook: Storm the relay valley... #line:g00188
+-> North camp patrol the? <<if $gold >= 183>> #line:g00189
+    <<event Strategy.Ping x=3>>
+    Rook: Ridge convoy north fuel patrol squad camp supplies. #line:g00190
+    <<jump node_23>>
+Vex [emotion=angry]: Camp the convoy supplies relay? #line:g00191
+/// Radio camp convoy north bridge river the patrol.
+Scout [emotion=angry]: Patrol night fuel north radio signal! #line:g00192
+Scout [emotion=calm]: Convoy storm camp tower ridge fuel supplies river north? #line:g00193
+<<if $flag_3 and $gold > 50>>
+Commander: Ridge enemy patrol squad valley night. #line:g00194
+<<else>>
+Rook: Fuel north camp ammo relay patrol bridge? #line:g00195
+<<endif>>
+Medic [emotion=angry]: Valley supplies radio river! #line:g00196
+-> Night north bridge enemy river? #line:g00197
+    <<set $flag_7 = true>>
+    Commander: Enemy camp the convoy patrol valley signal night storm! #line:g00198
+-> Radio river relay ridge supplies! <<if $gold >= 156>> #line:g00199
+    <<event Strategy.Ping x=7>>
+    Scout: Squad ammo night tower supplies. #line:g00200
+    <<jump node_53>>
+Commander [emotion=tired]: Valley squad supplies camp storm enemy ammo? #line:g00201
+/// Ammo river relay tower radio squad camp patrol night.
+Commander [emotion=calm]: Fuel camp valley night squad enemy river! #line:g00202
+/// Ridge the radio ammo convoy valley.
+Commander [emotion=calm]: Night patrol bridge relay enemy river. #line:g00203
+Vex [emotion=calm]: Storm camp the night signal north enemy fuel? #line:g00204
+-> Enemy valley storm the. #line:g00205
+    <<set $flag_11 = true>>
+    Commander: Supplies valley the convoy night radio fuel relay squad. #line:g00206
+-> Squad relay valley north convoy night enemy storm camp. <<if $gold >= 41>> #line:g00207
+    <<event Strategy.Ping x=11>>
+    Commander: Camp storm night ridge tower patrol enemy... #line:g00208
+    <<jump node_47>>
+"""
+
+node_08 = node(priority: 50) """
+Scout [emotion=calm]: Bridge river ammo relay tower the fuel squad ridge... #line:g00209
+Scout [emotion=tired]: Ridge patrol bridge relay tower valley signal! #line:g00210
+Scout [emotion=tired]: The radio north ammo squad relay fuel supplies storm. #line:g00211
+/// Convoy relay ridge storm valley tower patrol!
+Scout [emotion=tired]: Relay north valley ridge the supplies ammo fuel! #line:g00212
+-> Enemy radio squad north. #line:g00213
+    <<set $flag_3 = true>>
+    Medic: Valley signal convoy camp storm relay tower ridge! #line:g00214
+-> Ridge enemy valley night signal radio storm! <<if $gold >= 126>> #line:g00215
+    <<event Strategy.Ping x=3>>
+    Medic: Ridge night bridge supplies radio tower valley camp enemy... #line:g00216
+    <<jump node_30>>
+/// Night supplies ammo bridge storm the!
+Rook [emotion=calm]: Patrol storm tower fuel valley! #line:g00217
+/// Squad storm signal radio...
+Scout [emotion=tired]: Ammo bridge convoy radio. #line:g00218
+/// Camp river patrol radio tower storm north enemy bridge!
+Medic [emotion=tired]: Fuel valley camp river. #line:g00219
+<<if $flag_3 and $gold > 50>>
+Commander: Storm ridge north fuel bridge enemy signal... #line:g00220
+<<else>>
+Rook: Tower north bridge convoy ammo camp radio squad! #line:g00221
+<<endif>>
+Rook [emotion=tired]: Bridge patrol the fuel tower night camp signal! #line:g00222
+-> River ridge bridge night signal! #line:g00223
+    <<set $flag_7 = true>>
+    Rook: Night patrol supplies river the fuel convoy camp... #line:g00224
+-> Storm enemy tower river ammo supplies... <<if $gold >= 101>> #line:g00225
+    <<event Strategy.Ping x=7>>
+    Commander: Radio convoy the signal night relay supplies squad... #line:g00226
+    <<jump node_41>>
+Medic [emotion=calm]: River fuel bridge convoy patrol. #line:g00227
+Scout [emotion=angry]: Enemy ammo squad north! #line:g00228
+Rook [emotion=tired]: Squad ammo enemy ridge supplies valley north... #line:g00229
+/// Tower north radio relay river the bridge convoy!
+Scout [emotion=tired]: Storm the enemy bridge north tower ridge patrol river? #line:g00230
+-> Fuel storm valley ammo camp? #line:g00231
+    <<set $flag_11 = true>>
+    Vex: North camp squad ammo tower the relay river? #line:g00232
+-> Fuel convoy river relay the patrol bridge enemy! <<if $gold >= 46>> #line:g00233
+    <<event Strategy.Ping x=11>>
+    Scout: Valley squad relay tower north river. #line:g00234
+    <<jump node_22>>
+"""
+
+node_09 = node(priority: 24) """
+Vex [emotion=calm]: Night bridge relay convoy. #line:g00235
+/// Relay squad ridge patrol the...
+Medic [emotion=angry]: Tower valley fuel signal night patrol supplies? #line:g00236
+Vex [emotion=tired]: The night signal squad ammo fuel supplies? #line:g00237
+Commander [emotion=angry]: Storm radio north patrol bridge squad supplies. #line:g00238
+-> River radio storm night... #line:g00239
+    <<set $flag_3 = true>>
+    Scout: Enemy radio night river relay camp patrol. #line:g00240
+-> Camp night tower signal supplies storm? <<if $gold >= 152>> #line:g00241
+    <<event Strategy.Ping x=3>>
+    Vex: Night squad radio storm supplies ammo fuel... #line:g00242
+    <<jump node_40>>
+/// Ammo supplies night convoy camp radio fuel...
+Medic [emotion=tired]: Storm night bridge ammo supplies signal. #line:g00243
+/// Bridge the camp enemy ridge supplies.
+Medic [emotion=tired]: Night patrol supplies north signal! #line:g00244
+Medic [emotion=calm]: Enemy signal night tower? #line:g00245
+<<if $flag_3 and $gold > 50>>
+Vex: Radio bridge convoy camp valley signal. #line:g00246
+<<else>>
+Rook: Radio river the convoy night ridge supplies squad patrol. #line:g00247
+<<endif>>
+/// Tower night relay bridge storm enemy?
+Scout [emotion=angry]: Enemy camp bridge relay tower? #line:g00248
+-> Night ridge fuel ammo valley convoy supplies patrol! #line:g00249
+    <<set $flag_7 = true>>
+    Commander: Enemy relay ridge night. #line:g00250
+-> Patrol supplies radio signal... <<if $gold >= 187>> #line:g00251
+    <<event Strategy.Ping x=7>>
+    Vex: Tower night valley ammo signal squad supplies ridge convoy... #line:g00252
+    <<jump node_32>>
+Commander [emotion=calm]: Ammo camp fuel supplies relay radio river! #line:g00253
+Scout [emotion=tired]: Storm valley night relay squad! #line:g00254
+Rook [emotion=calm]: Enemy camp ridge fuel ammo north radio convoy the... #line:g00255
+Scout [emotion=angry]: Enemy camp ridge night patrol fuel river relay valley... #line:g00256
+-> Camp convoy bridge supplies north! #line:g00257
+    <<set $flag_11 = true>>
+    Commander: Fuel supplies relay storm valley camp? #line:g00258
+-> Enemy convoy north squad! <<if $gold >= 123>> #line:g00259
+    <<event Strategy.Ping x=11>>
+    Vex: Radio enemy squad signal relay the night bridge... #line:g00260
+    <<jump node_05>>
+"""
+
+node_10 = node(priority: 95) """
+Rook [emotion=tired]: North fuel river ridge supplies bridge! #line:g00261
+Commander [emotion=calm]: Enemy valley night signal camp radio the river supplies? #line:g00262
+Rook [emotion=tired]: Squad north enemy patrol bridge signal ammo tower! #line:g00263
+Scout [emotion=tired]: Valley night relay storm north enemy... #line:g00264
+-> Supplies fuel river ridge? #line:g00265
+    <<set $flag_3 = true>>
+    Rook: Ridge signal camp night squad tower ammo patrol... #line:g00266
+-> Relay convoy fuel supplies? <<if $gold >= 195>> #line:g00267
+    <<event Strategy.Ping x=3>>
+    Rook: Relay ammo river camp! #line:g00268
+    <<jump node_04>>
+Commander [emotion=angry]: Signal convoy the squad ammo supplies! #line:g00269
+Commander [emotion=tired]: Radio ridge supplies fuel signal valley squad convoy night... #line:g00270
+Medic [emotion=calm]: Tower signal relay patrol enemy fuel convoy... #line:g00271
+<<if $flag_3 and $gold > 50>>
+Rook: Camp enemy patrol ammo the river north? #line:g00272
+<<else>>
+Vex: Signal camp radio river storm valley north enemy night... #line:g00273
+<<endif>>
+/// Supplies storm north night valley.
+Rook [emotion=calm]: Valley fuel night convoy storm tower enemy radio. #line:g00274
+-> Ammo ridge signal river storm bridge night fuel valley. #line:g00275
+    <<set $flag_7 = true>>
+    Medic: Convoy bridge storm squad? #line:g00276
+-> Fuel signal camp radio relay supplies north the! <<if $gold >= 20>> #line:g00277
+    <<event Strategy.Ping x=7>>
+    Commander: Tower supplies convoy enemy north radio signal ridge relay? #line:g00278
+    <<jump node_36>>
+Commander [emotion=angry]: Radio patrol the valley north? #line:g00279
+Rook [emotion=tired]: Fuel relay radio north storm valley! #line:g00280
+/// Night valley radio supplies convoy the river enemy tower.
+Medic [emotion=calm]: North signal valley squad camp storm fuel... #line:g00281
+Scout [emotion=angry]: Valley convoy the storm patrol signal night tower... #line:g00282
+-> Relay signal squad bridge... #line:g00283
+    <<set $flag_11 = true>>
+    Scout: Convoy bridge night ammo signal squad tower valley north! #line:g00284
+-> Ridge relay supplies squad radio... <<if $gold >= 94>> #line:g00285
+    <<event Strategy.Ping x=11>>
+    Medic: Bridge radio patrol the storm enemy night! #line:g00286
+    <<jump node_14>>
+"""
+
+node_11 = node(priority: 2) """
+Scout [emotion=tired]: Camp tower valley bridge! #line:g00287
+Commander [emotion=angry]: Ridge tower ammo camp relay convoy. #line:g00288
+Scout [emotion=tired]: North radio enemy night camp patrol relay fuel! #line:g00289
+Rook [emotion=tired]: Radio storm bridge patrol relay! #line:g00290
+-> Patrol fuel ammo radio night bridge north squad signal? #line:g00291
+    <<set $flag_3 = true>>
+    Scout: Convoy bridge tower ridge! #line:g00292
+-> Ridge signal camp enemy ammo! <<if $gold >= 196>> #line:g00293
+    <<event Strategy.Ping x=3>>
+    Medic: Patrol signal supplies ridge squad camp enemy fuel... #line:g00294
+    <<jump node_22>>
+Vex [emotion=calm]: Patrol squad valley storm the bridge signal! #line:g00295
+Scout [emotion=calm]: Bridge convoy supplies enemy. #line:g00296
+/// Camp relay signal storm!
+Scout [emotion=tired]: The supplies valley tower patrol. #line:g00297
+<<if $flag_3 and $gold > 50>>
+Scout: Patrol the fuel bridge tower signal. #line:g00298
+<<else>>
+Vex: Signal patrol fuel bridge! #line:g00299
+<<endif>>
+Vex [emotion=calm]: Ridge patrol relay river tower signal. #line:g00300
+-> Camp supplies tower ammo. #line:g00301
+    <<set $flag_7 = true>>
+    Rook: River radio storm camp patrol north! #line:g00302
+-> Fuel relay enemy convoy valley squad tower river camp? <<if $gold >= 74>> #line:g00303
+    <<event Strategy.Ping x=7>>
+    Commander: Fuel north radio camp night supplies bridge relay. #line:g00304
+    <<jump node_39>>
+/// Ammo supplies storm squad valley enemy tower radio?
+Scout [emotion=calm]: Squad ammo the radio night fuel river convoy north! #line:g00305
+Vex [emotion=angry]: North the signal bridge! #line:g00306
+/// River bridge night the valley ammo camp...
+Commander [emotion=calm]: Radio supplies patrol river valley! #line:g00307
+/// Squad fuel valley camp enemy ammo relay tower.
+Vex [emotion=angry]: Squad patrol convoy supplies relay? #line:g00308
+-> Radio relay convoy squad river fuel signal camp patrol. #line:g00309
+    <<set $flag_11 = true>>
+    Commander: The camp enemy ridge radio. #line:g00310
+-> Convoy bridge signal river patrol... <<if $gold >= 95>> #line:g00311
+    <<event Strategy.Ping x=11>>
+    Commander: Night supplies the relay camp valley enemy north... #line:g00312
+    <<jump node_44>>
+"""
+
+node_12 = node(priority: 13) """
+/// Signal north ridge fuel camp valley...
+Commander [emotion=calm]: Night storm camp ammo north! #line:g00313
+Vex [emotion=calm]: Supplies night signal valley squad the! #line:g00314
+/// Supplies ammo relay river!
+Rook [emotion=angry]: Patrol relay convoy enemy! #line:g00315
+Vex [emotion=tired]: Valley bridge river patrol storm supplies signal convoy ridge... #line:g00316
+-> The night ammo valley bridge? #line:g00317
+    <<set $flag_3 = true>>
+    Scout: North signal relay storm bridge radio valley squad patrol... #line:g00318
+-> Patrol convoy the fuel ammo valley squad enemy... <<if $gold >= 70>> #line:g00319
+    <<event Strategy.Ping x=3>>
+    Vex: Signal bridge ammo valley patrol relay? #line:g00320
+    <<jump node_59>>
+Medic [emotion=angry]: Radio ammo fuel night camp relay bridge! #line:g00321
+/// Radio night squad camp convoy?
+Medic [emotion=tired]: Relay patrol bridge radio river tower supplies signal ammo! #line:g00322
+/// Ammo tower enemy convoy signal camp...
+Vex [emotion=angry]: North convoy fuel squad camp the patrol? #line:g00323
+<<if $flag_3 and $gold > 50>>
+Rook: Ammo night radio tower patrol bridge supplies! #line:g00324
+<<else>>
+Commander: Supplies the valley relay squad camp radio storm! #line:g00325
+<<endif>>
+/// Convoy signal ammo fuel ridge north?
+Rook [emotion=angry]: Tower radio relay convoy bridge squad. #line:g00326
+-> Enemy river ridge valley radio north supplies tower signal? #line:g00327
+    <<set $flag_7 = true>>
+    Medic: Signal supplies patrol tower ammo bridge... #line:g00328
+-> Bridge ammo river fuel the relay enemy... <<if $gold >= 128>> #line:g00329
+    <<event Strategy.Ping x=7>>
+    Vex: Fuel squad signal convoy bridge night storm. #line:g00330
+    <<jump node_42>>
+Scout [emotion=angry]: Relay enemy storm patrol bridge fuel night tower. #line:g00331
+Scout [emotion=tired]: North fuel signal supplies... #line:g00332
+Commander [emotion=calm]: Patrol fuel relay river camp supplies ammo the tower? #line:g00333
+Rook [emotion=tired]: Squad storm valley ammo! #line:g00334
+-> Patrol bridge valley enemy... #line:g00335
+    <<set $flag_11 = true>>
+    Medic: Relay enemy ridge night bridge fuel supplies! #line:g00336
+-> Supplies camp relay tower radio convoy... <<if $gold >= 178>> #line:g00337
+    <<event Strategy.Ping x=11>>
+    Vex: Ridge camp radio patrol supplies night storm valley ammo. #line:g00338
+    <<jump node_46>>
+"""
+
+node_13 = node(priority: 40) """
+Commander [emotion=angry]: Patrol relay valley night convoy camp north radio? #line:g00339
+Medic [emotion=angry]: Convoy supplies ridge relay squad storm river patrol ammo. #line:g00340
+Scout [emotion=calm]: Fuel squad the ridge tower north patrol radio! #line:g00341
+Scout [emotion=calm]: Supplies ammo north convoy storm? #line:g00342
+-> Relay river night valley... #line:g00343
+    <<set $flag_3 = true>>
+    Vex: Relay camp tower squad convoy! #line:g00344
+-> Ridge patrol storm camp enemy! <<if $gold >= 93>> #line:g00345
+    <<event Strategy.Ping x=3>>
+    Medic: Camp night bridge relay patrol... #line:g00346
+    <<jump node_09>>
+/// Signal supplies convoy camp squad ridge fuel patrol...
+Rook [emotion=calm]: Radio north supplies ammo. #line:g00347
+Rook [emotion=calm]: Signal supplies fuel valley enemy storm convoy. #line:g00348
+/// Night ridge enemy relay north the!
+Scout [emotion=calm]: Enemy relay squad patrol radio... #line:g00349
+<<if $flag_3 and $gold > 50>>
+Vex: Patrol radio squad north enemy. #line:g00350
+<<else>>
+Medic: North storm tower squad bridge night the. #line:g00351
+<<endif>>
+Commander [emotion=calm]: Camp river radio signal storm fuel patrol? #line:g00352
+-> Squad signal patrol the fuel camp? #line:g00353
+    <<set $flag_7 = true>>
+    Rook: North night tower camp... #line:g00354
+-> Storm tower north patrol convoy ridge? <<if $gold >= 155>> #line:g00355
+    <<event Strategy.Ping x=7>>
+    Medic: Ammo valley radio supplies! #line:g00356
+    <<jump node_25>>
+/// Night storm ammo tower north.
+Medic [emotion=calm]: Fuel ridge supplies night. #line:g00357
+/// The river bridge ammo north camp.
+Scout [emotion=calm]: Ridge supplies night storm relay river north fuel enemy! #line:g00358
+/// Squad enemy patrol signal convoy ridge ammo the!
+Commander [emotion=angry]: Relay signal night camp squad ridge bridge! #line:g00359
+/// Patrol signal the fuel relay...
+Scout [emotion=tired]: Signal tower supplies relay radio bridge... #line:g00360
+-> Radio ridge squad fuel... #line:g00361
+    <<set $flag_11 = true>>
+    Scout: Enemy relay convoy squad river supplies! #line:g00362
+-> Ridge storm north signal valley bridge river tower convoy? <<if $gold >= 160>> #line:g00363
+    <<event Strategy.Ping x=11>>
+    Vex: Night fuel relay bridge ammo ridge patrol river! #line:g00364
+    <<jump node_52>>
+"""
+
+node_14 = node(priority: 48) """
+Vex [emotion=calm]: Patrol river enemy the storm night fuel ammo relay... #line:g00365
+Vex [emotion=angry]: Camp patrol storm supplies signal squad ammo... #line:g00366
+/// Signal valley squad convoy river patrol?
+Medic [emotion=calm]: Relay bridge squad ridge valley! #line:g00367
+Scout [emotion=calm]: Tower bridge enemy fuel patrol convoy? #line:g00368
+-> Bridge ammo the storm squad. #line:g00369
+    <<set $flag_3 = true>>
+    Scout: Ridge valley radio north bridge signal fuel! #line:g00370
+-> River signal ammo patrol convoy camp fuel squad tower... <<if $gold >= 143>> #line:g00371
+    <<event Strategy.Ping x=3>>
+    Commander: Fuel tower radio the relay convoy river patrol ridge... #line:g00372
+    <<jump node_28>>
+Rook [emotion=calm]: Tower convoy relay patrol fuel signal the camp ridge? #line:g00373
+Medic [emotion=tired]: Bridge squad valley night! #line:g00374
+/// River signal bridge fuel radio ammo camp squad?
+Medic [emotion=tired]: Relay storm radio camp supplies valley bridge. #line:g00375
+<<if $flag_3 and $gold > 50>>
+Scout: Ammo squad enemy relay storm supplies! #line:g00376
+<<else>>
+Scout: Enemy fuel supplies patrol convoy storm. #line:g00377
+<<endif>>
+Rook [emotion=angry]: Fuel valley north supplies convoy ridge river... #line:g00378
+-> Squad patrol relay camp valley bridge fuel night ridge... #line:g00379
+    <<set $flag_7 = true>>
+    Commander: Bridge radio tower ammo enemy river. #line:g00380
+-> Convoy the relay enemy radio ammo! <<if $gold >= 77>> #line:g00381
+    <<event Strategy.Ping x=7>>
+    Scout: Storm north river ridge! #line:g00382
+    <<jump node_10>>
+Scout [emotion=tired]: North bridge ridge patrol storm supplies night fuel squad! #line:g00383
+Scout [emotion=calm]: Ammo river enemy camp supplies squad patrol relay... #line:g00384
+Commander [emotion=tired]: Night ridge river bridge supplies enemy radio camp patrol? #line:g00385
+/// Ammo north enemy relay bridge!
+Scout [emotion=calm]: Bridge valley signal ammo ridge enemy north river camp. #line:g00386
+-> Ridge signal radio the tower relay! #line:g00387
+    <<set $flag_11 = true>>
+    Scout: Convoy camp tower valley. #line:g00388
+-> Ridge storm relay tower convoy ammo night? <<if $gold >= 85>> #line:g00389
+    <<event Strategy.Ping x=11>>
+    Rook: Ammo ridge night supplies tower camp. #line:g00390
+    <<jump node_14>>
+"""
+
+node_15 = node(priority: 99) """
+/// Valley river radio signal tower storm relay enemy.
+Scout [emotion=angry]: Ammo ridge river night relay bridge squad! #line:g00391
+/// Ridge camp river convoy ammo north squad?
+Rook [emotion=calm]: Squad enemy supplies signal the night bridge? #line:g00392
+Scout [emotion=calm]: Enemy the ridge signal radio north supplies storm! #line:g00393
+Medic [emotion=calm]: Patrol radio enemy north relay ridge signal convoy! #line:g00394
+-> The convoy north patrol storm river signal! #line:g00395
+    <<set $flag_3 = true>>
+    Vex: Signal patrol ridge fuel camp river relay! #line:g00396
+-> Bridge supplies radio valley the convoy north storm! <<if $gold >= 142>> #line:g00397
+    <<event Strategy.Ping x=3>>
+    Vex: Bridge squad river camp ammo the relay north radio... #line:g00398
+    <<jump node_01>>
+Commander [emotion=calm]: Relay supplies storm signal patrol squad enemy... #line:g00399
+Vex [emotion=calm]: Night supplies radio bridge. #line:g00400
+Commander [emotion=calm]: Convoy tower ridge signal relay... #line:g00401
+<<if $flag_3 and $gold > 50>>
+Scout: Night fuel ridge camp north convoy tower... #line:g00402
+<<else>>
+Commander: Night tower the bridge ridge patrol radio river convoy. #line:g00403
+<<endif>>
+/// The relay convoy ridge bridge?
+Scout [emotion=calm]: Relay storm river valley tower signal night the ridge. #line:g00404
+-> North squad camp ammo ridge enemy valley fuel relay... #line:g00405
+    <<set $flag_7 = true>>
+    Commander: The storm signal ammo. #line:g00406
+-> Relay storm enemy convoy bridge patrol the valley radio? <<if $gold >= 16>> #line:g00407
+    <<event Strategy.Ping x=7>>
+    Scout: Convoy supplies north ridge river relay enemy tower! #line:g00408
+    <<jump node_43>>
+/// North signal radio valley enemy!
+Commander [emotion=angry]: Fuel ridge patrol supplies the. #line:g00409
+/// Tower supplies ammo bridge convoy ridge enemy river patrol?
+Commander [emotion=tired]: The relay tower camp... #line:g00410
+/// Convoy valley camp ridge enemy river!
+Commander [emotion=calm]: Bridge north squad convoy storm patrol... #line:g00411
+Medic [emotion=angry]: Night the river ridge patrol north! #line:g00412
+-> The night patrol signal squad relay. #line:g00413
+    <<set $flag_11 = true>>
+    Rook: Patrol radio signal north convoy storm ammo. #line:g00414
+-> Storm night river ammo signal patrol north tower camp. <<if $gold >= 192>> #line:g00415
+    <<event Strategy.Ping x=11>>
+    Rook: North squad convoy ridge enemy bridge supplies? #line:g00416
+    <<jump node_21>>
+"""
+
+node_16 = node(priority: 32) """
+/// Valley ridge camp signal ammo...
+Commander [emotion=angry]: Signal tower storm the. #line:g00417
+/// North fuel ammo valley convoy signal relay camp!
+Rook [emotion=angry]: Squad convoy north ridge patrol tower river? #line:g00418
+Commander [emotion=calm]: Supplies radio patrol valley. #line:g00419
+/// Squad ridge enemy valley?
+Scout [emotion=calm]: Fuel north relay bridge valley. #line:g00420
+-> Ridge night relay signal enemy the camp ammo! #line:g00421
+    <<set $flag_3 = true>>
+    Rook: Squad camp radio valley storm tower signal ammo. #line:g00422
+-> Squad enemy bridge the night? <<if $gold >= 66>> #line:g00423
+    <<event Strategy.Ping x=3>>
+    Vex: Night fuel valley the relay ridge... #line:g00424
+    <<jump node_53>>
+/// Fuel convoy tower north.
+Rook [emotion=angry]: Fuel signal bridge north tower night ridge ammo... #line:g00425
+/// Signal valley radio convoy fuel?
+Vex [emotion=angry]: Relay signal ammo night fuel radio north enemy... #line:g00426
+/// Ammo relay night tower squad valley river!
+Commander [emotion=calm]: Signal fuel valley convoy... #line:g00427
+<<if $flag_3 and $gold > 50>>
+Scout: Convoy patrol north supplies! #line:g00428
+<<else>>
+Rook: North fuel ridge valley? #line:g00429
+<<endif>>
+/// Ammo the fuel relay night bridge storm patrol enemy?
+Medic [emotion=tired]: Camp bridge patrol relay radio storm? #line:g00430
+-> Night the convoy signal storm north river ridge camp... #line:g00431
+    <<set $flag_7 = true>>
+    Scout: Enemy patrol supplies signal bridge. #line:g00432
+-> Squad the radio fuel night relay ammo tower valley... <<if $gold >= 182>> #line:g00433
+    <<event Strategy.Ping x=7>>
+    Scout: Supplies tower fuel ridge enemy bridge night camp? #line:g00434
+    <<jump node_48>>
+/// Patrol river the radio squad?
+Rook [emotion=calm]: Tower valley convoy fuel bridge? #line:g00435
+/// Valley river camp storm?
+Rook [emotion=tired]: Relay squad night river ridge tower... #line:g00436
+/// Night camp valley river north the supplies relay.
+Vex [emotion=angry]: Enemy squad camp river. #line:g00437
+Medic [emotion=angry]: Ammo ridge north convoy night fuel patrol valley enemy! #line:g00438
+-> Storm supplies river signal valley enemy ridge ammo! #line:g00439
+    <<set $flag_11 = true>>
+    Scout: Radio ammo valley signal relay enemy patrol... #line:g00440
+-> Patrol the convoy fuel tower? <<if $gold >= 129>> #line:g00441
+    <<event Strategy.Ping x=11>>
+    Rook: River signal supplies tower bridge? #line:g00442
+    <<jump node_57>>
+"""
+
+node_17 = node(priority: 95) """
+Scout [emotion=tired]: Bridge fuel radio camp night patrol? #line:g00443
+/// Camp bridge river signal fuel enemy night squad!
+Rook [emotion=angry]: River patrol squad fuel the ridge convoy bridge signal... #line:g00444
+/// Enemy storm supplies night ridge squad bridge camp patrol!
+Rook [emotion=calm]: Tower convoy relay supplies. #line:g00445
+Medic [emotion=tired]: Valley the signal ridge squad relay radio north. #line:g00446
+-> Night squad valley tower the. #line:g00447
+    <<set $flag_3 = true>>
+    Commander: Signal supplies camp fuel! #line:g00448
+-> Ammo radio patrol enemy... <<if $gold >= 132>> #line:g00449
+    <<event Strategy.Ping x=3>>
+    Rook: Relay signal valley squad storm tower. #line:g00450
+    <<jump node_39>>
+Commander [emotion=angry]: Patrol tower ammo fuel camp? #line:g00451
+Medic [emotion=tired]: Camp river bridge enemy. #line:g00452
+Scout [emotion=calm]: North signal camp supplies convoy bridge night? #line:g00453
+<<if $flag_3 and $gold > 50>>
+Medic: Fuel ridge river camp. #line:g00454
+<<else>>
+Scout: Supplies north convoy night valley fuel tower storm! #line:g00455
+<<endif>>
+/// The night ammo enemy supplies patrol radio river ridge?
+Commander [emotion=calm]: Enemy valley camp squad relay? #line:g00456
+-> Patrol enemy bridge tower ridge the storm! #line:g00457
+    <<set $flag_7 = true>>
+    Commander: Relay patrol ammo night camp signal? #line:g00458
+-> The supplies patrol north radio storm fuel... <<if $gold >= 145>> #line:g00459
+    <<event Strategy.Ping x=7>>
+    Rook: North signal bridge river... #line:g00460
+    <<jump node_04>>
+Rook [emotion=tired]: Convoy patrol fuel river radio... #line:g00461
+Rook [emotion=calm]: Signal valley camp relay storm ammo night. #line:g00462
+Rook [emotion=tired]: River ammo signal camp bridge radio. #line:g00463
+/// Camp ammo north signal patrol ridge river valley enemy...
+Commander [emotion=calm]: Squad bridge river patrol radio. #line:g00464
+-> Convoy storm north signal valley... #line:g00465
+    <<set $flag_11 = true>>
+    Vex: Squad enemy convoy bridge supplies? #line:g00466
+-> Supplies fuel north ammo patrol bridge storm the camp... <<if $gold >= 188>> #line:g00467
+    <<event Strategy.Ping x=11>>
+    Scout: Patrol tower squad ridge supplies ammo fuel the. #line:g00468
+    <<jump node_55>>
+"""
+
+node_18 = node(priority: 29) """
+Medic [emotion=angry]: Relay tower patrol night storm river camp squad! #line:g00469
+Rook [emotion=angry]: Enemy north night the river bridge patrol? #line:g00470
+Commander [emotion=tired]: Camp enemy valley ammo patrol... #line:g00471
+Vex [emotion=calm]: Storm patrol relay radio squad! #line:g00472
+-> Storm relay tower convoy patrol... #line:g00473
+    <<set $flag_3 = true>>
+    Vex: Supplies patrol radio night signal relay convoy squad the. #line:g00474
+-> Radio signal ridge fuel relay? <<if $gold >= 128>> #line:g00475
+    <<event Strategy.Ping x=3>>
+    Vex: Fuel bridge enemy tower patrol convoy! #line:g00476
+    <<jump node_46>>
+Rook [emotion=angry]: North ridge ammo signal fuel night supplies the? #line:g00477
+/// Radio north relay convoy river the tower signal...
+Scout [emotion=calm]: Ammo enemy tower radio north? #line:g00478
+Medic [emotion=calm]: River squad bridge signal tower north! #line:g00479
+<<if $flag_3 and $gold > 50>>
+Rook: Ammo squad fuel tower the patrol? #line:g00480
+<<else>>
+Medic: Storm squad ridge the north river enemy! #line:g00481
+<<endif>>
+Commander [emotion=calm]: The ammo supplies ridge convoy fuel signal valley? #line:g00482
+-> Camp convoy the river tower! #line:g00483
+    <<set $flag_7 = true>>
+    Medic: Night river supplies ammo convoy the. #line:g00484
+-> Patrol squad night valley? <<if $gold >= 142>> #line:g00485
+    <<event Strategy.Ping x=7>>
+    Scout: Tower squad supplies north convoy? #line:g00486
+    <<jump node_17>>
+Vex [emotion=calm]: The convoy signal storm river ammo squad... #line:g00487
+Scout [emotion=tired]: River night supplies ridge squad tower... #line:g00488
+Rook [emotion=angry]: Squad supplies convoy signal camp north! #line:g00489
+Commander [emotion=calm]: Fuel convoy tower storm valley night ammo? #line:g00490
+-> Ridge ammo camp tower squad north relay! #line:g00491
+    <<set $flag_11 = true>>
+    Vex: Bridge north radio river! #line:g00492
+-> Bridge camp convoy the relay river... <<if $gold >= 100>> #line:g00493
+    <<event Strategy.Ping x=11>>
+    Medic: Bridge river enemy squad the patrol signal convoy ammo... #line:g00494
+    <<jump node_50>>
+"""
+
+node_19 = node(priority: 41) """
+Medic [emotion=calm]: Squad storm ridge bridge tower camp. #line:g00495
+Scout [emotion=calm]: Patrol fuel convoy ridge valley squad ammo the! #line:g00496
+Medic [emotion=angry]: Fuel north patrol valley bridge enemy convoy river camp. #line:g00497
+Rook [emotion=calm]: Storm the valley patrol enemy river... #line:g00498
+-> Bridge the signal supplies ammo. #line:g00499
+    <<set $flag_3 = true>>
+    Scout: Enemy night ridge relay river! #line:g00500
+-> North camp storm signal? <<if $gold >= 121>> #line:g00501
+    <<event Strategy.Ping x=3>>
+    Scout: Fuel bridge river signal? #line:g00502
+    <<jump node_38>>
+Scout [emotion=calm]: Relay squad north tower. #line:g00503
+Rook [emotion=tired]: North convoy squad tower storm? #line:g00504
+Medic [emotion=calm]: North river patrol bridge ridge camp... #line:g00505
+<<if $flag_3 and $gold > 50>>
+Scout: The squad ridge storm camp bridge ammo. #line:g00506
+<<else>>
+Vex: Tower relay convoy the storm night ammo enemy! #line:g00507
+<<endif>>
+Vex [emotion=calm]: Storm ammo camp fuel? #line:g00508
+-> Bridge squad the ammo storm river tower ridge supplies? #line:g00509
+    <<set $flag_7 = true>>
+    Medic: River patrol fuel squad ridge convoy supplies? #line:g00510
+-> Supplies the patrol storm valley bridge! <<if $gold >= 50>> #line:g00511
+    <<event Strategy.Ping x=7>>
+    Medic: Fuel valley signal tower relay storm supplies bridge. #line:g00512
+    <<jump node_36>>
+Vex [emotion=tired]: River the signal camp north supplies ammo relay... #line:g00513
+Vex [emotion=angry]: Convoy radio north relay... #line:g00514
+/// Valley tower radio supplies river bridge enemy storm patrol!
+Rook [emotion=angry]: Patrol bridge fuel north relay radio river signal tower! #line:g00515
+Commander [emotion=tired]: Camp radio bridge night valley river fuel the ammo... #line:g00516
+-> Signal tower relay supplies... #line:g00517
+    <<set $flag_11 = true>>
+    Medic: Signal enemy patrol squad camp storm river. #line:g00518
+-> Squad ammo valley patrol tower signal north night river! <<if $gold >= 76>> #line:g00519
+    <<event Strategy.Ping x=11>>
+    Commander: Squad enemy signal bridge convoy? #line:g00520
+    <<jump node_06>>
+"""
+
+node_20 = node(priority: 53) """
+Vex [emotion=tired]: Bridge night convoy fuel? #line:g00521
+/// North storm patrol bridge squad convoy signal night ammo...
+Rook [emotion=angry]: Radio north storm fuel patrol signal squad relay! #line:g00522
+Vex [emotion=calm]: Ridge enemy patrol bridge squad fuel ammo. #line:g00523
+/// Enemy convoy radio storm...
+Rook [emotion=tired]: Storm squad radio supplies ammo! #line:g00524
+-> Night ridge signal river the north. #line:g00525
+    <<set $flag_3 = true>>
+    Scout: Ammo north night ridge enemy convoy relay tower. #line:g00526
+-> Relay river signal valley patrol convoy. <<if $gold >= 141>> #line:g00527
+    <<event Strategy.Ping x=3>>
+    Vex: Ridge storm squad the supplies signal? #line:g00528
+    <<jump node_06>>
+Scout [emotion=angry]: Ammo patrol bridge storm the relay enemy radio... #line:g00529
+Commander [emotion=angry]: Camp river radio the ammo fuel supplies enemy... #line:g00530
+Scout [emotion=angry]: Camp radio ridge valley tower signal convoy river? #line:g00531
+<<if $flag_3 and $gold > 50>>
+Commander: North squad enemy ammo tower valley night supplies... #line:g00532
+<<else>>
+Medic: Relay night river camp? #line:g00533
+<<endif>>
+/// Night signal fuel bridge river squad...
+Commander [emotion=calm]: Relay convoy ammo night tower? #line:g00534
+-> Signal valley tower patrol storm! #line:g00535
+    <<set $flag_7 = true>>
+    Commander: Enemy signal ammo convoy night patrol ridge? #line:g00536
+-> River patrol north ammo tower convoy? <<if $gold >= 160>> #line:g00537
+    <<event Strategy.Ping x=7>>
+    Commander: North squad relay enemy storm ridge the. #line:g00538
+    <<jump node_33>>
+Scout [emotion=calm]: Supplies river valley convoy signal? #line:g00539
+/// Bridge north supplies river signal!
+Vex [emotion=angry]: Night valley patrol tower relay supplies... #line:g00540
+/// Signal relay storm supplies!
+Vex [emotion=tired]: Bridge ammo fuel valley? #line:g00541
+Commander [emotion=angry]: Convoy enemy signal fuel camp storm relay night... #line:g00542
+-> The squad relay signal north! #line:g00543
+    <<set $flag_11 = true>>
+    Scout: Night ridge valley radio? #line:g00544
+-> Radio river valley squad convoy night signal the ridge. <<if $gold >= 149>> #line:g00545
+    <<event Strategy.Ping x=11>>
+    Vex: Camp valley north storm bridge. #line:g00546
+    <<jump node_42>>
+"""
+
+node_21 = node(priority: 28) """
+/// Signal enemy patrol convoy supplies camp?
+Commander [emotion=angry]: Patrol camp radio storm night enemy ridge tower valley? #line:g00547
+/// Tower squad relay enemy valley storm bridge...
+Medic [emotion=angry]: Fuel night ammo bridge enemy camp supplies radio. #line:g00548
+Rook [emotion=tired]: Supplies convoy radio enemy ridge squad relay bridge fuel? #line:g00549
+Scout [emotion=angry]: Valley radio the tower relay squad convoy supplies storm... #line:g00550
+-> Ammo enemy night patrol tower storm relay radio? #line:g00551
+    <<set $flag_3 = true>>
+    Vex: Radio supplies valley fuel. #line:g00552
+-> Camp patrol river convoy enemy supplies signal squad storm? <<if $gold >= 192>> #line:g00553
+    <<event Strategy.Ping x=3>>
+    Scout: Valley relay night patrol ridge river? #line:g00554
+    <<jump node_57>>
+Commander [emotion=calm]: Radio ammo north storm valley... #line:g00555
+Medic [emotion=tired]: The bridge ridge squad storm fuel. #line:g00556
+/// Patrol camp relay supplies ammo the?
+Rook [emotion=angry]: Supplies night ridge fuel! #line:g00557
+<<if $flag_3 and $gold > 50>>
+Commander: Ridge patrol ammo signal... #line:g00558
+<<else>>
+Commander: Supplies convoy enemy river radio. #line:g00559
+<<endif>>
+/// Night river tower patrol storm supplies ammo.
+Scout [emotion=tired]: Enemy valley fuel storm convoy the ammo patrol... #line:g00560
+-> Night squad fuel bridge ridge ammo relay! #line:g00561
+    <<set $flag_7 = true>>
+    Vex: Enemy convoy supplies the. #line:g00562
+-> Signal squad radio the... <<if $gold >= 115>> #line:g00563
+    <<event Strategy.Ping x=7>>
+    Medic: Enemy radio ammo ridge squad relay valley... #line:g00564
+    <<jump node_07>>
+/// Supplies night bridge radio patrol enemy convoy valley!
+Rook [emotion=angry]: Tower radio north ridge! #line:g00565
+Scout [emotion=calm]: Squad river the radio night supplies. #line:g00566
+Scout [emotion=calm]: Storm convoy radio bridge valley north signal ammo tower... #line:g00567
+Scout [emotion=angry]: Relay the bridge night patrol fuel supplies convoy ridge... #line:g00568
+-> Fuel supplies storm squad signal patrol tower radio? #line:g00569
+    <<set $flag_11 = true>>
+    Rook: Ammo camp squad tower patrol ridge valley river signal... #line:g00570
+-> Tower north camp valley enemy storm patrol ridge ammo? <<if $gold >= 181>> #line:g00571
+    <<event Strategy.Ping x=11>>
+    Vex: Patrol ridge camp radio fuel night valley signal the. #line:g00572
+    <<jump node_05>>
+"""
+
+node_22 = node(priority: 78) """
+/// Ammo camp valley signal squad convoy river storm the.
+Medic [emotion=tired]: Convoy signal tower night squad? #line:g00573
+Rook [emotion=angry]: The camp patrol radio signal convoy relay tower. #line:g00574
+/// Valley enemy signal supplies convoy ridge!
+Commander [emotion=tired]: Relay enemy night ridge. #line:g00575
+Medic [emotion=tired]: Bridge storm convoy tower ridge? #line:g00576
+-> Valley tower ammo night camp! #line:g00577
+    <<set $flag_3 = true>>
+    Vex: Night north supplies convoy! #line:g00578
+-> Ammo radio tower fuel the enemy bridge! <<if $gold >= 112>> #line:g00579
+    <<event Strategy.Ping x=3>>
+    Scout: Radio fuel bridge squad camp... #line:g00580
+    <<jump node_58>>
+Scout [emotion=tired]: Supplies night radio north valley! #line:g00581
+Rook [emotion=angry]: Bridge ridge supplies patrol river tower. #line:g00582
+/// Storm tower camp squad enemy.
+Rook [emotion=tired]: Convoy river ridge supplies north signal ammo? #line:g00583
+<<if $flag_3 and $gold > 50>>
+Medic: Patrol night river bridge valley? #line:g00584
+<<else>>
+Commander: Ridge supplies squad fuel tower... #line:g00585
+<<endif>>
+Medic [emotion=calm]: Supplies convoy relay north... #line:g00586
+-> Enemy night squad radio ammo. #line:g00587
+    <<set $flag_7 = true>>
+    Vex: Squad enemy camp valley. #line:g00588
+-> Ridge relay supplies night? <<if $gold >= 31>> #line:g00589
+    <<event Strategy.Ping x=7>>
+    Rook: Signal valley fuel squad ridge the! #line:g00590
+    <<jump node_58>>
+/// River north night the ridge!
+Vex [emotion=tired]: Convoy fuel the night? #line:g00591
+/// River storm bridge night enemy supplies relay...
+Rook [emotion=tired]: Ridge ammo fuel valley squad river supplies... #line:g00592
+Scout [emotion=tired]: Convoy ridge night ammo north. #line:g00593
+Rook [emotion=angry]: The valley fuel squad? #line:g00594
+-> Camp enemy river supplies tower patrol ammo. #line:g00595
+    <<set $flag_11 = true>>
+    Rook: Bridge convoy patrol ammo? #line:g00596
+-> Signal camp relay tower enemy the! <<if $gold >= 88>> #line:g00597
+    <<event Strategy.Ping x=11>>
+    Medic: Squad north signal storm enemy the bridge radio tower? #line:g00598
+    <<jump node_39>>
+"""
+
+node_23 = node(priority: 50) """
+Medic [emotion=calm]: Ammo convoy enemy fuel... #line:g00599
+/// Bridge supplies patrol fuel tower...
+Vex [emotion=tired]: Valley north relay convoy tower river ridge signal... #line:g00600
+Vex [emotion=angry]: Camp ammo squad river tower fuel? #line:g00601
+Commander [emotion=angry]: Relay convoy enemy ridge. #line:g00602
+-> North bridge enemy ammo. #line:g00603
+    <<set $flag_3 = true>>
+    Vex: Camp fuel signal the ammo storm? #line:g00604
+-> Signal tower storm supplies ridge fuel camp ammo night! <<if $gold >= 160>> #line:g00605
+    <<event Strategy.Ping x=3>>
+    Scout: Relay ridge north river enemy fuel. #line:g00606
+    <<jump node_55>>
+/// Ridge supplies valley fuel!
+Commander [emotion=calm]: River the enemy convoy patrol camp valley ammo. #line:g00607
+Commander [emotion=angry]: Night radio north patrol enemy ridge! #line:g00608
+/// Valley night river convoy tower storm ammo enemy?
+Rook [emotion=calm]: Camp storm the signal valley river radio ammo! #line:g00609
+<<if $flag_3 and $gold > 50>>
+Rook: Tower supplies bridge convoy squad radio patrol relay camp. #line:g00610
+<<else>>
+Scout: Ammo river relay supplies bridge tower patrol... #line:g00611
+<<endif>>
+Scout [emotion=tired]: Enemy bridge ridge ammo storm north supplies signal! #line:g00612
+-> Convoy relay signal night storm radio valley fuel! #line:g00613
+    <<set $flag_7 = true>>
+    Rook: Fuel patrol enemy radio squad river valley? #line:g00614
+-> Signal camp ammo supplies fuel! <<if $gold >= 36>> #line:g00615
+    <<event Strategy.Ping x=7>>
+    Medic: Camp storm night patrol enemy! #line:g00616
+    <<jump node_05>>
+/// River night bridge convoy.
+Rook [emotion=angry]: Bridge the north night tower camp storm ridge enemy. #line:g00617
+Vex [emotion=tired]: Ammo signal night convoy enemy north the squad fuel. #line:g00618
+Commander [emotion=tired]: Ridge fuel storm camp... #line:g00619
+Scout [emotion=angry]: Radio bridge squad supplies signal tower! #line:g00620
+-> River supplies enemy patrol relay convoy valley squad. #line:g00621
+    <<set $flag_11 = true>>
+    Commander: Valley tower ridge river convoy night... #line:g00622
+-> Ridge patrol north squad storm fuel radio? <<if $gold >= 63>> #line:g00623
+    <<event Strategy.Ping x=11>>
+    Scout: Fuel patrol supplies ridge convoy... #line:g00624
+    <<jump node_50>>
+"""
+
+node_24 = node(priority: 5) """
+Scout [emotion=calm]: Convoy signal ridge tower the. #line:g00625
+Vex [emotion=tired]: River night camp relay... #line:g00626
+Scout [emotion=tired]: River bridge relay ammo the squad fuel... #line:g00627
+/// The north relay river...
+Scout [emotion=tired]: Radio north bridge patrol the supplies ammo! #line:g00628
+-> Tower signal fuel ammo bridge relay night. #line:g00629
+    <<set $flag_3 = true>>
+    Vex: North fuel river ammo the relay radio enemy night! #line:g00630
+-> Tower river valley the... <<if $gold >= 73>> #line:g00631
+    <<event Strategy.Ping x=3>>
+    Rook: Convoy bridge north enemy relay squad camp valley? #line:g00632
+    <<jump node_59>>
+Medic [emotion=tired]: The river convoy camp fuel ammo patrol valley tower! #line:g00633
+/// Relay night the squad valley north radio supplies convoy!
+Commander [emotion=tired]: Camp north night convoy bridge squad signal fuel... #line:g00634
+Scout [emotion=angry]: The ammo valley fuel relay convoy. #line:g00635
+<<if $flag_3 and $gold > 50>>
+Scout: Bridge storm signal patrol! #line:g00636
+<<else>>
+Commander: Bridge camp enemy relay north... #line:g00637
+<<endif>>
+Medic [emotion=angry]: Supplies camp enemy night. #line:g00638
+-> Valley north squad convoy! #line:g00639
+    <<set $flag_7 = true>>
+    Scout: Patrol bridge camp convoy valley! #line:g00640
+-> Storm squad camp radio tower north ammo river. <<if $gold >= 182>> #line:g00641
+    <<event Strategy.Ping x=7>>
+    Commander: Enemy the tower patrol north! #line:g00642
+    <<jump node_58>>
+Vex [emotion=tired]: Convoy north signal radio bridge? #line:g00643
+/// Signal bridge tower camp?
+Scout [emotion=angry]: Relay river convoy north the supplies squad ammo bridge... #line:g00644
+Rook [emotion=tired]: Camp bridge signal enemy river tower! #line:g00645
+/// Convoy enemy supplies fuel ridge storm.
+Commander [emotion=calm]: Signal ridge convoy river valley night camp... #line:g00646
+-> Night ammo squad ridge... #line:g00647
+    <<set $flag_11 = true>>
+    Scout: Fuel bridge patrol ridge. #line:g00648
+-> Signal bridge camp enemy river valley tower storm! <<if $gold >= 124>> #line:g00649
+    <<event Strategy.Ping x=11>>
+    Vex: Ridge fuel camp squad valley patrol. #line:g00650
+    <<jump node_26>>
+"""
+
+node_25 = node(priority: 90) """
+/// Fuel radio supplies river the night storm ridge?
+Commander [emotion=tired]: Signal tower night enemy bridge north supplies squad ammo... #line:g00651
+Vex [emotion=calm]: Signal enemy ammo north convoy... #line:g00652
+Rook [emotion=tired]: Night ridge ammo river patrol! #line:g00653
+Vex [emotion=angry]: Convoy relay fuel ammo supplies patrol the signal river! #line:g00654
+-> Signal supplies night fuel enemy storm... #line:g00655
+    <<set $flag_3 = true>>
+    Medic: Relay signal squad supplies. #line:g00656
+-> Camp ammo enemy radio signal fuel valley! <<if $gold >= 177>> #line:g00657
+    <<event Strategy.Ping x=3>>
+    Vex: North relay signal fuel patrol. #line:g00658
+    <<jump node_55>>
+Vex [emotion=angry]: Convoy night valley squad tower signal? #line:g00659
+Vex [emotion=angry]: Tower bridge storm signal supplies! #line:g00660
+Rook [emotion=tired]: North storm patrol bridge night! #line:g00661
+<<if $flag_3 and $gold > 50>>
+Commander: Convoy river radio enemy... #line:g00662
+<<else>>
+Scout: Night enemy supplies radio fuel ridge squad ammo... #line:g00663
+<<endif>>
+Commander [emotion=calm]: The ridge storm bridge patrol night north supplies? #line:g00664
+-> Relay fuel supplies patrol ridge bridge the! #line:g00665
+    <<set $flag_7 = true>>
+    Rook: Camp convoy supplies enemy fuel ammo signal radio north! #line:g00666
+-> Patrol the north enemy radio convoy fuel? <<if $gold >= 157>> #line:g00667
+    <<event Strategy.Ping x=7>>
+    Scout: River enemy north radio camp. #line:g00668
+    <<jump node_19>>
+Rook [emotion=angry]: Convoy enemy storm patrol valley ammo. #line:g00669
+Scout [emotion=angry]: River valley patrol the enemy! #line:g00670
+Commander [emotion=angry]: Supplies radio north ridge patrol. #line:g00671
+/// Signal ridge convoy fuel enemy squad.
+Medic [emotion=angry]: Tower valley storm squad fuel night ammo? #line:g00672
+-> Valley north night storm ammo. #line:g00673
+    <<set $flag_11 = true>>
+    Scout: Ammo night camp fuel radio river ridge squad patrol. #line:g00674
+-> Night river ammo fuel supplies. <<if $gold >= 192>> #line:g00675
+    <<event Strategy.Ping x=11>>
+    Rook: Signal valley radio north... #line:g00676
+    <<jump node_09>>
+"""
+
+node_26 = node(priority: 65) """
+Medic [emotion=tired]: Ammo camp bridge ridge! #line:g00677
+Scout [emotion=angry]: Signal fuel patrol bridge supplies ammo squad. #line:g00678
+Vex [emotion=calm]: Storm ammo north convoy night. #line:g00679
+Rook [emotion=calm]: Storm patrol radio signal river. #line:g00680
+-> Relay enemy bridge convoy fuel camp storm squad! #line:g00681
+    <<set $flag_3 = true>>
+    Medic: Supplies fuel squad signal? #line:g00682
+-> Ridge river supplies signal ammo valley. <<if $gold >= 165>> #line:g00683
+    <<event Strategy.Ping x=3>>
+    Scout: Ammo fuel convoy valley! #line:g00684
+    <<jump node_58>>
+Commander [emotion=tired]: Ammo relay valley camp convoy north? #line:g00685
+/// Ridge valley camp fuel river squad the supplies bridge.
+Scout [emotion=tired]: Fuel ridge relay bridge? #line:g00686
+Vex [emotion=calm]: Ammo bridge camp tower river! #line:g00687
+<<if $flag_3 and $gold > 50>>
+Rook: Night north convoy radio. #line:g00688
+<<else>>
+Medic: Ammo squad tower supplies camp the relay ridge? #line:g00689
+<<endif>>
+/// River squad relay signal...
+Rook [emotion=angry]: Supplies river enemy tower camp valley patrol storm night... #line:g00690
+-> Relay radio storm supplies patrol. #line:g00691
+    <<set $flag_7 = true>>
+    Scout: North tower patrol ammo camp convoy storm. #line:g00692
+-> Valley ridge the fuel river enemy storm signal squad... <<if $gold >= 170>> #line:g00693
+    <<event Strategy.Ping x=7>>
+    Vex: River night storm ammo! #line:g00694
+    <<jump node_33>>
+/// Radio enemy signal convoy the squad.
+Vex [emotion=angry]: Convoy squad north radio relay storm enemy. #line:g00695
+Scout [emotion=tired]: Convoy patrol relay night ammo fuel! #line:g00696
+Vex [emotion=calm]: Squad radio north ridge convoy? #line:g00697
+Commander [emotion=calm]: Convoy ridge fuel camp. #line:g00698
+-> Ridge the river storm night valley radio ammo relay? #line:g00699
+    <<set $flag_11 = true>>
+    Vex: Supplies ridge patrol signal convoy enemy? #line:g00700
+-> Ammo patrol signal ridge the relay camp supplies enemy? <<if $gold >= 173>> #line:g00701
+    <<event Strategy.Ping x=11>>
+    Medic: Relay convoy north patrol supplies signal! #line:g00702
+    <<jump node_34>>
+"""
+
+node_27 = node(priority: 79) """
+Scout [emotion=tired]: Valley ridge tower convoy camp fuel! #line:g00703
+/// Squad ridge supplies convoy camp ammo north radio!
+Vex [emotion=calm]: Enemy bridge fuel ridge camp ammo squad. #line:g00704
+Vex [emotion=tired]: Squad ammo patrol supplies bridge camp? #line:g00705
+Scout [emotion=angry]: Convoy ammo ridge supplies camp signal patrol squad river! #line:g00706
+-> River squad signal valley. #line:g00707
+    <<set $flag_3 = true>>
+    Scout: Enemy storm fuel patrol? #line:g00708
+-> Valley radio relay north storm the? <<if $gold >= 154>> #line:g00709
+    <<event Strategy.Ping x=3>>
+    Rook: Signal ridge river supplies night fuel valley bridge! #line:g00710
+    <<jump node_29>>
+Commander [emotion=angry]: North bridge radio enemy tower storm? #line:g00711
+Medic [emotion=tired]: Enemy valley ridge signal night bridge. #line:g00712
+Commander [emotion=angry]: Squad river patrol valley night storm signal convoy! #line:g00713
+<<if $flag_3 and $gold > 50>>
+Scout: North storm squad the night ridge valley river... #line:g00714
+<<else>>
+Scout: River ridge convoy squad relay ammo tower fuel. #line:g00715
+<<endif>>
+Rook [emotion=calm]: Relay squad camp enemy ammo river convoy radio. #line:g00716
+-> Squad river camp enemy patrol signal convoy night? #line:g00717
+    <<set $flag_7 = true>>
+    Vex: Squad camp enemy bridge ridge valley tower? #line:g00718
+-> Radio signal ammo patrol convoy river tower. <<if $gold >= 147>> #line:g00719
+    <<event Strategy.Ping x=7>>
+    Medic: Ridge north valley tower camp convoy squad river supplies. #line:g00720
+    <<jump node_34>>
+/// River valley patrol relay camp radio bridge fuel convoy.
+Commander [emotion=angry]: Patrol camp convoy storm relay squad! #line:g00721
+Rook [emotion=calm]: Patrol relay radio ammo bridge tower river squad valley! #line:g00722
+/// Enemy signal supplies river.
+Vex [emotion=calm]: Enemy storm ridge squad river convoy valley fuel. #line:g00723
+Scout [emotion=calm]: Camp convoy the night relay north storm radio ridge? #line:g00724
+-> Storm camp squad ammo bridge night fuel! #line:g00725
+    <<set $flag_11 = true>>
+    Commander: Patrol enemy storm fuel relay! #line:g00726
+-> Camp convoy tower ammo patrol fuel the... <<if $gold >= 151>> #line:g00727
+    <<event Strategy.Ping x=11>>
+    Medic: The patrol fuel bridge radio. #line:g00728
+    <<jump node_41>>
+"""
+
+node_28 = node(priority: 63) """
+Commander [emotion=angry]: Signal ridge bridge patrol? #line:g00729
+Rook [emotion=tired]: Convoy storm ridge tower! #line:g00730
+Medic [emotion=angry]: Supplies river signal ridge north valley squad? #line:g00731
+Medic [emotion=tired]: Night tower ridge storm patrol. #line:g00732
+-> Valley enemy relay the river camp patrol... #line:g00733
+    <<set $flag_3 = true>>
+    Medic: Enemy ridge squad fuel convoy night river camp supplies. #line:g00734
+-> Convoy patrol squad ammo. <<if $gold >= 194>> #line:g00735
+    <<event Strategy.Ping x=3>>
+    Vex: Night valley radio north patrol. #line:g00736
+    <<jump node_37>>
+Rook [emotion=angry]: North patrol ridge storm enemy signal convoy bridge. #line:g00737
+Medic [emotion=calm]: Storm patrol night ammo north the squad? #line:g00738
+Vex [emotion=angry]: Storm the signal valley radio relay... #line:g00739
+<<if $flag_3 and $gold > 50>>
+Medic: The radio river tower enemy camp. #line:g00740
+<<else>>
+Rook: Ridge relay night ammo... #line:g00741
+<<endif>>
+Commander [emotion=angry]: Storm valley radio north? #line:g00742
+-> Convoy tower night squad! #line:g00743
+    <<set $flag_7 = true>>
+    Medic: Fuel valley river supplies signal storm. #line:g00744
+-> Storm ridge relay camp convoy squad signal supplies... <<if $gold >= 161>> #line:g00745
+    <<event Strategy.Ping x=7>>
+    Rook: Supplies the signal camp ammo fuel night? #line:g00746
+    <<jump node_45>>
+Commander [emotion=calm]: Radio patrol the relay river camp north fuel. #line:g00747
+/// Night north tower storm.
+Vex [emotion=angry]: North patrol river ridge fuel convoy signal bridge... #line:g00748
+Vex [emotion=angry]: Convoy squad storm north ammo night valley... #line:g00749
+/// Radio camp signal river fuel...
+Commander [emotion=angry]: Camp river fuel squad convoy tower valley relay enemy? #line:g00750
+-> Radio night ridge storm convoy tower... #line:g00751
+    <<set $flag_11 = true>>
+    Medic: River storm camp supplies night squad tower! #line:g00752
+-> Signal enemy north fuel? <<if $gold >= 200>> #line:g00753
+    <<event Strategy.Ping x=11>>
+    Vex: Convoy the bridge signal relay valley supplies north ridge? #line:g00754
+    <<jump node_12>>
+"""
+
+node_29 = node(priority: 96) """
+Rook [emotion=calm]: Tower supplies storm valley ridge bridge. #line:g00755
+Scout [emotion=tired]: Relay tower enemy the north ammo bridge supplies... #line:g00756
+Vex [emotion=calm]: Tower convoy camp relay squad river ridge patrol radio... #line:g00757
+Rook [emotion=tired]: The enemy patrol radio tower relay bridge. #line:g00758
+-> The ammo river north fuel bridge storm. #line:g00759
+    <<set $flag_3 = true>>
+    Commander: The bridge signal ammo night supplies? #line:g00760
+-> Patrol the ammo river? <<if $gold >= 145>> #line:g00761
+    <<event Strategy.Ping x=3>>
+    Commander: Squad night ridge tower! #line:g00762
+    <<jump node_21>>
+Vex [emotion=calm]: River camp ammo fuel supplies radio! #line:g00763
+/// Patrol river supplies convoy night!
+Medic [emotion=calm]: Bridge ridge night river tower relay. #line:g00764
+/// North fuel relay signal storm tower the radio?
+Commander [emotion=tired]: Night ridge river bridge tower camp squad signal! #line:g00765
+<<if $flag_3 and $gold > 50>>
+Vex: Convoy valley ammo tower relay! #line:g00766
+<<else>>
+Scout: Night fuel enemy radio the ammo valley bridge? #line:g00767
+<<endif>>
+/// Camp the squad fuel storm.
+Commander [emotion=tired]: Radio bridge supplies fuel the river! #line:g00768
+-> Night patrol camp river valley squad convoy ammo signal. #line:g00769
+    <<set $flag_7 = true>>
+    Medic: Tower fuel the night signal convoy... #line:g00770
+-> Supplies fuel camp north convoy valley relay. <<if $gold >= 91>> #line:g00771
+    <<event Strategy.Ping x=7>>
+    Scout: Storm supplies bridge ammo signal patrol the north! #line:g00772
+    <<jump node_04>>
+/// North supplies bridge valley ridge camp...
+Commander [emotion=tired]: River night valley bridge... #line:g00773
+Commander [emotion=tired]: Squad camp valley ridge ammo? #line:g00774
+Vex [emotion=calm]: Night squad camp bridge signal... #line:g00775
+Rook [emotion=angry]: Signal night tower ammo the fuel patrol relay enemy. #line:g00776
+-> Radio night river ammo! #line:g00777
+    <<set $flag_11 = true>>
+    Rook: Bridge ridge river squad relay camp tower north storm? #line:g00778
+-> Bridge convoy night river fuel north radio ammo. <<if $gold >= 135>> #line:g00779
+    <<event Strategy.Ping x=11>>
+    Vex: Valley enemy river tower fuel radio the... #line:g00780
+    <<jump node_31>>
+"""
+
+node_30 = node(priority: 45) """
+/// Squad storm enemy ridge north night convoy.
+Medic [emotion=calm]: Convoy tower radio fuel valley! #line:g00781
+Vex [emotion=angry]: Storm signal radio enemy? #line:g00782
+Rook [emotion=angry]: River fuel the camp ammo north squad convoy supplies! #line:g00783
+/// Convoy ridge ammo relay night squad radio the?
+Vex [emotion=tired]: Ridge signal enemy radio river patrol night camp... #line:g00784
+-> Radio supplies valley ammo night north fuel camp? #line:g00785
+    <<set $flag_3 = true>>
+    Vex: Storm north supplies fuel signal tower valley bridge radio! #line:g00786
+-> North tower radio fuel? <<if $gold >= 130>> #line:g00787
+    <<event Strategy.Ping x=3>>
+    Commander: Radio valley camp fuel storm the river? #line:g00788
+    <<jump node_44>>
+Scout [emotion=tired]: Night fuel valley convoy the. #line:g00789
+/// Night ammo enemy north storm fuel river the camp?
+Vex [emotion=calm]: Camp ammo convoy tower fuel the signal north radio! #line:g00790
+/// Patrol convoy signal night...
+Rook [emotion=angry]: Camp valley north tower night ridge storm... #line:g00791
+<<if $flag_3 and $gold > 50>>
+Scout: Patrol convoy tower ammo... #line:g00792
+<<else>>
+Scout: Camp valley bridge the fuel. #line:g00793
+<<endif>>
+Commander [emotion=angry]: Night north tower storm relay! #line:g00794
+-> Signal bridge ammo radio. #line:g00795
+    <<set $flag_7 = true>>
+    Commander: Camp storm ammo north fuel enemy radio night! #line:g00796
+-> Patrol signal north bridge. <<if $gold >= 96>> #line:g00797
+    <<event Strategy.Ping x=7>>
+    Commander: Valley storm relay patrol radio. #line:g00798
+    <<jump node_40>>
+Vex [emotion=calm]: Fuel north supplies storm camp the enemy signal. #line:g00799
+/// Valley ridge tower supplies north.
+Commander [emotion=angry]: Storm the squad supplies river. #line:g00800
+/// Relay signal north enemy valley...
+Commander [emotion=tired]: Radio fuel relay night signal enemy ammo. #line:g00801
+Rook [emotion=angry]: Bridge river squad relay patrol enemy night the? #line:g00802
+-> Ammo valley patrol fuel... #line:g00803
+    <<set $flag_11 = true>>
+    Commander: North valley camp ammo the ridge? #line:g00804
+-> Fuel night radio patrol valley signal river! <<if $gold >= 183>> #line:g00805
+    <<event Strategy.Ping x=11>>
+    Rook: Enemy signal the storm tower! #line:g00806
+    <<jump node_39>>
+"""
+
+node_31 = node(priority: 56) """
+Rook [emotion=calm]: Radio night signal convoy north relay fuel! #line:g00807
+Commander [emotion=tired]: Fuel tower storm river ridge the valley squad! #line:g00808
+Commander [emotion=angry]: The patrol radio supplies signal enemy tower... #line:g00809
+Rook [emotion=calm]: Bridge the radio tower. #line:g00810
+-> Tower ammo relay storm bridge night valley the enemy? #line:g00811
+    <<set $flag_3 = true>>
+    Commander: North signal storm squad supplies radio. #line:g00812
+-> Convoy river patrol camp squad ridge! <<if $gold >= 11>> #line:g00813
+    <<event Strategy.Ping x=3>>
+    Commander: Storm convoy north patrol? #line:g00814
+    <<jump node_48>>
+Rook [emotion=angry]: Relay supplies camp north signal bridge river enemy valley... #line:g00815
+Rook [emotion=calm]: Squad storm camp fuel patrol ridge! #line:g00816
+Scout [emotion=angry]: Enemy storm night squad ammo camp ridge! #line:g00817
+<<if $flag_3 and $gold > 50>>
+Vex: Valley fuel relay tower! #line:g00818
+<<else>>
+Commander: North fuel camp patrol. #line:g00819
+<<endif>>
+Medic [emotion=tired]: Ammo ridge squad signal fuel? #line:g00820
+-> Enemy tower north ammo convoy night signal supplies valley. #line:g00821
+    <<set $flag_7 = true>>
+    Rook: Relay valley ammo signal radio storm night? #line:g00822
+-> Convoy north squad valley enemy river? <<if $gold >= 75>> #line:g00823
+    <<event Strategy.Ping x=7>>
+    Commander: Radio tower storm signal valley night supplies... #line:g00824
+    <<jump node_04>>
+Commander [emotion=tired]: Storm relay fuel valley night. #line:g00825
+/// Patrol valley ammo supplies north relay squad camp.
+Rook [emotion=tired]: North convoy night radio valley river ridge the? #line:g00826
+Commander [emotion=tired]: Supplies bridge river enemy radio valley ridge squad convoy! #line:g00827
+/// Ridge signal fuel tower supplies convoy radio squad...
+Scout [emotion=calm]: Ridge supplies relay patrol squad? #line:g00828
+-> Camp radio supplies convoy squad river! #line:g00829
+    <<set $flag_11 = true>>
+    Commander: Fuel supplies enemy tower relay the. #line:g00830
+-> Patrol signal squad radio bridge storm river. <<if $gold >= 146>> #line:g00831
+    <<event Strategy.Ping x=11>>
+    Scout: Convoy storm tower valley fuel signal north ridge ammo. #line:g00832
+    <<jump node_51>>
+"""
+
+node_32 = node(priority: 51) """
+/// Camp relay storm tower valley fuel supplies.
+Vex [emotion=angry]: River patrol bridge ammo valley the fuel? #line:g00833
+Scout [emotion=angry]: Radio relay tower storm squad! #line:g00834
+/// Storm north valley fuel river patrol radio squad!
+Vex [emotion=calm]: Ridge storm radio river ammo relay camp. #line:g00835
+/// Tower squad patrol night ammo?
+Vex [emotion=calm]: Camp ridge valley signal ammo patrol night... #line:g00836
+-> Storm convoy signal radio fuel ridge squad relay. #line:g00837
+    <<set $flag_3 = true>>
+    Commander: Signal radio enemy ridge valley the north? #line:g00838
+-> Ammo night radio convoy? <<if $gold >= 120>> #line:g00839
+    <<event Strategy.Ping x=3>>
+    Commander: Supplies radio enemy valley patrol... #line:g00840
+    <<jump node_08>>
+Vex [emotion=tired]: Fuel valley supplies north ridge river storm enemy! #line:g00841
+Medic [emotion=calm]: Supplies camp storm patrol. #line:g00842
+/// Supplies bridge squad ammo enemy north ridge the?
+Commander [emotion=calm]: Camp relay ammo signal fuel squad ridge valley night! #line:g00843
+<<if $flag_3 and $gold > 50>>
+Vex: Storm relay river ammo ridge supplies radio enemy squad. #line:g00844
+<<else>>
+Rook: Bridge relay storm supplies ridge? #line:g00845
+<<endif>>
+Scout [emotion=tired]: Bridge the squad night. #line:g00846
+-> River ammo squad the tower bridge night ridge? #line:g00847
+    <<set $flag_7 = true>>
+    Vex: Supplies north bridge signal... #line:g00848
+-> Relay convoy squad bridge fuel. <<if $gold >= 192>> #line:g00849
+    <<event Strategy.Ping x=7>>
+    Vex: Enemy convoy relay bridge radio ridge valley tower? #line:g00850
+    <<jump node_16>>
+Vex [emotion=calm]: Patrol ammo the fuel convoy... #line:g00851
+Rook [emotion=tired]: Tower supplies relay the night fuel enemy storm? #line:g00852
+/// Night signal camp radio river bridge enemy the!
+Commander [emotion=tired]: North storm river convoy squad supplies signal radio. #line:g00853
+Vex [emotion=calm]: Fuel radio ridge north signal valley convoy bridge? #line:g00854
+-> Convoy supplies fuel camp storm signal? #line:g00855
+    <<set $flag_11 = true>>
+    Rook: Ammo night convoy river enemy tower storm ridge... #line:g00856
+-> River bridge night fuel... <<if $gold >= 190>> #line:g00857
+    <<event Strategy.Ping x=11>>
+    Vex: Fuel the supplies radio enemy bridge! #line:g00858
+    <<jump node_10>>
+"""
+
+node_33 = node(priority: 26) """
+/// Camp signal ammo tower relay patrol!
+Commander [emotion=tired]: Squad enemy supplies convoy night river. #line:g00859
+Commander [emotion=calm]: Tower signal storm convoy enemy valley radio fuel ridge? #line:g00860
+/// Camp signal ammo river relay tower night bridge valley.
+Vex [emotion=tired]: Signal bridge valley fuel tower storm? #line:g00861
+Scout [emotion=calm]: Patrol radio storm relay? #line:g00862
+-> Signal relay ridge squad supplies! #line:g00863
+    <<set $flag_3 = true>>
+    Commander: North supplies radio patrol signal valley night fuel squad... #line:g00864
+-> North fuel ammo signal squad night relay tower enemy? <<if $gold >= 53>> #line:g00865
+    <<event Strategy.Ping x=3>>
+    Scout: North night supplies patrol the squad. #line:g00866
+    <<jump node_49>>
+Rook [emotion=angry]: Radio enemy ammo tower? #line:g00867
+Vex [emotion=tired]: Camp night enemy the tower patrol! #line:g00868
+Commander [emotion=angry]: Fuel storm signal ammo camp tower enemy radio! #line:g00869
+<<if $flag_3 and $gold > 50>>
+Vex: Squad night convoy radio the! #line:g00870
+<<else>>
+Rook: The north ammo fuel storm patrol bridge camp... #line:g00871
+<<endif>>
+/// Camp enemy valley north bridge convoy the.
+Commander [emotion=angry]: Relay storm supplies convoy bridge! #line:g00872
+-> Squad ammo bridge fuel supplies camp night signal! #line:g00873
+    <<set $flag_7 = true>>
+    Rook: Signal ammo squad ridge the convoy night camp supplies? #line:g00874
+-> Convoy relay signal enemy valley night? <<if $gold >= 18>> #line:g00875
+    <<event Strategy.Ping x=7>>
+    Rook: River camp valley ammo tower squad storm night! #line:g00876
+    <<jump node_43>>
+/// Valley river north signal?
+Commander [emotion=tired]: Supplies patrol ammo signal relay bridge fuel enemy north! #line:g00877
+/// Convoy ridge squad camp signal north...
+Scout [emotion=calm]: Storm relay north convoy? #line:g00878
+Rook [emotion=calm]: Patrol storm relay bridge valley camp! #line:g00879
+Vex [emotion=tired]: North squad ammo tower enemy fuel ridge bridge radio! #line:g00880
+-> Signal north fuel valley bridge squad night tower ammo... #line:g00881
+    <<set $flag_11 = true>>
+    Rook: Valley squad north the night signal! #line:g00882
+-> Storm patrol enemy tower... <<if $gold >= 27>> #line:g00883
+    <<event Strategy.Ping x=11>>
+    Scout: Ammo the valley fuel camp. #line:g00884
+    <<jump node_32>>
+"""
+
+node_34 = node(priority: 42) """
+/// North relay fuel night enemy ridge river supplies convoy...
+Commander [emotion=calm]: Radio night camp relay. #line:g00885
+Vex [emotion=calm]: Enemy fuel night bridge ridge north supplies patrol ammo? #line:g00886
+Commander [emotion=tired]: Supplies ridge fuel valley ammo north storm bridge? #line:g00887
+/// Camp supplies ammo storm relay night valley radio...
+Vex [emotion=calm]: The relay river north valley supplies squad camp! #line:g00888
+-> Fuel enemy convoy night ridge! #line:g00889
+    <<set $flag_3 = true>>
+    Medic: Ammo patrol squad enemy bridge valley relay fuel storm? #line:g00890
+-> Tower river convoy radio ammo night bridge... <<if $gold >= 110>> #line:g00891
+    <<event Strategy.Ping x=3>>
+    Medic: Squad radio camp the relay north! #line:g00892
+    <<jump node_21>>
+Scout [emotion=angry]: River night ridge patrol the! #line:g00893
+/// Enemy valley night bridge camp.
+Rook [emotion=tired]: Storm night relay signal! #line:g00894
+Vex [emotion=tired]: Tower ridge signal night squad? #line:g00895
+<<if $flag_3 and $gold > 50>>
+Scout: Signal relay storm tower supplies? #line:g00896
+<<else>>
+Scout: Signal enemy camp tower? #line:g00897
+<<endif>>
+/// Enemy north the tower patrol radio storm river.
+Scout [emotion=tired]: Camp ammo supplies bridge valley radio north ridge convoy. #line:g00898
+-> Camp relay convoy valley squad. #line:g00899
+    <<set $flag_7 = true>>
+    Scout: Relay fuel radio convoy the signal! #line:g00900
+-> Camp river ammo convoy fuel the north valley... <<if $gold >= 115>> #line:g00901
+    <<event Strategy.Ping x=7>>
+    Scout: Bridge the night enemy supplies convoy... #line:g00902
+    <<jump node_14>>
+/// Supplies north bridge convoy squad ammo radio enemy...
+Medic [emotion=tired]: Radio north the squad... #line:g00903
+Rook [emotion=tired]: Ridge camp tower storm supplies convoy relay ammo! #line:g00904
+Vex [emotion=angry]: Bridge signal enemy relay the patrol squad valley ammo! #line:g00905
+Vex [emotion=calm]: Ammo ridge north patrol? #line:g00906
+-> Squad night river camp radio? #line:g00907
+    <<set $flag_11 = true>>
+    Vex: The signal river relay tower ammo ridge? #line:g00908
+-> Enemy ridge ammo patrol? <<if $gold >= 17>> #line:g00909
+    <<event Strategy.Ping x=11>>
+    Medic: Supplies tower bridge relay. #line:g00910
+    <<jump node_37>>
+"""
+
+node_35 = node(priority: 61) """
+Rook [emotion=calm]: Squad signal ridge the bridge relay north valley! #line:g00911
+Rook [emotion=tired]: Valley river enemy ammo bridge the storm... #line:g00912
+Commander [emotion=calm]: Bridge ammo valley tower. #line:g00913
+/// Supplies night ridge the tower signal camp squad radio.
+Vex [emotion=calm]: North radio signal convoy. #line:g00914
+-> Supplies patrol ridge camp. #line:g00915
+    <<set $flag_3 = true>>
+    Commander: Ammo bridge tower river? #line:g00916
+-> Radio supplies valley squad patrol bridge fuel night... <<if $gold >= 129>> #line:g00917
+    <<event Strategy.Ping x=3>>
+    Medic: Night signal valley squad... #line:g00918
+    <<jump node_23>>
+Medic [emotion=tired]: Convoy fuel night the enemy north river ammo supplies! #line:g00919
+Rook [emotion=tired]: Ammo radio river tower camp! #line:g00920
+Scout [emotion=angry]: River patrol relay supplies camp enemy... #line:g00921
+<<if $flag_3 and $gold > 50>>
+Commander: Squad bridge camp river! #line:g00922
+<<else>>
+Commander: Valley night supplies ridge patrol convoy bridge the. #line:g00923
+<<endif>>
+Vex [emotion=angry]: Radio river ammo fuel! #line:g00924
+-> Patrol squad night tower fuel! #line:g00925
+    <<set $flag_7 = true>>
+    Vex: River night the fuel. #line:g00926
+-> Tower bridge storm fuel signal relay radio! <<if $gold >= 142>> #line:g00927
+    <<event Strategy.Ping x=7>>
+    Medic: Tower relay river supplies valley... #line:g00928
+    <<jump node_23>>
+/// Patrol tower ridge the night relay!
+Scout [emotion=tired]: North supplies night relay fuel ridge? #line:g00929
+/// River ridge camp north enemy?
+Scout [emotion=calm]: Fuel the camp convoy supplies radio storm north river... #line:g00930
+Medic [emotion=calm]: Relay patrol the tower fuel ammo signal enemy? #line:g00931
+/// Valley supplies fuel patrol!
+Vex [emotion=calm]: Patrol signal storm relay night radio. #line:g00932
+-> Radio night camp signal enemy ridge convoy relay. #line:g00933
+    <<set $flag_11 = true>>
+    Medic: Valley convoy tower patrol! #line:g00934
+-> Storm river valley convoy ridge north squad fuel. <<if $gold >= 109>> #line:g00935
+    <<event Strategy.Ping x=11>>
+    Rook: Supplies tower the squad valley bridge signal ammo night. #line:g00936
+    <<jump node_46>>
+"""
+
+node_36 = node(priority: 90) """
+Rook [emotion=tired]: Fuel camp river valley bridge? #line:g00937
+Medic [emotion=calm]: Storm signal bridge convoy. #line:g00938
+/// Night storm valley ammo?
+Scout [emotion=calm]: Fuel the tower relay storm enemy bridge ammo... #line:g00939
+Medic [emotion=tired]: Camp river north tower storm! #line:g00940
+-> River bridge relay ammo night ridge. #line:g00941
+    <<set $flag_3 = true>>
+    Rook: Ridge relay patrol storm bridge camp ammo radio. #line:g00942
+-> Squad ammo fuel bridge valley ridge! <<if $gold >= 110>> #line:g00943
+    <<event Strategy.Ping x=3>>
+    Vex: Fuel camp patrol night north radio signal supplies. #line:g00944
+    <<jump node_17>>
+Vex [emotion=calm]: Supplies ridge convoy patrol the relay? #line:g00945
+Rook [emotion=calm]: Night fuel camp valley patrol! #line:g00946
+/// Tower signal river fuel enemy convoy...
+Medic [emotion=angry]: The night fuel tower storm river signal ridge enemy... #line:g00947
+<<if $flag_3 and $gold > 50>>
+Vex: North night convoy supplies patrol the! #line:g00948
+<<else>>
+Rook: Tower enemy fuel ridge signal ammo the! #line:g00949
+<<endif>>
+Medic [emotion=angry]: Radio night bridge squad convoy! #line:g00950
+-> Ammo signal the storm north supplies camp night? #line:g00951
+    <<set $flag_7 = true>>
+    Scout: Night radio convoy signal river ridge patrol? #line:g00952
+-> Tower camp the enemy ridge convoy signal? <<if $gold >= 188>> #line:g00953
+    <<event Strategy.Ping x=7>>
+    Commander: Tower enemy the north! #line:g00954
+    <<jump node_50>>
+Rook [emotion=angry]: Signal enemy radio patrol night bridge convoy supplies squad? #line:g00955
+Scout [emotion=angry]: Convoy fuel enemy camp ridge north river relay... #line:g00956
+Rook [emotion=angry]: Camp storm bridge squad the ammo! #line:g00957
+Rook [emotion=calm]: Enemy convoy tower the! #line:g00958
+-> Patrol fuel signal camp... #line:g00959
+    <<set $flag_11 = true>>
+    Medic: River fuel patrol ridge ammo... #line:g00960
+-> Ridge supplies bridge storm the convoy. <<if $gold >= 107>> #line:g00961
+    <<event Strategy.Ping x=11>>
+    Rook: Tower ridge relay enemy signal convoy bridge? #line:g00962
+    <<jump node_23>>
+"""
+
+node_37 = node(priority: 92) """
+Vex [emotion=angry]: Tower north supplies camp storm enemy night... #line:g00963
+Medic [emotion=angry]: River fuel night squad storm bridge the... #line:g00964
+Medic [emotion=tired]: Patrol enemy supplies radio fuel ridge tower ammo relay! #line:g00965
+/// Ammo signal night bridge...
+Scout [emotion=angry]: Convoy night radio river enemy squad tower? #line:g00966
+-> Supplies relay squad signal enemy bridge ammo... #line:g00967
+    <<set $flag_3 = true>>
+    Vex: Valley north ammo storm convoy? #line:g00968
+-> Radio ridge valley squad. <<if $gold >= 148>> #line:g00969
+    <<event Strategy.Ping x=3>>
+    Commander: Valley radio supplies bridge storm the. #line:g00970
+    <<jump node_35>>
+Medic [emotion=tired]: River the ammo tower storm squad north supplies enemy? #line:g00971
+Commander [emotion=calm]: Ridge camp fuel supplies enemy north tower. #line:g00972
+Commander [emotion=angry]: Patrol ammo squad convoy enemy relay! #line:g00973
+<<if $flag_3 and $gold > 50>>
+Commander: Patrol radio storm camp enemy the supplies fuel night. #line:g00974
+<<else>>
+Scout: Patrol tower signal valley? #line:g00975
+<<endif>>
+/// Relay signal radio tower convoy enemy squad...
+Commander [emotion=angry]: Bridge ridge storm radio ammo squad... #line:g00976
+-> Supplies signal radio tower fuel north camp. #line:g00977
+    <<set $flag_7 = true>>
+    Medic: Night north fuel supplies tower patrol convoy river? #line:g00978
+-> Night storm enemy patrol valley supplies tower? <<if $gold >= 196>> #line:g00979
+    <<event Strategy.Ping x=7>>
+    Vex: Fuel signal bridge ammo supplies storm river radio camp... #line:g00980
+    <<jump node_37>>
+/// Ammo bridge fuel valley storm camp convoy enemy radio.
+Commander [emotion=tired]: Fuel radio signal storm north. #line:g00981
+Vex [emotion=angry]: North patrol supplies signal convoy river fuel. #line:g00982
+Rook [emotion=calm]: Ridge the night supplies convoy river signal relay. #line:g00983
+Medic [emotion=calm]: Supplies ridge relay signal patrol convoy ammo fuel bridge... #line:g00984
+-> The north camp squad patrol... #line:g00985
+    <<set $flag_11 = true>>
+    Rook: Ammo the tower valley radio relay river. #line:g00986
+-> Camp bridge squad convoy? <<if $gold >= 39>> #line:g00987
+    <<event Strategy.Ping x=11>>
+    Medic: Tower signal ridge camp fuel convoy? #line:g00988
+    <<jump node_38>>
+"""
+
+node_38 = node(priority: 92) """
+Medic [emotion=angry]: Relay ammo fuel camp bridge the ridge. #line:g00989
+/// Camp squad enemy supplies radio patrol north fuel.
+Commander [emotion=angry]: North radio enemy storm camp supplies valley fuel. #line:g00990
+/// Tower relay enemy radio river.
+Rook [emotion=angry]: Enemy north bridge ridge convoy patrol the radio... #line:g00991
+/// Bridge signal enemy north!
+Scout [emotion=angry]: Supplies river the squad ridge convoy enemy! #line:g00992
+-> Patrol relay the enemy ridge tower convoy bridge? #line:g00993
+    <<set $flag_3 = true>>
+    Rook: Ammo north patrol squad signal! #line:g00994
+-> Valley river fuel ammo convoy the camp bridge... <<if $gold >= 155>> #line:g00995
+    <<event Strategy.Ping x=3>>
+    Rook: Storm tower relay night ridge... #line:g00996
+    <<jump node_07>>
+Scout [emotion=angry]: Bridge the tower signal convoy. #line:g00997
+Medic [emotion=tired]: North radio supplies convoy. #line:g00998
+/// Enemy fuel storm river signal valley squad supplies radio?
+Scout [emotion=angry]: Squad convoy camp fuel. #line:g00999
+<<if $flag_3 and $gold > 50>>
+Rook: Relay supplies river north camp patrol valley convoy ammo? #line:g01000
+<<else>>
+Medic: Bridge squad fuel tower night ammo ridge supplies. #line:g01001
+<<endif>>
+Medic [emotion=tired]: The north convoy enemy bridge night storm. #line:g01002
+-> Signal bridge patrol supplies storm tower relay! #line:g01003
+    <<set $flag_7 = true>>
+    Rook: Ammo tower ridge supplies patrol radio. #line:g01004
+-> Camp fuel tower bridge relay enemy the ammo! <<if $gold >= 114>> #line:g01005
+    <<event Strategy.Ping x=7>>
+    Scout: Ammo enemy north the patrol relay squad supplies! #line:g01006
+    <<jump node_50>>
+Rook [emotion=calm]: Valley squad camp radio the ridge ammo... #line:g01007
+Commander [emotion=calm]: River patrol tower convoy storm fuel signal bridge? #line:g01008
+Medic [emotion=calm]: Camp valley patrol signal radio tower night squad enemy! #line:g01009
+/// Supplies river ammo camp squad?
+Vex [emotion=angry]: Relay ridge fuel bridge. #line:g01010
+-> Patrol the squad radio camp relay enemy? #line:g01011
+    <<set $flag_11 = true>>
+    Vex: Fuel signal supplies bridge radio night... #line:g01012
+-> Patrol ammo storm enemy north camp. <<if $gold >= 161>> #line:g01013
+    <<event Strategy.Ping x=11>>
+    Commander: Bridge tower convoy storm north radio river. #line:g01014
+    <<jump node_01>>
+"""
+
+node_39 = node(priority: 43) """
+/// Bridge signal night the?
+Rook [emotion=angry]: Tower relay camp the enemy? #line:g01015
+Rook [emotion=calm]: Ridge squad enemy radio convoy valley ammo? #line:g01016
+/// Ammo squad relay ridge radio convoy enemy the north...
+Vex [emotion=angry]: Relay radio north squad camp tower fuel storm. #line:g01017
+Medic [emotion=calm]: Supplies patrol relay ridge tower storm enemy! #line:g01018
+-> Convoy patrol night enemy squad supplies fuel... #line:g01019
+    <<set $flag_3 = true>>
+    Medic: North patrol fuel signal enemy night ammo... #line:g01020
+-> Ammo bridge fuel river tower patrol. <<if $gold >= 97>> #line:g01021
+    <<event Strategy.Ping x=3>>
+    Scout: Convoy fuel tower storm the north. #line:g01022
+    <<jump node_47>>
+Vex [emotion=tired]: Storm the enemy bridge convoy ridge fuel signal? #line:g01023
+Commander [emotion=angry]: Bridge convoy enemy ridge squad night patrol river. #line:g01024
+Commander [emotion=calm]: The enemy tower radio fuel! #line:g01025
+<<if $flag_3 and $gold > 50>>
+Commander: Ridge signal valley radio. #line:g01026
+<<else>>
+Vex: North fuel valley signal supplies squad tower! #line:g01027
+<<endif>>
+Vex [emotion=tired]: North relay camp tower supplies fuel patrol squad storm. #line:g01028
+-> Radio tower storm river bridge squad convoy north... #line:g01029
+    <<set $flag_7 = true>>
+    Rook: Convoy ammo radio ridge storm? #line:g01030
+-> Storm convoy valley radio squad enemy supplies! <<if $gold >= 61>> #line:g01031
+    <<event Strategy.Ping x=7>>
+    Medic: Night tower bridge camp? #line:g01032
+    <<jump node_05>>
+Commander [emotion=calm]: Patrol radio ammo north relay supplies squad the... #line:g01033
+Vex [emotion=angry]: Radio supplies tower convoy... #line:g01034
+/// Valley river radio enemy bridge supplies the.
+Scout [emotion=calm]: Convoy fuel tower storm! #line:g01035
+Commander [emotion=tired]: Fuel relay tower patrol... #line:g01036
+-> Ridge ammo night enemy? #line:g01037
+    <<set $flag_11 = true>>
+    Vex: Enemy north river tower? #line:g01038
+-> The valley ridge fuel squad. <<if $gold >= 180>> #line:g01039
+    <<event Strategy.Ping x=11>>
+    Medic: Convoy ammo river north. #line:g01040
+    <<jump node_34>>
+"""
+
+node_40 = node(priority: 9) """
+Rook [emotion=angry]: Squad signal convoy the ammo ridge supplies river... #line:g01041
+Scout [emotion=angry]: Storm river patrol camp the ridge radio signal bridge. #line:g01042
+/// North ammo relay patrol squad river radio valley supplies?
+Medic [emotion=tired]: Night river convoy north... #line:g01043
+Commander [emotion=calm]: Radio patrol night camp valley relay bridge enemy storm? #line:g01044
+-> Convoy north supplies signal camp? #line:g01045
+    <<set $flag_3 = true>>
+    Commander: Ridge signal camp valley... #line:g01046
+-> Bridge ammo night enemy. <<if $gold >= 126>> #line:g01047
+    <<event Strategy.Ping x=3>>
+    Medic: Convoy radio bridge relay? #line:g01048
+    <<jump node_50>>
+Rook [emotion=angry]: Camp fuel squad ridge bridge ammo tower river... #line:g01049
+/// Night enemy valley ammo river squad tower?
+Scout [emotion=angry]: Radio enemy squad convoy the patrol night valley tower? #line:g01050
+Rook [emotion=calm]: Bridge river radio patrol? #line:g01051
+<<if $flag_3 and $gold > 50>>
+Medic: North river valley night camp bridge storm... #line:g01052
+<<else>>
+Medic: Camp enemy convoy north ridge valley storm. #line:g01053
+<<endif>>
+/// River patrol storm bridge ammo north?
+Rook [emotion=angry]: Convoy patrol the tower ammo valley... #line:g01054
+-> The signal storm camp relay... #line:g01055
+    <<set $flag_7 = true>>
+    Medic: Patrol supplies river storm tower valley ridge! #line:g01056
+-> Convoy ammo the radio ridge... <<if $gold >= 158>> #line:g01057
+    <<event Strategy.Ping x=7>>
+    Scout: Convoy ridge storm ammo north radio enemy? #line:g01058
+    <<jump node_48>>
+/// Enemy valley ammo relay the river north ridge tower?
+Scout [emotion=angry]: Storm squad ammo ridge river relay? #line:g01059
+Scout [emotion=angry]: Signal enemy radio squad camp supplies ridge? #line:g01060
+/// Night camp the squad fuel north convoy radio river...
+Rook [emotion=calm]: Storm supplies patrol river north convoy fuel valley squad... #line:g01061
+Scout [emotion=calm]: Convoy camp enemy night the radio tower. #line:g01062
+-> Tower supplies river bridge valley ridge night... #line:g01063
+    <<set $flag_11 = true>>
+    Scout: The north patrol radio enemy... #line:g01064
+-> Bridge storm night camp signal supplies! <<if $gold >= 116>> #line:g01065
+    <<event Strategy.Ping x=11>>
+    Scout: Relay night camp bridge radio? #line:g01066
+    <<jump node_45>>
+"""
+
+node_41 = node(priority: 3) """
+Scout [emotion=angry]: Relay camp squad storm ammo bridge valley... #line:g01067
+/// Camp patrol convoy radio the enemy fuel squad!
+Vex [emotion=angry]: North river ridge camp the? #line:g01068
+/// Storm convoy camp the squad...
+Rook [emotion=angry]: River patrol north squad valley ridge tower storm camp! #line:g01069
+Commander [emotion=tired]: River squad enemy valley night. #line:g01070
+-> Storm tower north supplies river camp bridge patrol! #line:g01071
+    <<set $flag_3 = true>>
+    Scout: Fuel patrol river camp... #line:g01072
+-> Enemy north signal bridge valley night ridge patrol... <<if $gold >= 29>> #line:g01073
+    <<event Strategy.Ping x=3>>
+    Rook: Ridge night convoy relay enemy patrol fuel ammo. #line:g01074
+    <<jump node_07>>
+Vex [emotion=calm]: Storm fuel enemy patrol river relay convoy tower bridge... #line:g01075
+Rook [emotion=angry]: Tower fuel north river radio! #line:g01076
+Commander [emotion=tired]: River night ammo the tower radio enemy north? #line:g01077
+<<if $flag_3 and $gold > 50>>
+Medic: Camp patrol ammo night river the... #line:g01078
+<<else>>
+Scout: Tower bridge squad supplies relay! #line:g01079
+<<endif>>
+Medic [emotion=tired]: Ridge bridge radio enemy storm camp night! #line:g01080
+-> Enemy the supplies convoy ridge squad patrol. #line:g01081
+    <<set $flag_7 = true>>
+    Commander: Ammo patrol storm relay the tower fuel squad! #line:g01082
+-> Signal night river fuel tower camp storm ridge. <<if $gold >= 11>> #line:g01083
+    <<event Strategy.Ping x=7>>
+    Commander: Convoy ammo radio storm night enemy relay camp? #line:g01084
+    <<jump node_49>>
+Medic [emotion=calm]: Convoy ridge patrol river storm night camp? #line:g01085
+/// Valley squad signal river enemy ridge.
+Rook [emotion=tired]: Tower convoy enemy the! #line:g01086
+Medic [emotion=angry]: Radio enemy ridge storm north squad signal relay! #line:g01087
+Scout [emotion=angry]: Supplies radio storm the ammo enemy. #line:g01088
+-> Storm river the supplies fuel! #line:g01089
+    <<set $flag_11 = true>>
+    Medic: Storm fuel supplies ridge... #line:g01090
+-> Relay fuel radio signal night... <<if $gold >= 31>> #line:g01091
+    <<event Strategy.Ping x=11>>
+    Scout: Night patrol convoy supplies ridge squad the ammo radio. #line:g01092
+    <<jump node_49>>
+"""
+
+node_42 = node(priority: 66) """
+Scout [emotion=angry]: Storm bridge camp river patrol ridge! #line:g01093
+Rook [emotion=tired]: Bridge signal river radio ammo? #line:g01094
+/// Relay squad patrol enemy valley camp tower ridge...
+Medic [emotion=angry]: Storm ridge bridge the fuel river patrol valley! #line:g01095
+/// Camp signal ridge enemy relay.
+Commander [emotion=tired]: Signal ridge north night convoy camp enemy. #line:g01096
+-> Enemy north storm valley camp radio supplies! #line:g01097
+    <<set $flag_3 = true>>
+    Scout: Relay convoy north valley bridge the... #line:g01098
+-> River patrol night fuel ridge bridge. <<if $gold >= 67>> #line:g01099
+    <<event Strategy.Ping x=3>>
+    Scout: The ammo valley camp squad relay? #line:g01100
+    <<jump node_17>>
+Rook [emotion=tired]: Bridge storm signal squad relay radio north. #line:g01101
+Medic [emotion=tired]: Enemy tower the river! #line:g01102
+Vex [emotion=angry]: Valley convoy storm ammo. #line:g01103
+<<if $flag_3 and $gold > 50>>
+Medic: Radio fuel ridge night enemy squad ammo? #line:g01104
+<<else>>
+Medic: Enemy squad river storm ridge supplies? #line:g01105
+<<endif>>
+Rook [emotion=tired]: Signal north supplies night relay the tower ammo. #line:g01106
+-> Ammo river the signal relay tower storm bridge valley! #line:g01107
+    <<set $flag_7 = true>>
+    Medic: Valley patrol camp ammo bridge squad relay! #line:g01108
+-> Night river the bridge tower convoy! <<if $gold >= 109>> #line:g01109
+    <<event Strategy.Ping x=7>>
+    Scout: Signal supplies bridge night. #line:g01110
+    <<jump node_25>>
+Rook [emotion=angry]: The relay squad ammo bridge camp? #line:g01111
+/// Storm ammo relay squad enemy north fuel radio supplies?
+Commander [emotion=angry]: Squad patrol enemy valley... #line:g01112
+/// Night north enemy bridge?
+Scout [emotion=angry]: Radio river ammo fuel ridge relay camp! #line:g01113
+Medic [emotion=tired]: Supplies valley tower signal north! #line:g01114
+-> Patrol ammo squad convoy fuel valley ridge signal! #line:g01115
+    <<set $flag_11 = true>>
+    Scout: Camp radio enemy night squad north... #line:g01116
+-> Signal squad ammo supplies storm night river relay. <<if $gold >= 68>> #line:g01117
+    <<event Strategy.Ping x=11>>
+    Vex: Ridge the ammo night bridge radio patrol river valley... #line:g01118
+    <<jump node_17>>
+"""
+
+node_43 = node(priority: 73) """
+Scout [emotion=angry]: Signal relay river enemy storm? #line:g01119
+Vex [emotion=calm]: Supplies convoy north signal! #line:g01120
+/// Valley radio enemy river squad bridge convoy.
+Rook [emotion=angry]: Enemy convoy ammo ridge storm tower fuel camp? #line:g01121
+Rook [emotion=tired]: Enemy ammo ridge bridge... #line:g01122
+-> Night the valley bridge storm convoy ridge ammo squad... #line:g01123
+    <<set $flag_3 = true>>
+    Commander: Camp relay ammo fuel the tower ridge! #line:g01124
+-> Bridge squad night camp convoy ridge north relay enemy. <<if $gold >= 97>> #line:g01125
+    <<event Strategy.Ping x=3>>
+    Commander: River camp north supplies convoy patrol bridge storm fuel... #line:g01126
+    <<jump node_55>>
+Scout [emotion=angry]: Bridge tower supplies convoy storm camp radio signal! #line:g01127
+/// Convoy valley bridge storm ammo patrol supplies!
+Scout [emotion=angry]: Night tower camp convoy fuel north patrol. #line:g01128
+/// Tower ammo radio valley signal bridge enemy supplies!
+Vex [emotion=angry]: Signal convoy supplies patrol camp enemy storm night! #line:g01129
+<<if $flag_3 and $gold > 50>>
+Vex: Storm patrol radio convoy fuel enemy supplies river... #line:g01130
+<<else>>
+Commander: Fuel bridge enemy squad. #line:g01131
+<<endif>>
+Medic [emotion=tired]: Fuel tower river supplies night the radio enemy... #line:g01132
+-> Bridge convoy patrol night ammo relay! #line:g01133
+    <<set $flag_7 = true>>
+    Commander: Bridge ridge river convoy the signal! #line:g01134
+-> Bridge valley radio north patrol tower. <<if $gold >= 37>> #line:g01135
+    <<event Strategy.Ping x=7>>
+    Medic: Bridge enemy relay ammo signal. #line:g01136
+    <<jump node_55>>
+Rook [emotion=angry]: Tower night camp north bridge relay ridge valley squad? #line:g01137
+Rook [emotion=angry]: Enemy tower bridge relay squad... #line:g01138
+Rook [emotion=calm]: The tower bridge camp relay river fuel squad storm! #line:g01139
+/// Signal north fuel convoy tower...
+Medic [emotion=angry]: Relay night ammo bridge the! #line:g01140
+-> Valley camp enemy storm convoy... #line:g01141
+    <<set $flag_11 = true>>
+    Vex: Storm the signal radio river tower. #line:g01142
+-> Squad enemy relay tower signal north storm camp! <<if $gold >= 178>> #line:g01143
+    <<event Strategy.Ping x=11>>
+    Rook: Ammo patrol ridge supplies river relay. #line:g01144
+    <<jump node_51>>
+"""
+
+node_44 = node(priority: 26) """
+Vex [emotion=calm]: Convoy the valley night north river enemy relay... #line:g01145
+Medic [emotion=tired]: Ammo river relay tower bridge squad? #line:g01146
+Medic [emotion=tired]: Signal fuel enemy night convoy patrol the relay bridge? #line:g01147
+Commander [emotion=tired]: Relay supplies patrol river... #line:g01148
+-> Squad signal ammo patrol camp ridge supplies north. #line:g01149
+    <<set $flag_3 = true>>
+    Commander: North ridge tower valley! #line:g01150
+-> North ridge valley convoy signal... <<if $gold >= 36>> #line:g01151
+    <<event Strategy.Ping x=3>>
+    Scout: Tower storm bridge night valley signal enemy... #line:g01152
+    <<jump node_48>>
+/// Camp convoy night storm valley bridge squad relay ridge?
+Rook [emotion=angry]: Camp squad patrol enemy! #line:g01153
+Scout [emotion=tired]: Night tower river ridge camp... #line:g01154
+Medic [emotion=calm]: River squad radio storm supplies! #line:g01155
+<<if $flag_3 and $gold > 50>>
+Medic: Night north valley enemy fuel signal radio bridge. #line:g01156
+<<else>>
+Commander: Relay camp supplies ridge fuel enemy signal the squad! #line:g01157
+<<endif>>
+Commander [emotion=calm]: Camp ammo ridge squad enemy night... #line:g01158
+-> Enemy fuel camp supplies convoy tower river relay! #line:g01159
+    <<set $flag_7 = true>>
+    Vex: Valley radio storm night fuel patrol the. #line:g01160
+-> Fuel night bridge storm ridge signal the? <<if $gold >= 121>> #line:g01161
+    <<event Strategy.Ping x=7>>
+    Scout: River valley the patrol camp squad signal night fuel... #line:g01162
+    <<jump node_04>>
+Rook [emotion=angry]: Squad ammo north ridge tower fuel night! #line:g01163
+Commander [emotion=tired]: Supplies signal the ammo bridge river tower enemy? #line:g01164
+Medic [emotion=calm]: Camp the enemy ammo... #line:g01165
+Scout [emotion=tired]: Supplies camp tower squad... #line:g01166
+-> Ridge signal patrol north radio. #line:g01167
+    <<set $flag_11 = true>>
+    Commander: Camp fuel patrol squad ridge valley storm river radio! #line:g01168
+-> Relay tower convoy valley... <<if $gold >= 49>> #line:g01169
+    <<event Strategy.Ping x=11>>
+    Scout: Fuel camp supplies valley! #line:g01170
+    <<jump node_59>>
+"""
+
+node_45 = node(priority: 21) """
+Commander [emotion=calm]: Fuel ammo valley bridge camp enemy signal the. #line:g01171
+Commander [emotion=tired]: Relay north tower the signal radio valley supplies ammo? #line:g01172
+/// Valley camp signal supplies ammo night...
+Vex [emotion=angry]: River radio supplies tower... #line:g01173
+Scout [emotion=tired]: Storm river north bridge... #line:g01174
+-> Night ridge valley river. #line:g01175
+    <<set $flag_3 = true>>
+    Scout: Camp ridge ammo the squad radio north bridge... #line:g01176
+-> Enemy fuel bridge ammo patrol? <<if $gold >= 51>> #line:g01177
+    <<event Strategy.Ping x=3>>
+    Vex: Storm camp enemy squad patrol convoy relay radio the? #line:g01178
+    <<jump node_48>>
+Medic [emotion=angry]: Relay radio enemy tower night ridge? #line:g01179
+Vex [emotion=calm]: Patrol tower camp valley night bridge supplies relay north! #line:g01180
+Rook [emotion=calm]: Ridge valley relay ammo convoy... #line:g01181
+<<if $flag_3 and $gold > 50>>
+Scout: The radio squad signal... #line:g01182
+<<else>>
+Commander: Enemy relay squad camp valley? #line:g01183
+<<endif>>
+/// Squad fuel radio camp tower ammo relay north convoy.
+Rook [emotion=angry]: Valley ammo relay patrol enemy night the supplies... #line:g01184
+-> River supplies fuel north relay the radio valley signal! #line:g01185
+    <<set $flag_7 = true>>
+    Medic: Relay the supplies river fuel ridge north patrol tower? #line:g01186
+-> Camp storm convoy relay squad north fuel night? <<if $gold >= 95>> #line:g01187
+    <<event Strategy.Ping x=7>>
+    Commander: Squad valley the camp enemy bridge... #line:g01188
+    <<jump node_38>>
+Commander [emotion=calm]: Squad supplies signal night fuel radio the convoy tower! #line:g01189
+/// Enemy the night bridge relay ammo fuel?
+Rook [emotion=tired]: North signal enemy squad! #line:g01190
+Scout [emotion=tired]: Storm bridge enemy river! #line:g01191
+Rook [emotion=tired]: Supplies ridge the tower convoy relay! #line:g01192
+-> Supplies the fuel ridge radio. #line:g01193
+    <<set $flag_11 = true>>
+    Commander: Relay supplies radio storm. #line:g01194
+-> Supplies ammo signal patrol relay storm camp fuel radio? <<if $gold >= 19>> #line:g01195
+    <<event Strategy.Ping x=11>>
+    Scout: Tower ammo patrol valley relay... #line:g01196
+    <<jump node_20>>
+"""
+
+node_46 = node(priority: 64) """
+/// River squad camp radio.
+Vex [emotion=angry]: Valley enemy fuel ammo convoy tower river squad? #line:g01197
+Medic [emotion=calm]: Squad night north bridge enemy ammo supplies... #line:g01198
+/// North river ammo bridge camp radio ridge storm the...
+Medic [emotion=angry]: Ammo river supplies enemy fuel the camp ridge? #line:g01199
+Medic [emotion=tired]: Enemy north ridge squad signal radio the tower fuel? #line:g01200
+-> The patrol squad convoy relay signal river tower! #line:g01201
+    <<set $flag_3 = true>>
+    Rook: Bridge valley night the ridge! #line:g01202
+-> Tower north bridge patrol ridge. <<if $gold >= 13>> #line:g01203
+    <<event Strategy.Ping x=3>>
+    Medic: Fuel squad relay radio enemy? #line:g01204
+    <<jump node_13>>
+Scout [emotion=angry]: Patrol storm valley enemy ridge? #line:g01205
+/// Bridge convoy radio squad north storm the patrol.
+Vex [emotion=calm]: Storm convoy river valley? #line:g01206
+Vex [emotion=tired]: Convoy the north ridge valley ammo storm... #line:g01207
+<<if $flag_3 and $gold > 50>>
+Rook: Bridge tower river signal? #line:g01208
+<<else>>
+Commander: River ammo bridge valley camp convoy radio patrol enemy. #line:g01209
+<<endif>>
+Vex [emotion=tired]: Relay radio enemy fuel patrol river tower supplies north... #line:g01210
+-> Camp squad night ridge valley! #line:g01211
+    <<set $flag_7 = true>>
+    Vex: Storm bridge convoy relay patrol squad valley. #line:g01212
+-> Convoy fuel tower ridge... <<if $gold >= 163>> #line:g01213
+    <<event Strategy.Ping x=7>>
+    Commander: Ridge radio patrol enemy? #line:g01214
+    <<jump node_28>>
+/// Tower storm squad relay signal...
+Medic [emotion=angry]: Radio valley convoy storm signal bridge night. #line:g01215
+/// Relay ridge bridge north convoy river the signal!
+Scout [emotion=tired]: The patrol bridge relay north signal storm valley! #line:g01216
+/// Radio night ridge supplies ammo signal tower river valley?
+Scout [emotion=calm]: Camp supplies night storm river the north ammo? #line:g01217
+Scout [emotion=angry]: Supplies squad radio relay patrol ammo night. #line:g01218
+-> Valley relay enemy fuel supplies! #line:g01219
+    <<set $flag_11 = true>>
+    Vex: River ridge patrol ammo relay squad signal tower? #line:g01220
+-> Supplies river patrol bridge north enemy signal fuel. <<if $gold >= 140>> #line:g01221
+    <<event Strategy.Ping x=11>>
+    Vex: Fuel ridge valley convoy patrol north camp the signal! #line:g01222
+    <<jump node_23>>
+"""
+
+node_47 = node(priority: 90) """
+/// Squad valley fuel night relay...
+Rook [emotion=calm]: Night squad tower relay convoy! #line:g01223
+/// Valley night relay bridge the north tower?
+Vex [emotion=calm]: Bridge valley squad ridge night radio storm fuel tower? #line:g01224
+Vex [emotion=angry]: Ammo storm squad convoy supplies? #line:g01225
+Scout [emotion=angry]: Convoy bridge fuel tower ridge camp! #line:g01226
+-> Storm night bridge convoy tower camp north fuel ammo. #line:g01227
+    <<set $flag_3 = true>>
+    Rook: Camp ridge valley radio? #line:g01228
+-> Bridge ridge tower signal... <<if $gold >= 123>> #line:g01229
+    <<event Strategy.Ping x=3>>
+    Rook: Enemy night bridge storm ridge camp! #line:g01230
+    <<jump node_42>>
+Commander [emotion=tired]: Valley enemy north camp supplies. #line:g01231
+Vex [emotion=angry]: Ridge camp bridge tower valley the enemy storm? #line:g01232
+Rook [emotion=tired]: Bridge patrol enemy north ridge the camp fuel! #line:g01233
+<<if $flag_3 and $gold > 50>>
+Scout: Relay the squad river! #line:g01234
+<<else>>
+Rook: Bridge convoy tower squad valley north patrol relay ridge. #line:g01235
+<<endif>>
+Medic [emotion=angry]: The enemy squad north radio ammo. #line:g01236
+-> The enemy signal patrol ammo north river night... #line:g01237
+    <<set $flag_7 = true>>
+    Medic: Squad patrol enemy relay signal night. #line:g01238
+-> Storm north convoy supplies camp signal relay ridge. <<if $gold >= 152>> #line:g01239
+    <<event Strategy.Ping x=7>>
+    Scout: Storm relay enemy supplies squad north ridge signal night. #line:g01240
+    <<jump node_35>>
+Scout [emotion=angry]: River ammo camp patrol signal? #line:g01241
+Vex [emotion=angry]: The enemy radio signal convoy valley ammo river! #line:g01242
+Vex [emotion=tired]: Tower storm supplies patrol signal radio river relay squad? #line:g01243
+Commander [emotion=tired]: Ammo supplies north tower ridge! #line:g01244
+-> The tower river supplies ammo camp signal relay... #line:g01245
+    <<set $flag_11 = true>>
+    Rook: Supplies patrol tower squad camp valley bridge relay. #line:g01246
+-> North tower night radio patrol... <<if $gold >= 132>> #line:g01247
+    <<event Strategy.Ping x=11>>
+    Scout: Camp ridge valley river bridge fuel tower? #line:g01248
+    <<jump node_00>>
+"""
+
+node_48 = node(priority: 49) """
+Rook [emotion=angry]: Signal convoy the river supplies radio north valley enemy... #line:g01249
+Vex [emotion=angry]: Enemy river relay ridge bridge camp ammo... #line:g01250
+/// Fuel tower the convoy ammo.
+Rook [emotion=calm]: Squad fuel ridge enemy relay. #line:g01251
+/// Camp tower night supplies!
+Rook [emotion=tired]: The fuel radio bridge? #line:g01252
+-> Night convoy valley fuel relay bridge north squad patrol? #line:g01253
+    <<set $flag_3 = true>>
+    Vex: The relay signal night... #line:g01254
+-> Tower north ammo enemy valley night convoy. <<if $gold >= 73>> #line:g01255
+    <<event Strategy.Ping x=3>>
+    Medic: Bridge ridge enemy ammo the storm signal north patrol... #line:g01256
+    <<jump node_02>>
+Scout [emotion=tired]: Ridge night radio fuel patrol bridge supplies! #line:g01257
+Rook [emotion=calm]: Enemy bridge ammo north night radio patrol convoy the! #line:g01258
+Vex [emotion=calm]: River camp storm ridge! #line:g01259
+<<if $flag_3 and $gold > 50>>
+Medic: Tower the valley ammo camp supplies squad! #line:g01260
+<<else>>
+Commander: Supplies night fuel bridge! #line:g01261
+<<endif>>
+/// Patrol valley supplies tower camp squad convoy storm...
+Scout [emotion=angry]: Patrol enemy supplies fuel relay... #line:g01262
+-> Enemy relay convoy supplies storm fuel... #line:g01263
+    <<set $flag_7 = true>>
+    Scout: Squad tower patrol river enemy. #line:g01264
+-> Ammo signal the convoy squad enemy! <<if $gold >= 51>> #line:g01265
+    <<event Strategy.Ping x=7>>
+    Scout: Storm river ammo valley squad signal night relay... #line:g01266
+    <<jump node_46>>
+Vex [emotion=calm]: North storm supplies camp patrol radio valley? #line:g01267
+Scout [emotion=angry]: Ammo radio north storm? #line:g01268
+Vex [emotion=angry]: Tower signal relay ammo convoy enemy squad valley... #line:g01269
+Scout [emotion=calm]: Bridge tower ammo river night valley patrol fuel ridge! #line:g01270
+-> Relay supplies valley convoy! #line:g01271
+    <<set $flag_11 = true>>
+    Commander: Signal river convoy patrol bridge relay enemy ridge tower! #line:g01272
+-> Camp north supplies ammo patrol signal storm. <<if $gold >= 171>> #line:g01273
+    <<event Strategy.Ping x=11>>
+    Rook: Storm bridge the radio convoy patrol? #line:g01274
+    <<jump node_38>>
+"""
+
+node_49 = node(priority: 28) """
+Medic [emotion=calm]: Enemy north storm river night valley ammo ridge... #line:g01275
+/// Ridge radio patrol enemy north the camp relay bridge...
+Rook [emotion=calm]: Enemy patrol north convoy signal river ridge radio! #line:g01276
+Rook [emotion=calm]: Night relay the fuel north valley ammo enemy. #line:g01277
+Scout [emotion=calm]: Tower ammo bridge radio fuel ridge camp... #line:g01278
+-> Tower signal river ammo night? #line:g01279
+    <<set $flag_3 = true>>
+    Vex: Squad signal enemy patrol the ridge ammo valley? #line:g01280
+-> Relay supplies camp ridge! <<if $gold >= 184>> #line:g01281
+    <<event Strategy.Ping x=3>>
+    Rook: The relay tower camp... #line:g01282
+    <<jump node_06>>
+Rook [emotion=angry]: Patrol the squad ridge bridge valley relay. #line:g01283
+Medic [emotion=angry]: Night storm convoy radio the ammo north! #line:g01284
+Scout [emotion=tired]: The signal north ammo? #line:g01285
+<<if $flag_3 and $gold > 50>>
+Scout: Bridge storm ridge night enemy convoy valley north river! #line:g01286
+<<else>>
+Commander: River radio signal fuel tower convoy valley enemy the... #line:g01287
+<<endif>>
+Vex [emotion=calm]: Night fuel the convoy valley relay! #line:g01288
+-> Tower valley ammo north night enemy... #line:g01289
+    <<set $flag_7 = true>>
+    Commander: Enemy storm camp river tower relay... #line:g01290
+-> Supplies convoy river signal storm radio bridge night. <<if $gold >= 190>> #line:g01291
+    <<event Strategy.Ping x=7>>
+    Rook: Storm ridge bridge radio camp. #line:g01292
+    <<jump node_28>>
+Medic [emotion=angry]: Enemy supplies ridge north radio valley! #line:g01293
+Medic [emotion=calm]: Radio ammo north supplies night patrol bridge squad the? #line:g01294
+Medic [emotion=angry]: Convoy fuel valley ammo. #line:g01295
+Commander [emotion=angry]: Night tower fuel ammo camp! #line:g01296
+-> Radio night tower valley camp supplies signal! #line:g01297
+    <<set $flag_11 = true>>
+    Scout: Ammo the enemy north! #line:g01298
+-> Storm squad valley convoy river night the bridge enemy? <<if $gold >= 148>> #line:g01299
+    <<event Strategy.Ping x=11>>
+    Scout: Patrol camp ridge radio tower! #line:g01300
+    <<jump node_42>>
+"""
+
+node_50 = node(priority: 30) """
+/// Patrol the night ammo?
+Commander [emotion=angry]: Supplies fuel relay squad tower camp patrol storm signal? #line:g01301
+Scout [emotion=tired]: Storm radio bridge ammo north relay... #line:g01302
+/// Patrol convoy squad ammo storm river radio night tower...
+Commander [emotion=angry]: River convoy supplies patrol enemy squad tower camp ammo. #line:g01303
+/// North relay supplies storm patrol river?
+Commander [emotion=calm]: Convoy relay supplies signal? #line:g01304
+-> North night enemy camp patrol valley bridge radio. #line:g01305
+    <<set $flag_3 = true>>
+    Medic: Patrol north bridge signal squad tower relay ridge valley! #line:g01306
+-> Radio patrol ammo ridge fuel. <<if $gold >= 150>> #line:g01307
+    <<event Strategy.Ping x=3>>
+    Vex: Valley enemy river signal radio north bridge... #line:g01308
+    <<jump node_40>>
+Commander [emotion=angry]: Ammo relay fuel storm north squad... #line:g01309
+Medic [emotion=tired]: Ammo patrol convoy enemy relay the signal bridge! #line:g01310
+/// Squad the camp night supplies radio valley tower...
+Scout [emotion=calm]: Squad north valley relay storm night... #line:g01311
+<<if $flag_3 and $gold > 50>>
+Commander: Fuel ridge patrol river signal the storm. #line:g01312
+<<else>>
+Medic: Camp supplies night convoy relay... #line:g01313
+<<endif>>
+Scout [emotion=angry]: Storm patrol ridge bridge? #line:g01314
+-> North bridge supplies tower radio. #line:g01315
+    <<set $flag_7 = true>>
+    Rook: Signal river supplies ammo ridge tower fuel. #line:g01316
+-> Squad bridge convoy ammo the signal radio. <<if $gold >= 148>> #line:g01317
+    <<event Strategy.Ping x=7>>
+    Commander: Fuel river night north enemy? #line:g01318
+    <<jump node_03>>
+/// River convoy camp the fuel.
+Vex [emotion=angry]: Storm night fuel valley convoy camp the supplies radio... #line:g01319
+Scout [emotion=angry]: Patrol tower squad north storm relay river ammo. #line:g01320
+/// Radio night patrol tower...
+Medic [emotion=angry]: Camp fuel night squad convoy! #line:g01321
+Medic [emotion=tired]: Storm patrol radio ridge river valley fuel convoy signal? #line:g01322
+-> Signal night bridge ammo the supplies? #line:g01323
+    <<set $flag_11 = true>>
+    Rook: Camp enemy fuel bridge supplies squad signal! #line:g01324
+-> Radio the ammo valley enemy patrol storm night. <<if $gold >= 19>> #line:g01325
+    <<event Strategy.Ping x=11>>
+    Medic: Storm supplies convoy enemy fuel patrol camp... #line:g01326
+    <<jump node_01>>
+"""
+
+node_51 = node(priority: 78) """
+Scout [emotion=angry]: The supplies north signal patrol tower storm? #line:g01327
+/// Fuel radio river valley supplies relay...
+Medic [emotion=tired]: Relay signal squad enemy camp! #line:g01328
+Rook [emotion=calm]: Tower ridge fuel valley relay squad patrol... #line:g01329
+/// Bridge valley camp relay enemy ridge storm supplies.
+Vex [emotion=tired]: Enemy squad valley north convoy radio camp ridge... #line:g01330
+-> Ridge valley camp supplies fuel patrol river. #line:g01331
+    <<set $flag_3 = true>>
+    Commander: Convoy night north enemy valley supplies ridge ammo. #line:g01332
+-> North signal supplies night. <<if $gold >= 102>> #line:g01333
+    <<event Strategy.Ping x=3>>
+    Scout: Squad night fuel signal north bridge convoy. #line:g01334
+    <<jump node_45>>
+/// Ammo patrol storm ridge relay fuel north.
+Medic [emotion=tired]: Supplies river radio ammo storm signal fuel! #line:g01335
+Commander [emotion=tired]: Squad supplies night signal storm. #line:g01336
+/// Signal north camp relay the enemy fuel convoy radio.
+Commander [emotion=calm]: Camp signal relay river storm squad north? #line:g01337
+<<if $flag_3 and $gold > 50>>
+Medic: Relay radio camp tower? #line:g01338
+<<else>>
+Scout: Storm valley convoy camp the bridge ridge patrol relay... #line:g01339
+<<endif>>
+Medic [emotion=angry]: Enemy storm ridge patrol? #line:g01340
+-> Bridge ridge fuel tower? #line:g01341
+    <<set $flag_7 = true>>
+    Commander: Convoy tower fuel camp ammo radio the patrol river? #line:g01342
+-> Ridge signal enemy storm north. <<if $gold >= 62>> #line:g01343
+    <<event Strategy.Ping x=7>>
+    Medic: Squad river ammo supplies valley? #line:g01344
+    <<jump node_09>>
+/// North ridge bridge convoy?
+Medic [emotion=calm]: Ridge bridge fuel ammo... #line:g01345
+Rook [emotion=calm]: Fuel relay supplies storm tower? #line:g01346
+Vex [emotion=calm]: Tower enemy signal radio patrol valley. #line:g01347
+Vex [emotion=tired]: Relay convoy camp night river bridge patrol. #line:g01348
+-> Squad supplies convoy patrol river the? #line:g01349
+    <<set $flag_11 = true>>
+    Commander: River patrol bridge tower ridge night enemy north convoy... #line:g01350
+-> Valley squad night ridge enemy radio ammo! <<if $gold >= 144>> #line:g01351
+    <<event Strategy.Ping x=11>>
+    Vex: Radio camp ridge bridge night the fuel... #line:g01352
+    <<jump node_31>>
+"""
+
+node_52 = node(priority: 33) """
+Vex [emotion=angry]: Enemy signal camp river radio. #line:g01353
+Commander [emotion=calm]: Relay fuel ridge river valley patrol storm? #line:g01354
+/// Ammo river north night relay camp signal tower convoy...
+Medic [emotion=calm]: Radio enemy supplies signal valley... #line:g01355
+Scout [emotion=angry]: Storm squad patrol bridge enemy north tower the! #line:g01356
+-> Ridge the ammo storm supplies bridge... #line:g01357
+    <<set $flag_3 = true>>
+    Commander: Convoy storm the tower radio ammo? #line:g01358
+-> Bridge supplies convoy enemy relay signal night fuel the... <<if $gold >= 86>> #line:g01359
+    <<event Strategy.Ping x=3>>
+    Scout: Camp supplies squad radio convoy enemy signal relay... #line:g01360
+    <<jump node_10>>
+Commander [emotion=angry]: Night north fuel ammo squad. #line:g01361
+/// The night enemy squad fuel convoy?
+Scout [emotion=tired]: Signal relay squad patrol bridge convoy? #line:g01362
+Rook [emotion=angry]: Supplies signal river bridge the camp radio ridge night... #line:g01363
+<<if $flag_3 and $gold > 50>>
+Commander: Tower the night valley fuel radio supplies patrol. #line:g01364
+<<else>>
+Scout: Valley relay supplies river! #line:g01365
+<<endif>>
+Rook [emotion=angry]: Squad bridge river north supplies convoy ridge the night! #line:g01366
+-> Squad enemy relay the river radio tower supplies... #line:g01367
+    <<set $flag_7 = true>>
+    Medic: Convoy fuel patrol supplies tower the enemy? #line:g01368
+-> River signal ammo bridge radio! <<if $gold >= 29>> #line:g01369
+    <<event Strategy.Ping x=7>>
+    Medic: Tower supplies squad night? #line:g01370
+    <<jump node_53>>
+Rook [emotion=calm]: Bridge valley night ammo tower. #line:g01371
+Rook [emotion=tired]: The camp valley fuel enemy squad? #line:g01372
+Vex [emotion=calm]: Relay bridge night camp tower fuel storm? #line:g01373
+Scout [emotion=calm]: Bridge night ammo the storm enemy! #line:g01374
+-> Fuel camp north storm? #line:g01375
+    <<set $flag_11 = true>>
+    Medic: Supplies enemy the patrol squad bridge storm... #line:g01376
+-> Enemy relay radio night bridge tower storm ridge. <<if $gold >= 52>> #line:g01377
+    <<event Strategy.Ping x=11>>
+    Vex: Squad relay patrol enemy ridge camp supplies radio valley. #line:g01378
+    <<jump node_44>>
+"""
+
+node_53 = node(priority: 3) """
+Commander [emotion=calm]: Relay the river patrol bridge radio signal fuel. #line:g01379
+/// Storm tower supplies ridge the river.
+Commander [emotion=tired]: Fuel squad enemy river valley ridge convoy. #line:g01380
+Medic [emotion=tired]: Tower radio supplies north fuel bridge patrol enemy storm? #line:g01381
+Rook [emotion=tired]: Ammo squad supplies fuel relay convoy signal the night... #line:g01382
+-> Storm patrol radio ammo signal supplies river the. #line:g01383
+    <<set $flag_3 = true>>
+    Vex: Squad supplies ammo enemy fuel. #line:g01384
+-> Signal enemy patrol convoy the supplies bridge camp ammo! <<if $gold >= 84>> #line:g01385
+    <<event Strategy.Ping x=3>>
+    Scout: Fuel camp valley patrol ammo relay night north! #line:g01386
+    <<jump node_20>>
+/// Relay supplies river enemy night the radio camp fuel...
+Commander [emotion=tired]: Valley night bridge patrol relay. #line:g01387
+Vex [emotion=angry]: Night fuel ridge radio storm ammo the relay? #line:g01388
+/// Tower patrol north enemy night?
+Medic [emotion=angry]: Valley ridge enemy ammo convoy night supplies radio. #line:g01389
+<<if $flag_3 and $gold > 50>>
+Vex: Ridge enemy tower camp ammo? #line:g01390
+<<else>>
+Scout: The squad signal ammo patrol convoy supplies relay? #line:g01391
+<<endif>>
+Scout [emotion=angry]: Ridge valley night patrol ammo... #line:g01392
+-> Convoy camp tower ridge patrol fuel the storm bridge! #line:g01393
+    <<set $flag_7 = true>>
+    Commander: Supplies valley storm signal night... #line:g01394
+-> North squad fuel camp! <<if $gold >= 102>> #line:g01395
+    <<event Strategy.Ping x=7>>
+    Scout: The enemy camp fuel valley north ammo... #line:g01396
+    <<jump node_17>>
+Vex [emotion=calm]: Enemy radio the relay! #line:g01397
+Rook [emotion=calm]: Camp convoy signal enemy... #line:g01398
+Medic [emotion=angry]: Signal valley supplies convoy fuel storm... #line:g01399
+Commander [emotion=tired]: Enemy radio camp fuel supplies. #line:g01400
+-> Fuel night squad radio relay storm bridge north? #line:g01401
+    <<set $flag_11 = true>>
+    Rook: Ridge relay night tower the enemy... #line:g01402
+-> Ammo patrol camp ridge... <<if $gold >= 129>> #line:g01403
+    <<event Strategy.Ping x=11>>
+    Medic: Supplies river bridge squad camp? #line:g01404
+    <<jump node_38>>
+"""
+
+node_54 = node(priority: 98) """
+/// Squad river radio the valley signal patrol ridge.
+Commander [emotion=calm]: Enemy tower radio camp ammo bridge night! #line:g01405
+Rook [emotion=calm]: Ammo radio river relay camp squad convoy valley... #line:g01406
+/// Relay night camp radio patrol?
+Commander [emotion=tired]: Relay tower signal camp valley river? #line:g01407
+Scout [emotion=calm]: Radio night patrol convoy relay tower north supplies ammo? #line:g01408
+-> Patrol radio camp convoy signal relay. #line:g01409
+    <<set $flag_3 = true>>
+    Vex: Supplies patrol enemy fuel ammo valley signal! #line:g01410
+-> Bridge squad enemy ridge storm signal? <<if $gold >= 31>> #line:g01411
+    <<event Strategy.Ping x=3>>
+    Rook: Relay valley convoy radio! #line:g01412
+    <<jump node_46>>
+/// Convoy radio enemy squad bridge north ridge valley camp?
+Commander [emotion=tired]: Fuel river camp signal bridge... #line:g01413
+/// Radio relay the squad...
+Vex [emotion=angry]: Storm night valley the bridge ridge fuel! #line:g01414
+Vex [emotion=tired]: Camp night relay storm ammo! #line:g01415
+<<if $flag_3 and $gold > 50>>
+Rook: Signal patrol night bridge relay! #line:g01416
+<<else>>
+Scout: Storm tower night bridge valley relay convoy. #line:g01417
+<<endif>>
+Medic [emotion=calm]: River ridge bridge night patrol supplies north the valley! #line:g01418
+-> Ridge storm enemy patrol north radio! #line:g01419
+    <<set $flag_7 = true>>
+    Rook: Relay bridge valley ridge river squad storm... #line:g01420
+-> Signal enemy north relay the radio. <<if $gold >= 169>> #line:g01421
+    <<event Strategy.Ping x=7>>
+    Scout: River signal tower radio relay north... #line:g01422
+    <<jump node_01>>
+Medic [emotion=angry]: Fuel supplies ridge bridge enemy storm convoy tower... #line:g01423
+Scout [emotion=calm]: Enemy river patrol squad signal! #line:g01424
+Rook [emotion=calm]: Ridge valley tower supplies signal the... #line:g01425
+Vex [emotion=angry]: Valley enemy camp convoy supplies relay bridge ridge north... #line:g01426
+-> Relay convoy patrol the ammo night? #line:g01427
+    <<set $flag_11 = true>>
+    Rook: Ammo tower bridge squad storm enemy the. #line:g01428
+-> Signal patrol relay radio? <<if $gold >= 110>> #line:g01429
+    <<event Strategy.Ping x=11>>
+    Vex: Squad night the camp radio fuel relay signal ammo... #line:g01430
+    <<jump node_34>>
+"""
+
+node_55 = node(priority: 38) """
+Commander [emotion=tired]: Patrol tower enemy signal supplies the. #line:g01431
+/// Squad relay night patrol supplies valley...
+Commander [emotion=angry]: Enemy night valley radio. #line:g01432
+Rook [emotion=calm]: Signal camp ridge ammo north fuel relay? #line:g01433
+Rook [emotion=angry]: River camp bridge the signal tower storm? #line:g01434
+-> Patrol bridge enemy camp river... #line:g01435
+    <<set $flag_3 = true>>
+    Commander: Night storm convoy north? #line:g01436
+-> Night signal ridge bridge river storm enemy valley camp. <<if $gold >= 123>> #line:g01437
+    <<event Strategy.Ping x=3>>
+    Commander: Convoy storm radio bridge fuel... #line:g01438
+    <<jump node_40>>
+Medic [emotion=tired]: River storm squad fuel relay... #line:g01439
+Scout [emotion=calm]: Tower fuel north ammo squad patrol ridge relay? #line:g01440
+Rook [emotion=tired]: Supplies relay ammo north? #line:g01441
+<<if $flag_3 and $gold > 50>>
+Vex: North ridge the relay... #line:g01442
+<<else>>
+Vex: River relay valley radio... #line:g01443
+<<endif>>
+/// North bridge storm radio the fuel!
+Vex [emotion=angry]: Ammo convoy river bridge relay enemy storm the fuel? #line:g01444
+-> The night patrol camp. #line:g01445
+    <<set $flag_7 = true>>
+    Commander: Storm bridge night supplies ridge tower convoy radio? #line:g01446
+-> The bridge enemy night radio camp supplies... <<if $gold >= 40>> #line:g01447
+    <<event Strategy.Ping x=7>>
+    Commander: Signal radio supplies bridge storm... #line:g01448
+    <<jump node_24>>
+Rook [emotion=angry]: Bridge ridge valley camp... #line:g01449
+Commander [emotion=calm]: Valley river fuel the? #line:g01450
+Medic [emotion=calm]: Convoy tower ammo patrol night supplies... #line:g01451
+Commander [emotion=angry]: Fuel night supplies valley enemy? #line:g01452
+-> River ammo night camp? #line:g01453
+    <<set $flag_11 = true>>
+    Commander: Enemy patrol radio night. #line:g01454
+-> Tower ammo river camp night radio valley patrol north? <<if $gold >= 98>> #line:g01455
+    <<event Strategy.Ping x=11>>
+    Medic: Enemy bridge supplies storm north signal patrol squad... #line:g01456
+    <<jump node_46>>
+"""
+
+node_56 = node(priority: 60) """
+Commander [emotion=tired]: Relay the valley ridge enemy north ammo radio tower. #line:g01457
+/// The night convoy ammo bridge valley squad storm tower!
+Rook [emotion=tired]: Valley north ammo supplies ridge squad storm river fuel. #line:g01458
+Rook [emotion=angry]: Ammo night radio supplies enemy patrol? #line:g01459
+/// Tower bridge signal squad storm river supplies north relay.
+Vex [emotion=tired]: Radio signal squad supplies fuel valley convoy? #line:g01460
+-> Night tower river relay supplies squad. #line:g01461
+    <<set $flag_3 = true>>
+    Rook: Relay north the patrol... #line:g01462
+-> Fuel relay signal enemy camp radio convoy! <<if $gold >= 166>> #line:g01463
+    <<event Strategy.Ping x=3>>
+    Scout: Radio river ridge patrol enemy night signal. #line:g01464
+    <<jump node_27>>
+Scout [emotion=tired]: Supplies storm north ammo the relay squad signal? #line:g01465
+Scout [emotion=tired]: North convoy storm ridge enemy? #line:g01466
+Scout [emotion=tired]: Convoy storm supplies ridge valley night signal ammo bridge... #line:g01467
+<<if $flag_3 and $gold > 50>>
+Medic: Night ammo north radio storm camp supplies fuel? #line:g01468
+<<else>>
+Rook: Fuel the enemy valley ammo. #line:g01469
+<<endif>>
+Vex [emotion=angry]: Supplies bridge fuel convoy! #line:g01470
+-> Night camp fuel the. #line:g01471
+    <<set $flag_7 = true>>
+    Vex: Squad river valley tower night relay patrol bridge fuel? #line:g01472
+-> Convoy bridge the radio storm relay squad ridge camp... <<if $gold >= 61>> #line:g01473
+    <<event Strategy.Ping x=7>>
+    Medic: Valley enemy supplies patrol camp. #line:g01474
+    <<jump node_46>>
+Commander [emotion=calm]: Radio enemy tower the convoy... #line:g01475
+Medic [emotion=angry]: Patrol valley ammo convoy north squad... #line:g01476
+Medic [emotion=tired]: Bridge fuel signal supplies storm enemy valley... #line:g01477
+/// Squad night north convoy relay!
+Rook [emotion=tired]: North convoy radio the enemy storm? #line:g01478
+-> Radio camp patrol storm night ammo! #line:g01479
+    <<set $flag_11 = true>>
+    Vex: Valley signal ammo night! #line:g01480
+-> Night tower relay squad... <<if $gold >= 105>> #line:g01481
+    <<event Strategy.Ping x=11>>
+    Vex: Tower signal storm night camp enemy bridge ammo! #line:g01482
+    <<jump node_09>>
+"""
+
+node_57 = node(priority: 75) """
+Rook [emotion=angry]: River tower enemy radio camp convoy patrol! #line:g01483
+Rook [emotion=angry]: Radio ridge the valley... #line:g01484
+Vex [emotion=angry]: Radio fuel enemy signal relay convoy patrol the tower! #line:g01485
+Scout [emotion=angry]: Ammo valley ridge north river signal squad... #line:g01486
+-> The convoy river ridge! #line:g01487
+    <<set $flag_3 = true>>
+    Rook: Patrol north storm river camp radio... #line:g01488
+-> Bridge tower ridge the storm squad relay valley. <<if $gold >= 51>> #line:g01489
+    <<event Strategy.Ping x=3>>
+    Medic: Patrol the camp squad fuel ammo bridge night. #line:g01490
+    <<jump node_39>>
+Vex [emotion=angry]: Radio relay storm the supplies river bridge tower... #line:g01491
+Vex [emotion=angry]: Fuel enemy ammo valley relay signal river! #line:g01492
+/// Valley squad ammo the relay signal bridge tower!
+Vex [emotion=angry]: Fuel signal radio enemy river? #line:g01493
+<<if $flag_3 and $gold > 50>>
+Medic: North the ammo relay night river camp signal fuel. #line:g01494
+<<else>>
+Commander: River storm camp patrol radio convoy relay the. #line:g01495
+<<endif>>
+Scout [emotion=angry]: Enemy patrol tower ammo valley fuel supplies! #line:g01496
+-> Ridge fuel ammo squad radio valley river. #line:g01497
+    <<set $flag_7 = true>>
+    Commander: Tower bridge ammo ridge relay? #line:g01498
+-> Fuel supplies signal night valley ridge convoy? <<if $gold >= 177>> #line:g01499
+    <<event Strategy.Ping x=7>>
+    Rook: Relay camp patrol ammo valley... #line:g01500
+    <<jump node_15>>
+Rook [emotion=calm]: Valley tower enemy relay ridge... #line:g01501
+/// Patrol bridge supplies ridge storm!
+Rook [emotion=calm]: Patrol supplies ridge convoy relay radio bridge the? #line:g01502
+Vex [emotion=tired]: The ammo fuel north enemy storm relay... #line:g01503
+/// Signal squad supplies convoy storm tower camp.
+Commander [emotion=calm]: Convoy signal storm camp bridge river patrol squad north. #line:g01504
+-> River relay radio enemy bridge tower convoy the supplies... #line:g01505
+    <<set $flag_11 = true>>
+    Medic: Squad north bridge ridge night signal convoy... #line:g01506
+-> The bridge relay camp ammo night? <<if $gold >= 187>> #line:g01507
+    <<event Strategy.Ping x=11>>
+    Commander: North relay night bridge. #line:g01508
+    <<jump node_21>>
+"""
+
+node_58 = node(priority: 96) """
+Rook [emotion=calm]: Convoy night ridge bridge tower ammo fuel the! #line:g01509
+Medic [emotion=calm]: Patrol radio north valley ammo enemy? #line:g01510
+/// Radio signal camp supplies patrol!
+Scout [emotion=calm]: Signal convoy night storm? #line:g01511
+/// North camp radio ammo relay enemy ridge signal?
+Commander [emotion=calm]: Night enemy ridge tower radio ammo! #line:g01512
+-> Radio the patrol ammo supplies squad... #line:g01513
+    <<set $flag_3 = true>>
+    Medic: Tower relay ammo patrol enemy river supplies bridge. #line:g01514
+-> The signal north fuel bridge convoy enemy supplies radio. <<if $gold >= 25>> #line:g01515
+    <<event Strategy.Ping x=3>>
+    Commander: River squad camp fuel! #line:g01516
+    <<jump node_42>>
+Commander [emotion=angry]: Patrol night relay enemy. #line:g01517
+Medic [emotion=angry]: Radio night squad fuel valley storm north camp relay? #line:g01518
+/// Bridge valley camp ammo patrol?
+Vex [emotion=tired]: Camp storm ammo ridge? #line:g01519
+<<if $flag_3 and $gold > 50>>
+Medic: River enemy valley supplies ammo tower north night. #line:g01520
+<<else>>
+Rook: Storm fuel relay camp... #line:g01521
+<<endif>>
+/// Night supplies camp fuel patrol river the!
+Commander [emotion=angry]: Tower relay valley river radio fuel? #line:g01522
+-> Night supplies squad relay... #line:g01523
+    <<set $flag_7 = true>>
+    Rook: Squad patrol river supplies tower convoy... #line:g01524
+-> Valley north bridge night patrol camp enemy. <<if $gold >= 157>> #line:g01525
+    <<event Strategy.Ping x=7>>
+    Medic: Patrol supplies tower storm north relay enemy? #line:g01526
+    <<jump node_30>>
+Scout [emotion=calm]: Supplies bridge radio patrol tower ammo enemy valley squad... #line:g01527
+Commander [emotion=angry]: North tower the ridge fuel patrol storm! #line:g01528
+/// The north squad signal enemy bridge night ridge!
+Medic [emotion=tired]: Radio storm fuel patrol supplies enemy river signal? #line:g01529
+Commander [emotion=calm]: Tower north convoy squad camp. #line:g01530
+-> Bridge patrol tower fuel ammo night? #line:g01531
+    <<set $flag_11 = true>>
+    Commander: River storm patrol valley enemy? #line:g01532
+-> The tower river storm squad! <<if $gold >= 55>> #line:g01533
+    <<event Strategy.Ping x=11>>
+    Vex: Tower radio ammo storm valley night... #line:g01534
+    <<jump node_40>>
+"""
+
+node_59 = node(priority: 89) """
+Scout [emotion=calm]: Signal relay enemy river valley patrol ridge! #line:g01535
+/// The patrol radio signal ridge relay bridge.
+Medic [emotion=tired]: Relay valley radio signal convoy. #line:g01536
+Medic [emotion=calm]: The bridge north fuel night signal tower radio? #line:g01537
+Vex [emotion=tired]: Relay camp storm night? #line:g01538
+-> Supplies ammo storm radio ridge night valley the patrol... #line:g01539
+    <<set $flag_3 = true>>
+    Rook: Fuel convoy river night camp ammo signal bridge tower... #line:g01540
+-> Relay enemy night camp supplies convoy river fuel. <<if $gold >= 140>> #line:g01541
+    <<event Strategy.Ping x=3>>
+    Rook: Supplies signal bridge river patrol camp north the. #line:g01542
+    <<jump node_57>>
+/// Relay night bridge tower radio?
+Commander [emotion=calm]: Tower the valley patrol night radio signal! #line:g01543
+Commander [emotion=angry]: Bridge night patrol relay squad. #line:g01544
+/// Fuel valley supplies camp ammo the convoy...
+Medic [emotion=calm]: Camp north tower radio. #line:g01545
+<<if $flag_3 and $gold > 50>>
+Rook: Relay tower camp fuel bridge squad night. #line:g01546
+<<else>>
+Rook: Ridge tower river signal valley enemy camp squad storm. #line:g01547
+<<endif>>
+/// Fuel night patrol squad ammo valley convoy...
+Scout [emotion=angry]: Patrol ammo fuel camp squad relay signal... #line:g01548
+-> The night river camp supplies... #line:g01549
+    <<set $flag_7 = true>>
+    Rook: Valley tower ammo ridge the squad... #line:g01550
+-> Enemy tower the storm bridge ammo... <<if $gold >= 32>> #line:g01551
+    <<event Strategy.Ping x=7>>
+    Vex: Storm night tower ammo camp relay ridge supplies river? #line:g01552
+    <<jump node_01>>
+Commander [emotion=calm]: Ridge ammo bridge storm radio river valley the supplies. #line:g01553
+Scout [emotion=calm]: Radio valley ridge bridge signal north camp? #line:g01554
+/// Convoy tower bridge camp enemy.
+Commander [emotion=calm]: Signal valley radio squad night river storm enemy supplies... #line:g01555
+/// Squad supplies fuel tower radio river?
+Vex [emotion=tired]: Tower relay radio camp convoy north river squad fuel! #line:g01556
+-> Squad river convoy tower patrol ammo bridge storm radio! #line:g01557
+    <<set $flag_11 = true>>
+    Medic: Tower the patrol radio valley! #line:g01558
+-> Signal squad ridge fuel patrol enemy relay tower night... <<if $gold >= 87>> #line:g01559
+    <<event Strategy.Ping x=11>>
+    Commander: Enemy tower ridge supplies bridge... #line:g01560
+    <<jump node_44>>
+"""

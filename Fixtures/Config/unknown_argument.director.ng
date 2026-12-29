@@ -1,0 +1,3 @@
+#! nodelang 0.5 directorlab.config
+
+radio = channel(slots: 1, volume: 11)

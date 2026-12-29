@@ -1,0 +1,27 @@
+#! nodelang 0.5 directorlab
+# Mission briefing. Started by the host (trigger Strategy.Start) once per session.
+# Ids (#line:...) are added by the importer on the first import; never edit or reuse them.
+briefing = node(trigger: Strategy.Start, priority: 100, once: true, interrupt: resume) """
+<<sequence LS_StrategyBriefing marker=Intro to=Base>>
+/// Radio call to the whole squad at the start of the mission. Calm, in control.
+Commander [emotion=calm]: Squad, this is Command. Eyes on the valley. #line:ekxaae
+Commander: Our camp holds the centre. We have {gold} credits for supplies. #line:x1fxsz
+<<sequence LS_StrategyBriefing marker=Base to=North>>
+/// The scout is far away, whispering over the radio.
+Scout [emotion=nervous]: Movement up north, near the old relay. #line:ihl9k8
+-> Send the squad north. #line:qdrs77
+    <<set $north_ordered = true>>
+    <<event Strategy.MoveUnits target=north>>
+    Commander: Go. Keep your heads down. #line:vhfis4
+-> Buy supplies first. <<if $gold >= 100>> #line:uwalnj
+    <<set $gold = $gold - 100>>
+    Commander: Smart. {gold} credits left. #line:f8ydbk
+    <<jump briefing_supplies>>
+-> Hold position. #line:oyyy0d
+    Commander [emotion=annoyed]: Fine. We wait for their move. #line:fw1udp
+<<sequence LS_StrategyBriefing marker=North to=End wait=true>>
+"""
+
+briefing_supplies = node() """
+Commander: Supplies are on the way. Then we move. #line:o3v188
+"""

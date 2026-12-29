@@ -1,0 +1,76 @@
+{
+  "name": "directorlab-vscode",
+  "displayName": "DirectorLab",
+  "description": "DirectorLab dialect for the NodeLang extension: .dlg.ng / .director.ng highlighting, dirlab diagnostics and the dialogue graph (file map, node flow) in the NodeLang graph view.",
+  "version": "0.4.0",
+  "license": "MIT",
+  "publisher": "local",
+  "private": true,
+  "engines": {
+    "vscode": "^1.80.0",
+    "node": ">=18"
+  },
+  "categories": [
+    "Programming Languages",
+    "Visualization"
+  ],
+  "main": "./out/src/extension.js",
+  "activationEvents": [
+    "onLanguage:directorlab"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "directorlab",
+        "aliases": [
+          "DirectorLab"
+        ],
+        "filenamePatterns": [
+          "*.dlg.ng",
+          "*.director.ng"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "directorlab",
+        "scopeName": "source.directorlab",
+        "path": "./syntaxes/dlg-ng.tmLanguage.json",
+        "embeddedLanguages": {
+          "meta.embedded.nlx": "nlx"
+        }
+      }
+    ],
+    "commands": [
+      {
+        "command": "directorlab.preview",
+        "title": "DirectorLab: Open Graph (NodeLang graph view)",
+        "icon": "$(open-preview)"
+      }
+    ],
+    "configuration": {
+      "title": "DirectorLab",
+      "properties": {
+        "directorlab.dirlabPath": {
+          "type": "string",
+          "default": "",
+          "description": "The dirlab entry point. Empty: dirlab.ps1 on Windows, dirlab.sh elsewhere, from Plugins/DirectorLab/Tools in the workspace, else from the plugin this extension is linked from. A .ps1 runs through PowerShell, a .cmd through cmd.exe."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p .",
+    "test": "npm run clean && tsc -p . && node --test out/test/*.test.js",
+    "clean": "node -e \"require('fs').rmSync('out', { recursive: true, force: true })\""
+  },
+  "devDependencies": {
+    "@types/node": "20.14.10",
+    "@types/vscode": "1.80.0",
+    "typescript": "5.5.4"
+  },
+  "extensionDependencies": [
+    "razielsun.nodelang-vscode"
+  ]
+}

@@ -1,0 +1,253 @@
+{
+	"name": "strategy_chatter",
+	"nodes": [
+		{
+			"title": "chatter_relay",
+			"first": 0,
+			"headers":
+			{
+				"when": "not $north_ordered"
+			}
+		},
+		{
+			"title": "chatter_relay_resume",
+			"first": 6,
+			"headers":
+			{
+			}
+		},
+		{
+			"title": "bark_arrived_north",
+			"first": 8,
+			"headers":
+			{
+				"when": "$north_ordered"
+			}
+		},
+		{
+			"title": "bark_arrived",
+			"first": 10,
+			"headers":
+			{
+			}
+		}
+	],
+	"steps": [
+		{
+			"type": "Line",
+			"index": 0,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Line",
+			"index": 1,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Line",
+			"index": 2,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Line",
+			"index": 3,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Line",
+			"index": 4,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "End",
+			"index": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Line",
+			"index": 5,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "End",
+			"index": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Line",
+			"index": 6,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "End",
+			"index": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Line",
+			"index": 7,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "End",
+			"index": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		}
+	],
+	"lines": [
+		{
+			"id": "x3w9w2",
+			"speaker": "Rook",
+			"text": "Ever been to the old relay up north?",
+			"comment": "Two squad mates killing time at the camp.",
+			"option": false,
+			"tags":
+			{
+			}
+		},
+		{
+			"id": "prlh56",
+			"speaker": "Vex",
+			"text": "Once. That place gives me the creeps.",
+			"comment": "",
+			"option": false,
+			"tags":
+			{
+			}
+		},
+		{
+			"id": "hbt47x",
+			"speaker": "Rook",
+			"text": "They say the signal still comes on at night.",
+			"comment": "",
+			"option": false,
+			"tags":
+			{
+			}
+		},
+		{
+			"id": "owvd4z",
+			"speaker": "Vex",
+			"text": "Signals don't turn themselves on.",
+			"comment": "",
+			"option": false,
+			"tags":
+			{
+			}
+		},
+		{
+			"id": "wxzkay",
+			"speaker": "Rook",
+			"text": "That's exactly my point.",
+			"comment": "",
+			"option": false,
+			"tags":
+			{
+			}
+		},
+		{
+			"id": "isbmmw",
+			"speaker": "Rook",
+			"text": "Anyway, as I was saying...",
+			"comment": "Bridge line after an interruption; the interrupted line is replayed after it.",
+			"option": false,
+			"tags":
+			{
+				"emotion": "bridge"
+			}
+		},
+		{
+			"id": "q3ivyx",
+			"speaker": "Unit",
+			"text": "Reached the relay. Nothing moving yet.",
+			"comment": "",
+			"option": false,
+			"tags":
+			{
+			}
+		},
+		{
+			"id": "lrpcbh",
+			"speaker": "Unit",
+			"text": "In position.",
+			"comment": "",
+			"option": false,
+			"tags":
+			{
+			}
+		}
+	],
+	"options": []
+}

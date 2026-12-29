@@ -1,0 +1,374 @@
+{
+	"name": "strategy_briefing",
+	"nodes": [
+		{
+			"title": "briefing",
+			"first": 0,
+			"headers":
+			{
+			}
+		},
+		{
+			"title": "briefing_supplies",
+			"first": 18,
+			"headers":
+			{
+			}
+		}
+	],
+	"steps": [
+		{
+			"type": "Command",
+			"index": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "sequence",
+			"expr": "",
+			"args":
+			{
+				"0": "LS_StrategyBriefing",
+				"marker": "Intro",
+				"to": "Base"
+			}
+		},
+		{
+			"type": "Line",
+			"index": 0,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Line",
+			"index": 1,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Command",
+			"index": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "sequence",
+			"expr": "",
+			"args":
+			{
+				"0": "LS_StrategyBriefing",
+				"marker": "Base",
+				"to": "North"
+			}
+		},
+		{
+			"type": "Line",
+			"index": 2,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Choice",
+			"index": 0,
+			"count": 3,
+			"exit": 16,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Set",
+			"index": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "north_ordered",
+			"expr": "true",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Event",
+			"index": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "Strategy.MoveUnits",
+			"expr": "",
+			"args":
+			{
+				"target": "north"
+			}
+		},
+		{
+			"type": "Line",
+			"index": 4,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Jump",
+			"index": 16,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Set",
+			"index": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "gold",
+			"expr": "$gold - 100",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Line",
+			"index": 6,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Jump",
+			"index": 18,
+			"count": 0,
+			"exit": -1,
+			"name": "briefing_supplies",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Jump",
+			"index": 16,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Line",
+			"index": 8,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Jump",
+			"index": 16,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Command",
+			"index": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "sequence",
+			"expr": "",
+			"args":
+			{
+				"0": "LS_StrategyBriefing",
+				"marker": "North",
+				"to": "End",
+				"wait": "true"
+			}
+		},
+		{
+			"type": "End",
+			"index": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "Line",
+			"index": 9,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		},
+		{
+			"type": "End",
+			"index": -1,
+			"count": 0,
+			"exit": -1,
+			"name": "None",
+			"expr": "",
+			"args":
+			{
+			}
+		}
+	],
+	"lines": [
+		{
+			"id": "ekxaae",
+			"speaker": "Commander",
+			"text": "Squad, this is Command. Eyes on the valley.",
+			"comment": "Radio call to the whole squad at the start of the mission. Calm, in control.",
+			"option": false,
+			"tags":
+			{
+				"emotion": "calm"
+			}
+		},
+		{
+			"id": "x1fxsz",
+			"speaker": "Commander",
+			"text": "Our camp holds the centre. We have {gold} credits for supplies.",
+			"comment": "",
+			"option": false,
+			"tags":
+			{
+			}
+		},
+		{
+			"id": "ihl9k8",
+			"speaker": "Scout",
+			"text": "Movement up north, near the old relay.",
+			"comment": "The scout is far away, whispering over the radio.",
+			"option": false,
+			"tags":
+			{
+				"emotion": "nervous"
+			}
+		},
+		{
+			"id": "qdrs77",
+			"speaker": "None",
+			"text": "Send the squad north.",
+			"comment": "",
+			"option": true,
+			"tags":
+			{
+			}
+		},
+		{
+			"id": "vhfis4",
+			"speaker": "Commander",
+			"text": "Go. Keep your heads down.",
+			"comment": "",
+			"option": false,
+			"tags":
+			{
+			}
+		},
+		{
+			"id": "uwalnj",
+			"speaker": "None",
+			"text": "Buy supplies first.",
+			"comment": "",
+			"option": true,
+			"tags":
+			{
+			}
+		},
+		{
+			"id": "f8ydbk",
+			"speaker": "Commander",
+			"text": "Smart. {gold} credits left.",
+			"comment": "",
+			"option": false,
+			"tags":
+			{
+			}
+		},
+		{
+			"id": "oyyy0d",
+			"speaker": "None",
+			"text": "Hold position.",
+			"comment": "",
+			"option": true,
+			"tags":
+			{
+			}
+		},
+		{
+			"id": "fw1udp",
+			"speaker": "Commander",
+			"text": "Fine. We wait for their move.",
+			"comment": "",
+			"option": false,
+			"tags":
+			{
+				"emotion": "annoyed"
+			}
+		},
+		{
+			"id": "o3v188",
+			"speaker": "Commander",
+			"text": "Supplies are on the way. Then we move.",
+			"comment": "",
+			"option": false,
+			"tags":
+			{
+			}
+		}
+	],
+	"options": [
+		{
+			"line": 3,
+			"if": "",
+			"target": 6
+		},
+		{
+			"line": 5,
+			"if": "$gold >= 100",
+			"target": 10
+		},
+		{
+			"line": 7,
+			"if": "",
+			"target": 14
+		}
+	]
+}

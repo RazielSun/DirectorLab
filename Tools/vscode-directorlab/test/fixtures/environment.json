@@ -1,0 +1,50 @@
+{
+	"hash": "0000000000000001",
+	"provider": {
+		"id": "Example",
+		"version": 1,
+		"signatureHash": "0000000000000002"
+	},
+	"facts": [
+		{
+			"name": "harbour_open",
+			"type": "bool",
+			"persist": false,
+			"ttl": -1,
+			"optional": false
+		},
+		{
+			"name": "crates",
+			"type": "number",
+			"persist": false,
+			"ttl": 5,
+			"optional": false
+		}
+	],
+	"enums": [
+		{
+			"name": "Weather",
+			"values": [
+				"Clear",
+				"Rain",
+				"Storm"
+			]
+		}
+	],
+	"functions": [
+		{
+			"name": "within",
+			"params": [
+				"ref",
+				"name",
+				"number"
+			],
+			"result": "bool"
+		},
+		{
+			"name": "weather",
+			"params": [],
+			"result": "Weather"
+		}
+	]
+}

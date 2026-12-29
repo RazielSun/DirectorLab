@@ -1,0 +1,26 @@
+#! nodelang 0.5 directorlab
+# Gameplay chatter and barks, picked by the director.
+# Roles (Rook, Vex, Unit) are bound by the host when it fires the trigger.
+
+# / Stale once the squad is sent north: the topic is the relay they would be standing at.
+chatter_relay = node(trigger: Strategy.Idle, roles: [Rook, Vex], priority: 20, cooldown: 45, interrupt: resume, when: not $north_ordered) """
+/// Two squad mates killing time at the camp.
+Rook: Ever been to the old relay up north? #line:x3w9w2
+Vex: Once. That place gives me the creeps. #line:prlh56
+Rook: They say the signal still comes on at night. #line:hbt47x
+Vex: Signals don't turn themselves on. #line:owvd4z
+Rook: That's exactly my point. #line:wxzkay
+"""
+
+chatter_relay_resume = node() """
+/// Bridge line after an interruption; the interrupted line is replayed after it.
+Rook [emotion=bridge]: Anyway, as I was saying... #line:isbmmw
+"""
+
+bark_arrived_north = node(trigger: Strategy.UnitArrived, roles: [Unit], when: $north_ordered, priority: 61, once: true, interrupt: drop, expire: 3) """
+Unit: Reached the relay. Nothing moving yet. #line:q3ivyx
+"""
+
+bark_arrived = node(trigger: Strategy.UnitArrived, roles: [Unit], priority: 60, cooldown: 6, interrupt: drop, expire: 3) """
+Unit: In position. #line:lrpcbh
+"""

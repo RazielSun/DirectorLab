@@ -1,0 +1,39 @@
+name: Bug
+description: A scene starts when it should not (or never starts), plays wrongly, an import fails, or the plugin does not build
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Plugin versions
+      description: "`VersionName` in `DirectorLab.uplugin` and in `UnrealNodeLang.uplugin`, or the commits"
+      placeholder: DirectorLab 0.4.0, UnrealNodeLang 0.8.0
+    validations:
+      required: true
+  - type: input
+    id: engine
+    attributes:
+      label: Engine and platform
+      placeholder: UE 5.9.0, Win64 (MSVC 14.x) / Linux / Mac
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: The smallest .director.ng and .dlg.ng that show it
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+      description: The trigger you fired (name, roles), what played, and what you expected to play
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Output
+      description: "`Tools/dirlab.sh check --json` (or `Tools\\dirlab.ps1`), `dirlab.trace 20` from the console, `LogDirLab` lines, or the build error"
+      render: text
